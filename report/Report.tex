@@ -1,0 +1,817 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  letterpaper,
+  DIV=11,
+  numbers=noendperiod]{scrartcl}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\KOMAoption{captions}{tableheading}
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figure}
+\else
+  \newcommand\figurename{Figure}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Exploring Transatlantic Media Framing of the EU AI Act},
+  pdfauthor={Your Name},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Exploring Transatlantic Media Framing of the EU AI Act}
+\author{Your Name}
+\date{2026-12-04}
+\begin{document}
+\maketitle
+
+\renewcommand*\contentsname{Table of contents}
+{
+\setcounter{tocdepth}{3}
+\tableofcontents
+}
+
+\section{Introduction}\label{introduction}
+
+In 2018 the European Union adopted its first AI strategy: ``Artificial
+Intelligence for Europe'' (European Commission, 2018). This then, later
+that year lead to the High-Level Expert Group on Artificial Intelligence
+(HLEG) was set up. A year later HLEG published ``Ethics Guidelines for
+Trustworthy AI'' (HLEG, 2019), which laid the groundwork for trust and
+human-centric framing that future work would be based on.
+
+Another year goes and in February 2020 the European commission published
+``White Paper on Artificial Intelligence - A European approach to
+excellence and trust'' (European Commission, 2020), which launched a
+consultation with Member States and stakeholders on how to address
+future AI development. This is usually quoted as the starting point of
+the AI Act's legislative story.
+
+Further a year a later, April 2021, the Commission published the
+proposal for the AI Regulation ``Fostering a European approach to
+Artificial Intelligence, COM(2021)206 (European Commission, 2021). This
+is when the world was introduced to was what would become the AI Act and
+it established the risk based approach.
+
+In December 2022 Council of the EU endorsed the draft of the AI Act,
+clearing way for final negotiations. In July 2024 final texts where
+published and a month later the AI Act entered into force (European
+Parliament \& Council of the European Union, 2024) with obligations
+being phased, such as general purpose AI obligations starting in August
+2025 and high-risk systems by 2027-2028. To this there was also an
+Digital Omnibus on AI, regulation (EU) 2026/1744 added and coming into
+force in late July 2026 (European Parliament \& Council of the European
+Union, 2026). The proposals first released in 2021 were perhaps not as
+hotly discussed as the AI act were in 2024, but this has to do with, at
+least in some capacity, with the growth of Large Language Models, which
+have seen a huge surge since OpenAI released ChatGPT in November 2022.
+
+According to Statista (n.d.), the global artificial intelligence
+industry exceeded \$700 billion in valuation by the end of 2026. An
+industry led by USA, meaning they have high stakes in its success, might
+look at the AI Act differently than the EU, who has been quoted as a
+\$139 billion market (roughly 20\%) for the US AI companies
+(MarketsandMarkets, 2026).
+
+Because the United States leads global AI development while the European
+Union serves both as a major export market and as someone who has taken
+the lead in AI legislation, media outlets on opposite sides of the
+Atlantic have distinct economic and regulatory stakes in how the AI Act
+is portrayed.
+
+Rather than reporting these developments neutrally, news articles shape
+reader interpretation through a range of persuasive linguistic
+strategies, including lexical choices and naming practices (such as
+framing companies collectively as ``Big Tech'' versus naming individual
+firms, or selecting loaded verbs like ``lobby''). While acknowledging
+that standalone lexical choices and metaphors contribute significantly
+to media framing, this study focuses specifically on the grammar of
+semantic transitivity, examining who acts upon whom and through which
+verb processes: how clauses assign active Actor versus affected Goal
+roles across different Process types to encode agency, responsibility,
+and vulnerability (Halliday \& Matthiessen, 2014). Applying a
+corpus-assisted discourse studies (CADS) approach to EU and US news
+coverage from 2021 to 2026, the analysis examines three core social
+actor groups; regulatory institutions, technology firms, and the
+public---guided by two research questions:
+
+\begin{itemize}
+\tightlist
+\item
+  RQ: How do EU and US news outlets distribute active Actor versus
+  affected Goal roles and associated SFL process types across regulatory
+  institutions, technology firms, and the public when covering the EU AI
+  Act?
+\end{itemize}
+
+\section{Methodology}\label{methodology}
+
+\subsection{Corpus Compilation and
+Preprocessing}\label{corpus-compilation-and-preprocessing}
+
+The corpus comprises of approximately 2.34 million words of
+English-language news coverage of the EU AI Act (2021--2026), split into
+an EU subcorpus (\textasciitilde721,000 words) and a US subcorpus
+(\textasciitilde1.58 million words). Article URLs were retrieved via
+Media Cloud (Roberts et al., 2021) using regional outlet collections and
+scraped via Sketch Engine (Baroni et al., 2006; Kilgarriff et al., 2014;
+see Section~\ref{sec-appendix-data} for query parameters and collection
+details).
+
+Because web-scraped news articles often contain things like newsletter
+prompts, cookie notices, and affiliate disclaimers, sentence-level
+deduplication was applied during Sketch Engine compilation as well as in
+Python. Finally, British and Irish spellings were standardized to US
+equivalents, and normalized per-million-word (\texttt{pmw}) rates were
+calculated to account for the larger US subcorpus.
+
+\subsection{Dependency Parsing and SFL Process
+Mapping}\label{dependency-parsing-and-sfl-process-mapping}
+
+Exploratory grammatical checks in Sketch Engine (Word Sketch Difference
+and concordances) guided the design of a local Python pipeline built
+around \texttt{spaCy} (\texttt{en\_core\_web\_sm}; Honnibal et al.,
+2020), developed iteratively through AI-assisted scripting and manual
+concordance verification. Focal social actors were grouped into three
+categories; \textbf{EU Regulators \& Institutions}
+(\texttt{EU\_Regulators}), \textbf{Tech Industry \& Firms}
+(\texttt{Tech\_Firms}, including named AI companies), and
+\textbf{Citizens, Users \& Public} (\texttt{Citizens\_Public}) using
+regional modifier filters (\texttt{EU} vs.~\texttt{non-EU}) to prevent
+non-EU bodies such as the US Congress or FTC from being misclassified as
+EU regulators (see Section~\ref{sec-appendix-mappings} for details on
+how focal groups and process types were defined).
+
+From each clause, the parser extracted active \textbf{Actor} roles
+(active subjects \texttt{nsubj} and passive \texttt{agent} phrases) and
+affected \textbf{Goal} roles (direct objects \texttt{dobj}, passive
+subjects \texttt{nsubjpass}, and \texttt{dative} recipients), while
+excluding pre-nominal modifiers (\texttt{amod}, such as \emph{``evolving
+regulations''}). Extracted verbs were then mapped onto Hallidayan SFL
+process types (\textbf{Material}, \textbf{Verbal}, \textbf{Mental}, and
+\textbf{Relational}). All automated counts were cross-checked against
+some local KWIC concordances to catch inflated counts.
+
+\section{Results}\label{results}
+
+\subsection{Overall Agency Hieracrcy and SFL Process
+Distribution}\label{overall-agency-hieracrcy-and-sfl-process-distribution}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.4512}}
+  >{\centering\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0732}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1098}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0976}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0610}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1098}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.0976}}@{}}
+\caption{Syntactic Actor vs.~Goal distribution across EU and US
+subcorpora. \emph{Note:} \protect\texttt{n} denotes raw
+dependency-parsed clause-role counts; percentages represent each role's
+share of \protect\texttt{Total} instances within that actor group and
+subcorpus.}\label{tbl-agency}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Actor Group
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Corpus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Actor (n)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Goal (n)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Total
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Actor (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Goal (\%)
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Actor Group
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Corpus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Actor (n)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Goal (n)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Total
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Actor (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Goal (\%)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+EU Regulators \& Institutions & EU & 2,940 & 584 & 3,524 & \textbf{83.4}
+& 16.6 \\
+& US & 3,955 & 818 & 4,773 & \textbf{82.9} & 17.1 \\
+Tech Industry \& Firms & EU & 2,590 & 1,042 & 3,632 & 71.3 & 28.7 \\
+& US & 8,004 & 2,901 & 10,905 & 73.4 & 26.6 \\
+Citizens, Users \& Public & EU & 1,470 & 1,162 & 2,632 & 55.9 &
+\textbf{44.1} \\
+& US & 2,926 & 2,155 & 5,081 & 57.6 & \textbf{42.4} \\
+\end{longtable}
+
+Across all role-process instances (9,788 in the EU subcorpus; 20,759 in
+the US subcorpus), EU and US news coverage display a remarkably similar
+hierarchy of agency. In both subcorpora, regulatory institutions are
+predominantly cast as active Actors (83.4\% in EU; 82.9\% in US),
+followed by technology firms (71.3\% in EU; 73.4\% in US), whereas the
+public shows a substantially higher Goal share (44.1\% in EU; 42.4\% in
+US)---meaning citizens and users appear on the receiving end of clauses
+much more often than regulators or firms.
+
+\subsection{Regulatory Enforcement, Institutional Support and Corporate
+Lobbying}\label{regulatory-enforcement-institutional-support-and-corporate-lobbying}
+
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0541}}
+  >{\centering\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.0811}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1216}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1351}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1486}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.4595}}@{}}
+\caption{Top 10 Goal verbs across focal social actor groups in the EU
+and US subcorpora. \emph{Note:} \protect\texttt{Count} shows raw hits
+and \protect\texttt{pmw} denotes normalized frequency per million words
+(accounting for subcorpus size: \textasciitilde721k words in EU
+vs.~\textasciitilde1.58M words in US). \protect\texttt{Process}
+indicates the Hallidayan SFL process type, and
+\protect\texttt{Target\ Breakdown} gives raw hit counts by affected
+group (\protect\texttt{Citizens}, \protect\texttt{Tech},
+\protect\texttt{EU}).}\label{tbl-verbs}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+Rank
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Corpus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Goal Verb
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Process
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Count (pmw)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Target Breakdown
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\centering
+Rank
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Corpus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Goal Verb
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Process
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Count (pmw)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Target Breakdown
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & EU & \emph{protect} & Material & \textbf{150} (207.9) & Citizens
+(137), Tech (12), EU (1) \\
+& US & \emph{require} & Material & \textbf{282} (179.0) & Tech (248),
+Citizens (23), EU (11) \\
+2 & EU & \emph{require} & Material & \textbf{87} (120.6) & Tech (67),
+Citizens (11), EU (9) \\
+& US & \emph{protect} & Material & \textbf{275} (174.6) & Citizens
+(250), Tech (25) \\
+3 & EU & \emph{give} & Material & 69 (95.6) & Citizens (25), Tech (24),
+EU (20) \\
+& US & \emph{give} & Material & 173 (109.8) & Tech (76), Citizens (76),
+EU (21) \\
+4 & EU & \emph{ask} & Verbal & 51 (70.7) & EU (23), Tech (14), Citizens
+(14) \\
+& US & \emph{include} & Relational & 137 (87.0) & Tech (114), EU (12),
+Citizens (11) \\
+5 & EU & \emph{tell} & Verbal & 51 (70.7) & Citizens (23), EU (19), Tech
+(9) \\
+& US & \emph{ask} & Verbal & 118 (74.9) & Tech (68), Citizens (28), EU
+(22) \\
+6 & EU & \emph{support} & Material & \textbf{51} (70.7) & Tech (34),
+Citizens (13), EU (4) \\
+& US & \emph{force} & Material & \textbf{97} (61.6) & Tech (82),
+Citizens (10), EU (5) \\
+7 & EU & \emph{inform} & Verbal & 45 (62.4) & Citizens (39), Tech (4),
+EU (2) \\
+& US & \emph{have} & Relational & 95 (60.3) & Citizens (46), EU (25),
+Tech (24) \\
+8 & EU & \emph{include} & Relational & 44 (61.0) & Tech (26), EU (11),
+Citizens (7) \\
+& US & \emph{leave} & Material & 87 (55.2) & Tech (34), EU (29),
+Citizens (24) \\
+9 & EU & \emph{leave} & Material & 40 (55.4) & Citizens (15), Tech (13),
+EU (12) \\
+& US & \emph{regulate} & Material & \textbf{84} (53.3) & Tech (79),
+Citizens (4), EU (1) \\
+10 & EU & \emph{expect} & Mental & 37 (51.3) & EU (24), Tech (10),
+Citizens (3) \\
+& US & \emph{tell} & Verbal & 72 (45.7) & Citizens (38), EU (18), Tech
+(16) \\
+\end{longtable}
+
+While both subcorpora share the same high-level agency ranking,
+examining specific process verbs reveals sharp transatlantic differences
+in how institutions adress corporations (Table~\ref{tbl-verbs}). In the
+US subcorpus, \textbf{\texttt{require}} is the single most frequent Goal
+verb (\texttt{282} hits, with \texttt{248} targeting
+\texttt{Tech\_Firms}), reinforced by Material verbs like
+\textbf{\texttt{force}} (\texttt{97} hits overall; \texttt{82} targeting
+\texttt{Tech\_Firms}).
+
+US coverage frequently casts EU regulations as something that forces
+\emph{``the EU law forced tech companies to adopt stricter user
+protections''} (\texttt{ocregister.com}, 2024) or that the EU is moving
+to \emph{``force AI companies to be more transparent than ever''}
+(\texttt{arstechnica.com}, 2025) alongside this, debates over whether to
+\textbf{\texttt{regulate}} developers or deployers (\texttt{forbes.com},
+2025) and reporting around \textbf{\texttt{fine}} (\texttt{47.61\ pmw}
+for \texttt{EU\_Regulators} \(\rightarrow\) \texttt{Tech\_Firms}).
+
+In contrast, while \texttt{require} ranks second in EU coverage
+(\texttt{87} hits; \texttt{67} targeting \texttt{Tech\_Firms}), EU
+reporting also use regulatory and oversight verbs like
+\textbf{\texttt{regulate}} with \textbf{\texttt{support}} (\texttt{51}
+hits; \texttt{34} targeting \texttt{Tech\_Firms}, which is not in the US
+top ten). In 2026 EU coverage, \texttt{support} highlights compliance
+assistance and cost relief, saying that it can \emph{``support companies
+as they comply with the AI Act''} (\texttt{pressen.se}, 2026).
+
+\subsection{``Protecting'' Citizens and
+Users}\label{protecting-citizens-and-users}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.4000}}
+  >{\centering\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0500}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0417}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.0750}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.4333}}@{}}
+\caption{Syntactic subject realization in clauses where \emph{protect}
+is the Goal verb (\protect\texttt{EU\ n\ =\ 150};
+\protect\texttt{US\ n\ =\ 275}). \emph{Note:} \protect\texttt{Count}
+indicates raw clause occurrences and \protect\texttt{Share\ (\%)} shows
+the percentage within each subcorpus's total \emph{protect} Goal
+instances (\protect\texttt{n}).}\label{tbl-protect}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+What does the protecting? (\texttt{Actor} of \emph{protect})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Corpus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Count
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Share (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Corpus Example
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+What does the protecting? (\texttt{Actor} of \emph{protect})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Corpus
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Count
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Share (\%)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Corpus Example
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Goal or purpose (\emph{to protect} / \emph{protecting}, no named
+subject) & EU & 123 & \textbf{82.0} & \emph{``\ldots the need to protect
+children from the effects of AI\ldots{}''} \\
+& US & 236 & \textbf{85.8} & \emph{``\ldots updates to consumer law
+{[}\ldots{]} to protect EU citizens\ldots{}''} \\
+Rules, laws, or policies (\emph{rules}, \emph{Act}, \emph{law},
+\emph{regulation}) & EU & 26 & 17.3 & \emph{``\ldots establish rules
+that protect citizens\ldots{}''} \\
+& US & 38 & 13.8 & \emph{``\ldots effectiveness of rules protecting
+minors\ldots{}''} \\
+Named regulator or tech firm (\texttt{EU\_Regulators} /
+\texttt{Tech\_Firms}) & EU & 1 & 0.7 & \emph{``\ldots pledged the US
+giant would protect children online\ldots{}''} \\
+& US & 1 & 0.4 & \emph{``\ldots obliges the commission `to protect the
+public\ldots{}'\,''} \\
+\end{longtable}
+
+Crucially, syntactic inspection of \textbf{\texttt{protect}} shows that
+news coverage rarely depicts regulators or firms as actively protecting
+citizens in real time; instead, protection is framed overwhelmingly as a
+policy objective or an effect of legal rules. Across both corpora,
+\texttt{82.0\%} of EU instances (\texttt{123/150}) and \texttt{85.8\%}
+of US instances (\texttt{236/275}) appear in non-finite purpose,
+infinitive, or gerund clauses---such as announcing updates \emph{``to
+protect European Union citizens''} or citing \emph{``the need to protect
+children''}---while another \texttt{17.3\%} (EU) and \texttt{13.8\%}
+(US) attribute protection directly to inanimate legal instruments
+(\emph{``rules that protect people''}), leaving fewer than \texttt{1\%}
+(\texttt{1} clause per subcorpus) with a direct finite focal
+\texttt{Actor}. Combined with the public's elevated \textbf{Mental}
+Actor share (\texttt{18.4\%} EU; \texttt{18.6\%} US), coverage positions
+citizens primarily as evaluative observers and aspirational
+beneficiaries of regulatory frameworks rather than direct interlocutors
+of accountable actors.
+
+Across both subcorpora, then, transatlantic coverage diverges on whether
+firms are coerced or supported, yet converges in positioning citizens as
+aspirational beneficiaries of abstract legal rules and evaluative
+observers rather than active governance participants.
+
+\section{Discussion}\label{discussion}
+
+Coming back to the research question, the results show that the EU and
+US subcorpora distribute the three focal groups similarly in terms of
+how often they appear as \texttt{Actors} and \texttt{Goals}.
+Interestingly, though not surprisingly---\textbf{Citizens, Users \&
+Public} are cast as \texttt{Goals} far more frequently than regulators
+or tech firms, meaning the public is much more often the recipient of
+actions than the other groups. At the same time, one might have expected
+\textbf{Citizens, Users \& Public} to appear as \texttt{Goals} even more
+often than they actually did; instead, they occupy the \texttt{Actor}
+slot in over half of their mentions (\texttt{55.9\%} in EU;
+\texttt{57.6\%} in US), giving the public a somewhat more active
+presence in coverage than expected---even if much of that activity
+consists of \textbf{Mental} processes (\texttt{\textasciitilde{}18.5\%})
+such as perceiving, fearing, or evaluating AI rather than making
+institutional decisions.
+
+Looking at the process types both subcorpora rely on \textbf{Material}
+processes more than any other category, framing the AI Act primarily
+around concrete actions and impacts. However, the specific verbs and
+targets diverge across regions: US coverage leans heavily on controlling
+Material verbs (\texttt{require}, \texttt{force}, \texttt{regulate})
+directed at \texttt{Tech\_Firms}, whereas EU coverage, pairs
+\texttt{require} with \texttt{support} and directs more \textbf{Verbal}
+processes (\texttt{inform}, \texttt{ask}, \texttt{tell}) toward citizens
+and regulators. By contrast, both corpora treat the public's main
+\texttt{Goal} verb \texttt{protect} in the exact same way: rather than
+depicting named institutions or firms actively protecting citizens in
+real time (\texttt{\textless{}1\%} of clauses), coverage overwhelmingly
+frames protection as a policy aim (\emph{``to protect\ldots{}''}) or an
+effect of words like rules (\emph{``rules that protect\ldots{}''}).
+
+Two methodological caveats to consider. First, because the US subcorpus
+is roughly twice the size of the EU subcorpus (\texttt{1.58M}
+vs.~\texttt{721k} words), raw counts cannot be compared directly without
+normalized rates (\texttt{pmw}). Looking at source material, we can see
+that the US subcorpus is dominated by technically based outlets (e.g
+techcrunch.com, techradar.com etc.) whereas the EU subcorpus is
+dominated by general news outlets (or in this case for some reason
+cyprus-mail.com). Additionally the sources are based upon news sites
+that could be reached by the MediaCloud collections and not behind
+paywalls.
+
+\section{Conclusion}\label{conclusion}
+
+Comparing EU and US news coverage of the EU AI Act (2021--2026) shows
+that both regions use \textbf{Actor} and \textbf{Goal} roles in nearly
+the same proportions. In both corpora, regulators and tech firms most
+often appear as active \textbf{Actors}, while the public is more
+frequently positioned as an affected \textbf{Goal}, or as an observer
+reacting to AI (\texttt{Mental} processes). Where EU and US coverage
+differ is in the verbs applied to tech firms: US reporting leans on
+strict compliance (\texttt{require}, \texttt{force}, \texttt{regulate}),
+whereas EU reporting pairs oversight with business \texttt{support}.
+Across both regions, however, protecting citizens (\texttt{protect}) is
+framed mainly as a goal or an effect of rules rather than a direct
+action by institutions.
+
+\section{References}\label{references}
+
+\setlength{\parindent}{-0.5in}
+\setlength{\leftskip}{0.5in}
+
+Baroni, M., Kilgarriff, A., Pomikálek, J., \& Rychlý, P. (2006).
+WebBootCaT: A web tool for instant corpora. In E. Corino, C. Marello, \&
+C. Onesti (Eds.), \emph{Proceedings of the 12th EURALEX International
+Congress} (pp.~123--132). Edizioni dell'Orso.
+
+European Commission. (2018). \emph{Artificial intelligence for Europe}
+(COM(2018) 237 final). EUR-Lex.
+https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2018:237:FIN
+
+European Commission. (2020). \emph{White paper on artificial
+intelligence: A European approach to excellence and trust} (COM(2020) 65
+final). EUR-Lex.
+https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2020:65:FIN
+
+European Commission. (2021). \emph{Proposal for a Regulation of the
+European Parliament and of the Council laying down harmonised rules on
+artificial intelligence (Artificial Intelligence Act) and amending
+certain Union legislative acts} (COM(2021) 206 final). EUR-Lex.
+https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0206
+
+European Parliament, \& Council of the European Union. (2024).
+Regulation (EU) 2024/1689 of the European Parliament and of the Council
+of 13 June 2024 laying down harmonised rules on artificial intelligence
+(Artificial Intelligence Act). \emph{Official Journal of the European
+Union}, \emph{L}, 2024/1689. http://data.europa.eu/eli/reg/2024/1689/oj
+
+European Parliament, \& Council of the European Union. (2026).
+Regulation (EU) 2026/1744 of the European Parliament and of the Council
+of 8 July 2026 amending Regulations (EU) 2018/1139, (EU) 2023/1230 and
+(EU) 2024/1689 (Digital Omnibus on AI). \emph{Official Journal of the
+European Union}, \emph{L}, 2026/1744.
+http://data.europa.eu/eli/reg/2026/1744/oj
+
+Halliday, M. A. K., \& Matthiessen, C. M. I. M. (2014). \emph{Halliday's
+introduction to functional grammar} (4th ed.). Routledge.
+https://doi.org/10.4324/9780203783771
+
+High-Level Expert Group on Artificial Intelligence. (2019). \emph{Ethics
+guidelines for trustworthy AI}. European Commission.
+https://doi.org/10.2759/346720
+
+Honnibal, M., Montani, I., Van Landeghem, S., \& Boyd, A. (2020).
+\emph{spaCy: Industrial-strength natural language processing in Python}
+{[}Computer software{]}. Zenodo. https://doi.org/10.5281/zenodo.1212303
+
+MarketsandMarkets. (2026). \emph{Europe artificial intelligence (AI)
+market -- Forecast to 2031}.
+https://www.marketsandmarkets.com/Market-Reports/europe-artificial-intelligence-market-41315867.html
+
+Roberts, H., Bhargava, R., Valiukas, L., Jen, D., Malik, M. M., Bishop,
+C. S., Ndulue, E. B., Dave, A., Clark, J., Etling, B., Faris, R., Shah,
+A., Rubinovitz, J., Hope, A., D'Ignazio, C., Bermejo, F., Benkler, Y.,
+\& Zuckerman, E. (2021). Media Cloud: Massive open source collection of
+global news on the open web. \emph{Proceedings of the International AAAI
+Conference on Web and Social Media}, \emph{15}(1), 1025--1033.
+https://doi.org/10.1609/icwsm.v15i1.18127
+
+Statista. (n.d.). \emph{Artificial intelligence -- Worldwide}. Retrieved
+December 4, 2026, from
+https://www.statista.com/outlook/tmo/artificial-intelligence/worldwide
+
+\par
+\setlength{\parindent}{0pt}
+\setlength{\leftskip}{0pt}
+
+\section{Appendix}\label{appendix}
+
+\subsection{Appendix A: Focal Group and SFL Process
+Mappings}\label{sec-appendix-mappings}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.2544}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.7456}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Focal Group
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Assigned Head Lemmas \& Modifiers
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+EU Regulators \& Institutions (\texttt{EU\_Regulators}) & brussels,
+e.u., eu, eurocrat, europe, mep; authority, bloc, commission,
+commissioner, council, lawmaker, legislator, minister, official,
+parliament, policymaker, presidency, regulator, watchdog; union (with
+\emph{european/eu}), state (with \emph{member}), office (with
+\emph{ai}). \emph{Excluded when modified by non-EU terms:} america,
+american, australia, australian, beijing, biden, brazil, brazilian,
+britain, british, california, canada, canadian, china, chinese,
+congress, congressional, federal, ftc, india, indian, japan, japanese,
+russia, russian, sec, senate, state-level, trump, u.k., u.s., uk, united
+states, us, white. \\
+Tech Industry \& Firms (\texttt{Tech\_Firms}) & business, chipmaker,
+company, corporation, deployer, developer, enterprise, firm, industry
+(excluding creative/media/non-tech sectors), platform, provider,
+start-up, startup, vendor; tech (with \emph{big/giant/us}), giant (with
+\emph{tech/ai/digital/silicon/us/internet/cloud}), maker (with
+\emph{ai/model/chip/software/chatbot/tool/system}). \emph{Named
+entities:} alphabet, amazon, anthropic, apple (capitalized
+\texttt{PROPN} only), bytedance, cohere, deepmind, facebook, google,
+huggingface, ibm, meta, microsoft, mistral, nvidia, openai, tiktok. \\
+Citizens, Users \& Public (\texttt{Citizens\_Public}) & artist, author,
+child, citizen, citizenry, consumer, creator, customer, employee,
+european (plural noun \emph{Europeans}), human, individual, journalist,
+minor, patient, people, person, public, resident, society, student,
+user, voter, worker; activist, advocate, body, group, ngo,
+organisation/organization (when modified by \emph{advocacy, civil,
+consumer, digital, human, ngo, privacy,} or \emph{rights}). \\
+\end{longtable}
+}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.1584}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.8416}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+SFL Process Type
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Assigned Verb Lemmas
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Verbal & accuse, add, advise, allege, announce, answer, argue, ask,
+blame, call, cite, claim, comment, complain, confirm,
+criticise/criticize, debate, declare, demand, deny, describe, detail,
+disclose, discuss, emphasise/emphasize, explain, express, highlight,
+inform, insist, lobby, mention, negotiate, note, notify, outline,
+petition, pledge, point, praise, promise, propose, publish, question,
+recommend, reply, report, respond, say, slam, speak, state, stress,
+suggest, talk, tell, threaten, urge, voice, vow, warn, welcome, write \\
+Mental & accept, agree, aim, assess, believe, care, choose, consider,
+decide, disagree, discover, doubt, enjoy, evaluate, expect, experience,
+fear, feel, find, hate, hear, hope, imagine, intend, judge, know, learn,
+like, love, notice, perceive, plan, prefer, realise/realize,
+recognise/recognize, reject, see, seek, suffer, suspect, think, trust,
+understand, view, want, watch, wonder, worry \\
+Relational & act, appear, be, bear, become, belong, carry, comprise,
+consist, constitute, contain, demonstrate, depend, differ, entail,
+equal, exist, face, have, hold, include, indicate, involve, lack, look,
+mark, match, mean, need, own, pose, possess, prove, reflect, rely,
+remain, represent, resemble, reveal, seem, serve, show, sound, stand,
+vary \\
+Material & All other open-class lexical verbs not matched above (e.g.,
+adopt, allow, ban, build, comply, create, deploy, enforce, fine, force,
+give, harm, implement, launch, leave, make, protect, provide, regulate,
+require, restrict, support, train, use). \\
+\end{longtable}
+}
+
+\subsection{Appendix A: Data Collection and URL
+Extraction}\label{sec-appendix-data}
+
+Article URLs were collected from \textbf{Media Cloud} across a five-year
+window (\texttt{2021–2026}) using Boolean search queries targeting
+English-language coverage of the EU AI Act (e.g.,
+\texttt{"EU\ AI\ Act"\ OR\ "European\ Union\ AI\ Act"\ OR\ "Artificial\ Intelligence\ Act"}),
+filtered separately by \textbf{European Union} and \textbf{United
+States} national/regional media collections.
+
+
+
+
+\end{document}

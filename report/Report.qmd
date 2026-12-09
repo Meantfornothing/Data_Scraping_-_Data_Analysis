@@ -1,0 +1,199 @@
+---
+title: "Exploring Transatlantic Media Framing of the EU AI Act"
+author: "Your Name"
+date: today
+format:
+  pdf:
+    toc: true
+    number-sections: true
+    keep-tex: true
+execute:
+  echo: false
+  warning: false
+---
+# Introduction
+In 2018 the European Union adopted its first AI strategy: "Artificial Intelligence for Europe" (European Commission, 2018). This then, later that year lead to the High-Level Expert Group on Artificial Intelligence (HLEG) was set up. A year later HLEG published "Ethics Guidelines for Trustworthy AI" (HLEG, 2019), which laid the groundwork for trust and human-centric framing that future work would be based on. 
+
+Another year goes and in February 2020 the European commission published "White Paper on Artificial Intelligence - A European approach to excellence and trust" (European Commission, 2020), which launched a consultation with Member States and stakeholders on how to address future AI development. This is usually quoted as the starting point of the AI Act's legislative story. 
+
+Further a year a later, April 2021, the Commission published the proposal for the AI Regulation "Fostering a European approach to Artificial Intelligence, COM(2021)206 (European Commission, 2021). This is when the world was introduced to was what would become the AI Act and it established the risk based approach. 
+
+In December 2022 Council of the EU endorsed the draft of the AI Act, clearing way for final negotiations. In July 2024 final texts where published and a month later the AI Act entered into force (European Parliament & Council of the European Union, 2024) with obligations being phased, such as general purpose AI obligations starting in August 2025 and high-risk systems by 2027-2028. To this there was also an Digital Omnibus on AI, regulation (EU) 2026/1744 added and coming into force in late July 2026 (European Parliament & Council of the European Union, 2026). 
+The proposals first released in 2021 were perhaps not as hotly discussed as the AI act were in 2024, but this has to do with, at least in some capacity, with the growth of Large Language Models, which have seen a huge surge since OpenAI released ChatGPT in November 2022.
+
+According to Statista (n.d.), the global artificial intelligence industry exceeded $700 billion in valuation by the end of 2026. An industry led by USA, meaning they have high stakes in its success, might look at the AI Act differently than the EU, who has been quoted as a $139 billion market (roughly 20%) for the US AI companies (MarketsandMarkets, 2026). 
+
+Because the United States leads global AI development while the European Union serves both as a major export market and as someone who has taken the lead in AI legislation, media outlets on opposite sides of the Atlantic have distinct economic and regulatory stakes in how the AI Act is portrayed. 
+
+Rather than reporting these developments neutrally, news articles shape reader interpretation through a range of persuasive linguistic strategies, including lexical choices and naming practices (such as framing companies collectively as "Big Tech" versus naming individual firms, or selecting loaded verbs like "lobby"). While acknowledging that standalone lexical choices and metaphors contribute significantly to media framing, this study focuses specifically on the grammar of semantic transitivity, examining who acts upon whom and through which verb processes: how clauses assign active Actor versus affected Goal roles across different Process types to encode agency, responsibility, and vulnerability (Halliday & Matthiessen, 2014). Applying a corpus-assisted discourse studies (CADS) approach to EU and US news coverage from 2021 to 2026, the analysis examines three core social actor groups; regulatory institutions, technology firms, and the public—guided by two research questions:
+
+- RQ: How do EU and US news outlets distribute active Actor versus affected Goal roles and associated SFL process types across regulatory institutions, technology firms, and the public when covering the EU AI Act?
+
+
+# Methodology
+
+## Corpus Compilation and Preprocessing
+
+The corpus comprises of approximately 2.34 million words of English-language news coverage of the EU AI Act (2021–2026), split into an EU subcorpus (~721,000 words) and a US subcorpus (~1.58 million words). Article URLs were retrieved via Media Cloud (Roberts et al., 2021) using regional outlet collections and scraped via Sketch Engine (Baroni et al., 2006; Kilgarriff et al., 2014; see @sec-appendix-data for query parameters and collection details).
+
+Because web-scraped news articles often contain things like newsletter prompts, cookie notices, and affiliate disclaimers, sentence-level deduplication was applied during Sketch Engine compilation as well as in Python. Finally, British and Irish spellings were standardized to US equivalents, and normalized per-million-word (`pmw`) rates were calculated to account for the larger US subcorpus.
+
+## Dependency Parsing and SFL Process Mapping
+
+Exploratory grammatical checks in Sketch Engine (Word Sketch Difference and concordances) guided the design of a local Python pipeline built around `spaCy` (`en_core_web_sm`; Honnibal et al., 2020), developed iteratively through AI-assisted scripting and manual concordance verification. Focal social actors were grouped into three categories; **EU Regulators & Institutions** (`EU_Regulators`), **Tech Industry & Firms** (`Tech_Firms`, including named AI companies), and **Citizens, Users & Public** (`Citizens_Public`) using regional modifier filters (`EU` vs. `non-EU`) to prevent non-EU bodies such as the US Congress or FTC from being misclassified as EU regulators (see @sec-appendix-mappings for details on how focal groups and process types were defined).
+
+From each clause, the parser extracted active **Actor** roles (active subjects `nsubj` and passive `agent` phrases) and affected **Goal** roles (direct objects `dobj`, passive subjects `nsubjpass`, and `dative` recipients), while excluding pre-nominal modifiers (`amod`, such as *"evolving regulations"*). Extracted verbs were then mapped onto Hallidayan SFL process types (**Material**, **Verbal**, **Mental**, and **Relational**). All automated counts were cross-checked against some local KWIC concordances to catch inflated counts.
+
+
+
+# Results
+
+
+
+## Overall Agency Hieracrcy and SFL Process Distribution
+
+| Actor Group | Corpus | Actor (n) | Goal (n) | Total | Actor (%) | Goal (%) |
+| ------------------------------------- | :----: | --------: | -------: | ----: | --------: | -------: |
+| EU Regulators & Institutions | EU | 2,940 | 584 | 3,524 | **83.4** | 16.6 |
+| | US | 3,955 | 818 | 4,773 | **82.9** | 17.1 |
+| Tech Industry & Firms | EU | 2,590 | 1,042 | 3,632 | 71.3 | 28.7 |
+| | US | 8,004 | 2,901 | 10,905 | 73.4 | 26.6 |
+| Citizens, Users & Public | EU | 1,470 | 1,162 | 2,632 | 55.9 | **44.1** |
+| | US | 2,926 | 2,155 | 5,081 | 57.6 | **42.4** |
+
+: Syntactic Actor vs. Goal distribution across EU and US subcorpora. *Note:* `n` denotes raw dependency-parsed clause-role counts; percentages represent each role's share of `Total` instances within that actor group and subcorpus. {#tbl-agency}
+
+Across all role-process instances (9,788 in the EU subcorpus; 20,759 in the US subcorpus), EU and US news coverage display a remarkably similar hierarchy of agency. In both subcorpora, regulatory institutions are predominantly cast as active Actors (83.4% in EU; 82.9% in US), followed by technology firms (71.3% in EU; 73.4% in US), whereas the public shows a substantially higher Goal share (44.1% in EU; 42.4% in US)—meaning citizens and users appear on the receiving end of clauses much more often than regulators or firms.
+
+## Regulatory Enforcement, Institutional Support and Corporate Lobbying
+
+
+
+| Rank | Corpus | Goal Verb | Process | Count (pmw) | Target Breakdown |
+| :--: | :----: | :-------- | :--------- | ----------: | :--------------------------------- |
+| 1 | EU | *protect* | Material | **150** (207.9) | Citizens (137), Tech (12), EU (1) |
+| | US | *require* | Material | **282** (179.0) | Tech (248), Citizens (23), EU (11) |
+| 2 | EU | *require* | Material | **87** (120.6) | Tech (67), Citizens (11), EU (9) |
+| | US | *protect* | Material | **275** (174.6) | Citizens (250), Tech (25) |
+| 3 | EU | *give* | Material | 69 (95.6) | Citizens (25), Tech (24), EU (20) |
+| | US | *give* | Material | 173 (109.8) | Tech (76), Citizens (76), EU (21) |
+| 4 | EU | *ask* | Verbal | 51 (70.7) | EU (23), Tech (14), Citizens (14) |
+| | US | *include* | Relational | 137 (87.0) | Tech (114), EU (12), Citizens (11) |
+| 5 | EU | *tell* | Verbal | 51 (70.7) | Citizens (23), EU (19), Tech (9) |
+| | US | *ask* | Verbal | 118 (74.9) | Tech (68), Citizens (28), EU (22) |
+| 6 | EU | *support* | Material | **51** (70.7) | Tech (34), Citizens (13), EU (4) |
+| | US | *force* | Material | **97** (61.6) | Tech (82), Citizens (10), EU (5) |
+| 7 | EU | *inform* | Verbal | 45 (62.4) | Citizens (39), Tech (4), EU (2) |
+| | US | *have* | Relational | 95 (60.3) | Citizens (46), EU (25), Tech (24) |
+| 8 | EU | *include* | Relational | 44 (61.0) | Tech (26), EU (11), Citizens (7) |
+| | US | *leave* | Material | 87 (55.2) | Tech (34), EU (29), Citizens (24) |
+| 9 | EU | *leave* | Material | 40 (55.4) | Citizens (15), Tech (13), EU (12) |
+| | US | *regulate* | Material | **84** (53.3) | Tech (79), Citizens (4), EU (1) |
+| 10 | EU | *expect* | Mental | 37 (51.3) | EU (24), Tech (10), Citizens (3) |
+| | US | *tell* | Verbal | 72 (45.7) | Citizens (38), EU (18), Tech (16) |
+
+: Top 10 Goal verbs across focal social actor groups in the EU and US subcorpora. *Note:* `Count` shows raw hits and `pmw` denotes normalized frequency per million words (accounting for subcorpus size: ~721k words in EU vs. ~1.58M words in US). `Process` indicates the Hallidayan SFL process type, and `Target Breakdown` gives raw hit counts by affected group (`Citizens`, `Tech`, `EU`). {#tbl-verbs}
+
+
+
+
+
+
+While both subcorpora share the same high-level agency ranking, examining specific process verbs reveals sharp transatlantic differences in how institutions adress corporations (@tbl-verbs). In the US subcorpus, **`require`** is the single most frequent Goal verb (`282` hits, with `248` targeting `Tech_Firms`), reinforced by Material verbs like **`force`** (`97` hits overall; `82` targeting `Tech_Firms`). 
+
+US coverage frequently casts EU regulations as something that forces *"the EU law forced tech companies to adopt stricter user protections"* (`ocregister.com`, 2024) or that the EU is moving to *"force AI companies to be more transparent than ever"* (`arstechnica.com`, 2025) alongside this, debates over whether to **`regulate`** developers or deployers (`forbes.com`, 2025) and reporting around **`fine`** (`47.61 pmw` for `EU_Regulators` $\rightarrow$ `Tech_Firms`).
+
+In contrast, while `require` ranks second in EU coverage (`87` hits; `67` targeting `Tech_Firms`), EU reporting also use regulatory and oversight verbs like **`regulate`** with **`support`** (`51` hits; `34` targeting `Tech_Firms`, which is not in the US top ten). In 2026 EU coverage, `support` highlights compliance assistance and cost relief, saying that it can *"support companies as they comply with the AI Act"* (`pressen.se`, 2026).
+
+
+## "Protecting" Citizens and Users
+
+| What does the protecting? (`Actor` of *protect*) | Corpus | Count | Share (%) | Corpus Example |
+| :----------------------------------------------- | :----: | ----: | --------: | :--------------------------------------------------- |
+| Goal or purpose (*to protect* / *protecting*, no named subject) | EU | 123 | **82.0** | *"...the need to protect children from the effects of AI..."* |
+| | US | 236 | **85.8** | *"...updates to consumer law [...] to protect EU citizens..."* |
+| Rules, laws, or policies (*rules*, *Act*, *law*, *regulation*) | EU | 26 | 17.3 | *"...establish rules that protect citizens..."* |
+| | US | 38 | 13.8 | *"...effectiveness of rules protecting minors..."* |
+| Named regulator or tech firm (`EU_Regulators` / `Tech_Firms`) | EU | 1 | 0.7 | *"...pledged the US giant would protect children online..."* |
+| | US | 1 | 0.4 | *"...obliges the commission 'to protect the public...'"* |
+
+: Syntactic subject realization in clauses where *protect* is the Goal verb (`EU n = 150`; `US n = 275`). *Note:* `Count` indicates raw clause occurrences and `Share (%)` shows the percentage within each subcorpus's total *protect* Goal instances (`n`). {#tbl-protect}
+
+Crucially, syntactic inspection of **`protect`** shows that news coverage rarely depicts regulators or firms as actively protecting citizens in real time; instead, protection is framed overwhelmingly as a policy objective or an effect of legal rules. Across both corpora, `82.0%` of EU instances (`123/150`) and `85.8%` of US instances (`236/275`) appear in non-finite purpose, infinitive, or gerund clauses—such as announcing updates *"to protect European Union citizens"* or citing *"the need to protect children"*—while another `17.3%` (EU) and `13.8%` (US) attribute protection directly to inanimate legal instruments (*"rules that protect people"*), leaving fewer than `1%` (`1` clause per subcorpus) with a direct finite focal `Actor`. Combined with the public's elevated **Mental** Actor share (`18.4%` EU; `18.6%` US), coverage positions citizens primarily as evaluative observers and aspirational beneficiaries of regulatory frameworks rather than direct interlocutors of accountable actors.
+
+Across both subcorpora, then, transatlantic coverage diverges on whether firms are coerced or supported, yet converges in positioning citizens as aspirational beneficiaries of abstract legal rules and evaluative observers rather than active governance participants.
+
+# Discussion
+
+
+Coming back to the research question, the results show that the EU and US subcorpora distribute the three focal groups similarly in terms of how often they appear as `Actors` and `Goals`. Interestingly, though not surprisingly—**Citizens, Users & Public** are cast as `Goals` far more frequently than regulators or tech firms, meaning the public is much more often the recipient of actions than the other groups. At the same time, one might have expected **Citizens, Users & Public** to appear as `Goals` even more often than they actually did; instead, they occupy the `Actor` slot in over half of their mentions (`55.9%` in EU; `57.6%` in US), giving the public a somewhat more active presence in coverage than expected—even if much of that activity consists of **Mental** processes (`~18.5%`) such as perceiving, fearing, or evaluating AI rather than making institutional decisions.
+
+Looking at the process types both subcorpora rely on **Material** processes more than any other category, framing the AI Act primarily around concrete actions and impacts. However, the specific verbs and targets diverge across regions: US coverage leans heavily on controlling Material verbs (`require`, `force`, `regulate`) directed at `Tech_Firms`, whereas EU coverage, pairs `require` with `support` and directs more **Verbal** processes (`inform`, `ask`, `tell`) toward citizens and regulators. By contrast, both corpora treat the public's main `Goal` verb `protect` in the exact same way: rather than depicting named institutions or firms actively protecting citizens in real time (`<1%` of clauses), coverage overwhelmingly frames protection as a policy aim (*"to protect..."*) or an effect of words like rules (*"rules that protect..."*).
+
+Two methodological caveats to consider. First, because the US subcorpus is roughly twice the size of the EU subcorpus (`1.58M` vs. `721k` words), raw counts cannot be compared directly without normalized rates (`pmw`). Looking at source material, we can see that the US subcorpus is dominated by technically based outlets (e.g techcrunch.com, techradar.com etc.) whereas the EU subcorpus is dominated by general news outlets (or in this case for some reason cyprus-mail.com). Additionally the sources are based upon news sites that could be reached by the MediaCloud collections and not behind paywalls.
+
+
+# Conclusion
+
+Comparing EU and US news coverage of the EU AI Act (2021–2026) shows that both regions use **Actor** and **Goal** roles in nearly the same proportions. In both corpora, regulators and tech firms most often appear as active **Actors**, while the public is more frequently positioned as an affected **Goal**, or as an observer reacting to AI (`Mental` processes). Where EU and US coverage differ is in the verbs applied to tech firms: US reporting leans on strict compliance (`require`, `force`, `regulate`), whereas EU reporting pairs oversight with business `support`. Across both regions, however, protecting citizens (`protect`) is framed mainly as a goal or an effect of rules rather than a direct action by institutions.
+
+# References
+
+```{=latex}
+\setlength{\parindent}{-0.5in}
+\setlength{\leftskip}{0.5in}
+```
+
+Baroni, M., Kilgarriff, A., Pomikálek, J., & Rychlý, P. (2006). WebBootCaT: A web tool for instant corpora. In E. Corino, C. Marello, & C. Onesti (Eds.), *Proceedings of the 12th EURALEX International Congress* (pp. 123–132). Edizioni dell'Orso.
+
+European Commission. (2018). *Artificial intelligence for Europe* (COM(2018) 237 final). EUR-Lex. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2018:237:FIN
+
+European Commission. (2020). *White paper on artificial intelligence: A European approach to excellence and trust* (COM(2020) 65 final). EUR-Lex. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2020:65:FIN
+
+European Commission. (2021). *Proposal for a Regulation of the European Parliament and of the Council laying down harmonised rules on artificial intelligence (Artificial Intelligence Act) and amending certain Union legislative acts* (COM(2021) 206 final). EUR-Lex. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0206
+
+European Parliament, & Council of the European Union. (2024). Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). *Official Journal of the European Union*, *L*, 2024/1689. http://data.europa.eu/eli/reg/2024/1689/oj
+
+European Parliament, & Council of the European Union. (2026). Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 amending Regulations (EU) 2018/1139, (EU) 2023/1230 and (EU) 2024/1689 (Digital Omnibus on AI). *Official Journal of the European Union*, *L*, 2026/1744. http://data.europa.eu/eli/reg/2026/1744/oj
+
+Halliday, M. A. K., & Matthiessen, C. M. I. M. (2014). *Halliday's introduction to functional grammar* (4th ed.). Routledge. https://doi.org/10.4324/9780203783771
+
+High-Level Expert Group on Artificial Intelligence. (2019). *Ethics guidelines for trustworthy AI*. European Commission. https://doi.org/10.2759/346720
+
+Honnibal, M., Montani, I., Van Landeghem, S., & Boyd, A. (2020). *spaCy: Industrial-strength natural language processing in Python* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.1212303
+
+MarketsandMarkets. (2026). *Europe artificial intelligence (AI) market – Forecast to 2031*. https://www.marketsandmarkets.com/Market-Reports/europe-artificial-intelligence-market-41315867.html
+
+Roberts, H., Bhargava, R., Valiukas, L., Jen, D., Malik, M. M., Bishop, C. S., Ndulue, E. B., Dave, A., Clark, J., Etling, B., Faris, R., Shah, A., Rubinovitz, J., Hope, A., D'Ignazio, C., Bermejo, F., Benkler, Y., & Zuckerman, E. (2021). Media Cloud: Massive open source collection of global news on the open web. *Proceedings of the International AAAI Conference on Web and Social Media*, *15*(1), 1025–1033. https://doi.org/10.1609/icwsm.v15i1.18127
+
+Statista. (n.d.). *Artificial intelligence – Worldwide*. Retrieved December 4, 2026, from https://www.statista.com/outlook/tmo/artificial-intelligence/worldwide
+
+```{=latex}
+\par
+\setlength{\parindent}{0pt}
+\setlength{\leftskip}{0pt}
+```
+
+# Appendix
+
+## Appendix A: Focal Group and SFL Process Mappings {#sec-appendix-mappings}
+
+| Focal Group | Assigned Head Lemmas & Modifiers |
+| :---------------------------- | :------------------------------------------------------------------------------------ |
+| EU Regulators & Institutions (`EU_Regulators`) | brussels, e.u., eu, eurocrat, europe, mep; authority, bloc, commission, commissioner, council, lawmaker, legislator, minister, official, parliament, policymaker, presidency, regulator, watchdog; union (with *european/eu*), state (with *member*), office (with *ai*). *Excluded when modified by non-EU terms:* america, american, australia, australian, beijing, biden, brazil, brazilian, britain, british, california, canada, canadian, china, chinese, congress, congressional, federal, ftc, india, indian, japan, japanese, russia, russian, sec, senate, state-level, trump, u.k., u.s., uk, united states, us, white. |
+| Tech Industry & Firms (`Tech_Firms`) | business, chipmaker, company, corporation, deployer, developer, enterprise, firm, industry (excluding creative/media/non-tech sectors), platform, provider, start-up, startup, vendor; tech (with *big/giant/us*), giant (with *tech/ai/digital/silicon/us/internet/cloud*), maker (with *ai/model/chip/software/chatbot/tool/system*). *Named entities:* alphabet, amazon, anthropic, apple (capitalized `PROPN` only), bytedance, cohere, deepmind, facebook, google, huggingface, ibm, meta, microsoft, mistral, nvidia, openai, tiktok. |
+| Citizens, Users & Public (`Citizens_Public`) | artist, author, child, citizen, citizenry, consumer, creator, customer, employee, european (plural noun *Europeans*), human, individual, journalist, minor, patient, people, person, public, resident, society, student, user, voter, worker; activist, advocate, body, group, ngo, organisation/organization (when modified by *advocacy, civil, consumer, digital, human, ngo, privacy,* or *rights*). |
+
+
+| SFL Process Type | Assigned Verb Lemmas |
+| :--------------- | :------------------------------------------------------------------------------------ |
+| Verbal | accuse, add, advise, allege, announce, answer, argue, ask, blame, call, cite, claim, comment, complain, confirm, criticise/criticize, debate, declare, demand, deny, describe, detail, disclose, discuss, emphasise/emphasize, explain, express, highlight, inform, insist, lobby, mention, negotiate, note, notify, outline, petition, pledge, point, praise, promise, propose, publish, question, recommend, reply, report, respond, say, slam, speak, state, stress, suggest, talk, tell, threaten, urge, voice, vow, warn, welcome, write |
+| Mental | accept, agree, aim, assess, believe, care, choose, consider, decide, disagree, discover, doubt, enjoy, evaluate, expect, experience, fear, feel, find, hate, hear, hope, imagine, intend, judge, know, learn, like, love, notice, perceive, plan, prefer, realise/realize, recognise/recognize, reject, see, seek, suffer, suspect, think, trust, understand, view, want, watch, wonder, worry |
+| Relational | act, appear, be, bear, become, belong, carry, comprise, consist, constitute, contain, demonstrate, depend, differ, entail, equal, exist, face, have, hold, include, indicate, involve, lack, look, mark, match, mean, need, own, pose, possess, prove, reflect, rely, remain, represent, resemble, reveal, seem, serve, show, sound, stand, vary |
+| Material | All other open-class lexical verbs not matched above (e.g., adopt, allow, ban, build, comply, create, deploy, enforce, fine, force, give, harm, implement, launch, leave, make, protect, provide, regulate, require, restrict, support, train, use). |
+
+
+## Appendix A: Data Collection and URL Extraction {#sec-appendix-data}
+
+Article URLs were collected from **Media Cloud** across a five-year window (`2021–2026`) using Boolean search queries targeting English-language coverage of the EU AI Act (e.g., `"EU AI Act" OR "European Union AI Act" OR "Artificial Intelligence Act"`), filtered separately by **European Union** and **United States** national/regional media collections.
+

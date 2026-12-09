@@ -1,0 +1,4 @@
+actor_group,actor_label,EU_Agency_Pct,US_Agency_Pct,Diff_EU_minus_US_Pct,EU_AGR,US_AGR,chi2,p_value,cramers_v
+EU_Regulators,EU Regulators & Institutions,83.4,82.9,0.5,5.03,4.83,0.42,0.5154219737840359,0.0071
+Tech_Firms,Tech Industry & Firms,71.3,73.4,-2.1,2.49,2.76,5.9,0.015157182020566243,0.0201
+Citizens_Public,"Citizens, Users & Public",55.9,57.6,-1.7,1.27,1.36,2.06,0.1510451701759094,0.0163

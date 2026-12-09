@@ -1,0 +1,2222 @@
+corpus,actor_group,role,verb_lemma,process_type,material_subtype,cooc_freq,actor_slot_total,verb_slot_total,pct_of_actor_role,pmw,logDice
+EU,Citizens_Public,Actor,have,Relational,Relational,100,1470,1157,6.8,138.6,10.28
+EU,Citizens_Public,Actor,use,Material,Productive & Commercial,52,1470,522,3.54,72.07,9.74
+EU,Citizens_Public,Actor,make,Material,Productive & Commercial,38,1470,533,2.59,52.67,9.28
+EU,Citizens_Public,Actor,need,Relational,Relational,35,1470,426,2.38,48.51,9.24
+EU,Citizens_Public,Actor,feel,Mental,Mental,28,1470,76,1.9,38.81,9.21
+EU,Citizens_Public,Actor,know,Mental,Mental,26,1470,75,1.77,36.04,9.11
+EU,Citizens_Public,Actor,want,Mental,Mental,24,1470,218,1.63,33.27,8.86
+EU,Citizens_Public,Actor,understand,Mental,Mental,22,1470,86,1.5,30.49,8.86
+EU,Citizens_Public,Actor,create,Material,Productive & Commercial,25,1470,321,1.7,34.65,8.84
+EU,Citizens_Public,Actor,see,Mental,Mental,22,1470,186,1.5,30.49,8.77
+EU,Citizens_Public,Actor,think,Mental,Mental,20,1470,78,1.36,27.72,8.73
+EU,Citizens_Public,Actor,work,Material,General Material,22,1470,274,1.5,30.49,8.69
+EU,Citizens_Public,Actor,take,Material,General Material,24,1470,463,1.63,33.27,8.67
+EU,Citizens_Public,Actor,ask,Verbal,Verbal,17,1470,114,1.16,23.56,8.46
+EU,Citizens_Public,Actor,do,Material,General Material,17,1470,224,1.16,23.56,8.36
+EU,Citizens_Public,Actor,get,Material,General Material,15,1470,114,1.02,20.79,8.28
+EU,Citizens_Public,Actor,receive,Material,General Material,14,1470,85,0.95,19.4,8.2
+EU,Citizens_Public,Actor,say,Verbal,Verbal,34,1470,2879,2.31,47.13,8.0
+EU,Citizens_Public,Actor,trust,Mental,Mental,11,1470,18,0.75,15.25,7.92
+EU,Citizens_Public,Actor,share,Material,General Material,11,1470,67,0.75,15.25,7.87
+EU,Citizens_Public,Actor,provide,Material,Productive & Commercial,12,1470,265,0.82,16.63,7.82
+EU,Citizens_Public,Actor,argue,Verbal,Verbal,11,1470,134,0.75,15.25,7.81
+EU,Citizens_Public,Actor,adapt,Material,General Material,10,1470,39,0.68,13.86,7.76
+EU,Citizens_Public,Actor,find,Mental,Mental,11,1470,221,0.75,15.25,7.74
+EU,Citizens_Public,Actor,spend,Material,Productive & Commercial,10,1470,73,0.68,13.86,7.73
+EU,Citizens_Public,Actor,come,Material,General Material,12,1470,474,0.82,16.63,7.66
+EU,Citizens_Public,Actor,access,Material,General Material,9,1470,26,0.61,12.47,7.62
+EU,Citizens_Public,Actor,engage,Material,General Material,9,1470,33,0.61,12.47,7.62
+EU,Citizens_Public,Actor,experience,Mental,Mental,9,1470,35,0.61,12.47,7.61
+EU,Citizens_Public,Actor,believe,Mental,Mental,9,1470,145,0.61,12.47,7.51
+EU,Citizens_Public,Actor,raise,Material,General Material,9,1470,166,0.61,12.47,7.49
+EU,Citizens_Public,Actor,tell,Verbal,Verbal,10,1470,367,0.68,13.86,7.48
+EU,Citizens_Public,Actor,face,Relational,Relational,9,1470,196,0.61,12.47,7.47
+EU,Citizens_Public,Actor,interact,Material,General Material,8,1470,20,0.54,11.09,7.46
+EU,Citizens_Public,Actor,choose,Mental,Mental,8,1470,46,0.54,11.09,7.43
+EU,Citizens_Public,Actor,remain,Relational,Relational,9,1470,408,0.61,12.47,7.29
+EU,Citizens_Public,Actor,develop,Material,Productive & Commercial,8,1470,210,0.54,11.09,7.29
+EU,Citizens_Public,Actor,post,Material,General Material,7,1470,26,0.48,9.7,7.26
+EU,Citizens_Public,Actor,review,Material,General Material,7,1470,33,0.48,9.7,7.25
+EU,Citizens_Public,Actor,learn,Mental,Mental,7,1470,43,0.48,9.7,7.24
+EU,Citizens_Public,Actor,control,Material,Regulatory & Deontic,7,1470,52,0.48,9.7,7.24
+EU,Citizens_Public,Actor,benefit,Material,Protection & Impact,7,1470,64,0.48,9.7,7.22
+EU,Citizens_Public,Actor,write,Verbal,Verbal,7,1470,112,0.48,9.7,7.18
+EU,Citizens_Public,Actor,look,Relational,Relational,7,1470,127,0.48,9.7,7.17
+EU,Citizens_Public,Actor,report,Verbal,Verbal,7,1470,156,0.48,9.7,7.14
+EU,Citizens_Public,Actor,begin,Material,General Material,7,1470,166,0.48,9.7,7.13
+EU,Citizens_Public,Actor,discover,Mental,Mental,6,1470,15,0.41,8.32,7.05
+EU,Citizens_Public,Actor,navigate,Material,General Material,6,1470,20,0.41,8.32,7.04
+EU,Citizens_Public,Actor,view,Mental,Mental,6,1470,20,0.41,8.32,7.04
+EU,Citizens_Public,Actor,lose,Material,General Material,6,1470,56,0.41,8.32,7.01
+EU,Citizens_Public,Actor,expect,Mental,Mental,6,1470,64,0.41,8.32,7.0
+EU,Citizens_Public,Actor,try,Material,General Material,6,1470,83,0.41,8.32,6.98
+EU,Citizens_Public,Actor,push,Material,General Material,6,1470,93,0.41,8.32,6.97
+EU,Citizens_Public,Actor,give,Material,General Material,6,1470,171,0.41,8.32,6.9
+EU,Citizens_Public,Actor,call,Verbal,Verbal,6,1470,263,0.41,8.32,6.83
+EU,Citizens_Public,Actor,retain,Material,General Material,5,1470,20,0.34,6.93,6.78
+EU,Citizens_Public,Actor,deal,Material,General Material,5,1470,29,0.34,6.93,6.77
+EU,Citizens_Public,Actor,demand,Verbal,Verbal,5,1470,28,0.34,6.93,6.77
+EU,Citizens_Public,Actor,pay,Material,General Material,5,1470,38,0.34,6.93,6.76
+EU,Citizens_Public,Actor,stop,Material,Regulatory & Deontic,5,1470,47,0.34,6.93,6.75
+EU,Citizens_Public,Actor,end,Material,General Material,5,1470,51,0.34,6.93,6.75
+EU,Citizens_Public,Actor,leave,Material,Productive & Commercial,5,1470,63,0.34,6.93,6.74
+EU,Citizens_Public,Actor,decide,Mental,Mental,5,1470,71,0.34,6.93,6.73
+EU,Citizens_Public,Actor,speak,Verbal,Verbal,5,1470,84,0.34,6.93,6.72
+EU,Citizens_Public,Actor,operate,Material,Productive & Commercial,5,1470,98,0.34,6.93,6.71
+EU,Citizens_Public,Actor,meet,Material,General Material,5,1470,119,0.34,6.93,6.69
+EU,Citizens_Public,Actor,adopt,Material,Regulatory & Deontic,5,1470,133,0.34,6.93,6.68
+EU,Citizens_Public,Actor,reach,Material,General Material,5,1470,155,0.34,6.93,6.66
+EU,Citizens_Public,Actor,produce,Material,Productive & Commercial,5,1470,146,0.34,6.93,6.66
+EU,Citizens_Public,Actor,opt,Material,General Material,4,1470,11,0.27,5.54,6.47
+EU,Citizens_Public,Actor,deserve,Material,General Material,4,1470,10,0.27,5.54,6.47
+EU,Citizens_Public,Actor,wear,Material,General Material,4,1470,9,0.27,5.54,6.47
+EU,Citizens_Public,Actor,complain,Verbal,Verbal,4,1470,20,0.27,5.54,6.46
+EU,Citizens_Public,Actor,file,Material,General Material,4,1470,25,0.27,5.54,6.45
+EU,Citizens_Public,Actor,detect,Material,General Material,4,1470,30,0.27,5.54,6.45
+EU,Citizens_Public,Actor,fear,Mental,Mental,4,1470,29,0.27,5.54,6.45
+EU,Citizens_Public,Actor,criticize,Verbal,Verbal,4,1470,35,0.27,5.54,6.44
+EU,Citizens_Public,Actor,accuse,Verbal,Verbal,4,1470,38,0.27,5.54,6.44
+EU,Citizens_Public,Actor,tend,Material,General Material,4,1470,45,0.27,5.54,6.43
+EU,Citizens_Public,Actor,send,Material,General Material,4,1470,52,0.27,5.54,6.43
+EU,Citizens_Public,Actor,struggle,Material,General Material,4,1470,46,0.27,5.54,6.43
+EU,Citizens_Public,Actor,join,Material,General Material,4,1470,64,0.27,5.54,6.42
+EU,Citizens_Public,Actor,turn,Material,General Material,4,1470,75,0.27,5.54,6.41
+EU,Citizens_Public,Actor,express,Verbal,Verbal,4,1470,68,0.27,5.54,6.41
+EU,Citizens_Public,Actor,identify,Material,General Material,4,1470,85,0.27,5.54,6.4
+EU,Citizens_Public,Actor,discuss,Verbal,Verbal,4,1470,89,0.27,5.54,6.39
+EU,Citizens_Public,Actor,consider,Mental,Mental,4,1470,99,0.27,5.54,6.38
+EU,Citizens_Public,Actor,put,Material,General Material,4,1470,108,0.27,5.54,6.38
+EU,Citizens_Public,Actor,become,Relational,Relational,5,1470,513,0.34,6.93,6.37
+EU,Citizens_Public,Actor,appear,Relational,Relational,4,1470,116,0.27,5.54,6.37
+EU,Citizens_Public,Actor,start,Material,General Material,4,1470,132,0.27,5.54,6.35
+EU,Citizens_Public,Actor,sign,Material,General Material,4,1470,145,0.27,5.54,6.34
+EU,Citizens_Public,Actor,seek,Mental,Mental,4,1470,153,0.27,5.54,6.34
+EU,Citizens_Public,Actor,move,Material,General Material,4,1470,155,0.27,5.54,6.33
+EU,Citizens_Public,Actor,continue,Material,General Material,4,1470,220,0.27,5.54,6.28
+EU,Citizens_Public,Actor,go,Material,General Material,4,1470,296,0.27,5.54,6.21
+EU,Citizens_Public,Actor,bypass,Material,Regulatory & Deontic,3,1470,8,0.2,4.16,6.06
+EU,Citizens_Public,Actor,perceive,Mental,Mental,3,1470,4,0.2,4.16,6.06
+EU,Citizens_Public,Actor,behave,Material,General Material,3,1470,8,0.2,4.16,6.06
+EU,Citizens_Public,Actor,collaborate,Material,General Material,3,1470,17,0.2,4.16,6.05
+EU,Citizens_Public,Actor,bear,Relational,Relational,3,1470,11,0.2,4.16,6.05
+EU,Citizens_Public,Actor,distinguish,Material,General Material,3,1470,12,0.2,4.16,6.05
+EU,Citizens_Public,Actor,wait,Material,General Material,3,1470,17,0.2,4.16,6.05
+EU,Citizens_Public,Actor,live,Material,General Material,3,1470,14,0.2,4.16,6.05
+EU,Citizens_Public,Actor,like,Mental,Mental,3,1470,17,0.2,4.16,6.05
+EU,Citizens_Public,Actor,miss,Material,General Material,3,1470,18,0.2,4.16,6.05
+EU,Citizens_Public,Actor,caution,Material,General Material,3,1470,18,0.2,4.16,6.05
+EU,Citizens_Public,Actor,buy,Material,Productive & Commercial,3,1470,20,0.2,4.16,6.04
+EU,Citizens_Public,Actor,solve,Material,General Material,3,1470,21,0.2,4.16,6.04
+EU,Citizens_Public,Actor,perform,Material,General Material,3,1470,28,0.2,4.16,6.04
+EU,Citizens_Public,Actor,hear,Mental,Mental,3,1470,27,0.2,4.16,6.04
+EU,Citizens_Public,Actor,stay,Material,General Material,3,1470,25,0.2,4.16,6.04
+EU,Citizens_Public,Actor,conduct,Material,General Material,3,1470,26,0.2,4.16,6.04
+EU,Citizens_Public,Actor,answer,Verbal,Verbal,3,1470,31,0.2,4.16,6.03
+EU,Citizens_Public,Actor,vote,Material,General Material,3,1470,36,0.2,4.16,6.03
+EU,Citizens_Public,Actor,place,Material,General Material,3,1470,50,0.2,4.16,6.02
+EU,Citizens_Public,Actor,manage,Material,General Material,3,1470,48,0.2,4.16,6.02
+EU,Citizens_Public,Actor,demonstrate,Relational,Relational,3,1470,52,0.2,4.16,6.01
+EU,Citizens_Public,Actor,welcome,Verbal,Verbal,3,1470,53,0.2,4.16,6.01
+EU,Citizens_Public,Actor,improve,Material,General Material,3,1470,62,0.2,4.16,6.0
+EU,Citizens_Public,Actor,rely,Relational,Relational,3,1470,79,0.2,4.16,5.99
+EU,Citizens_Public,Actor,depend,Relational,Relational,3,1470,74,0.2,4.16,5.99
+EU,Citizens_Public,Actor,enter,Material,General Material,3,1470,86,0.2,4.16,5.98
+EU,Citizens_Public,Actor,claim,Verbal,Verbal,3,1470,86,0.2,4.16,5.98
+EU,Citizens_Public,Actor,drive,Material,General Material,3,1470,112,0.2,4.16,5.96
+EU,Citizens_Public,Actor,publish,Verbal,Verbal,3,1470,109,0.2,4.16,5.96
+EU,Citizens_Public,Actor,grow,Material,General Material,3,1470,111,0.2,4.16,5.96
+EU,Citizens_Public,Actor,explain,Verbal,Verbal,3,1470,123,0.2,4.16,5.95
+EU,Citizens_Public,Actor,follow,Material,Regulatory & Deontic,3,1470,147,0.2,4.16,5.93
+EU,Citizens_Public,Actor,generate,Material,Productive & Commercial,3,1470,157,0.2,4.16,5.92
+EU,Citizens_Public,Actor,set,Material,General Material,3,1470,165,0.2,4.16,5.91
+EU,Citizens_Public,Actor,support,Material,Protection & Impact,3,1470,179,0.2,4.16,5.9
+EU,Citizens_Public,Actor,agree,Mental,Mental,3,1470,221,0.2,4.16,5.86
+EU,Citizens_Public,Actor,warn,Verbal,Verbal,3,1470,224,0.2,4.16,5.86
+EU,Citizens_Public,Goal,protect,Material,Protection & Impact,137,1162,419,11.79,189.89,11.47
+EU,Citizens_Public,Goal,inform,Verbal,Verbal,39,1162,68,3.36,54.06,10.02
+EU,Citizens_Public,Goal,encourage,Material,General Material,21,1162,140,1.81,29.11,9.05
+EU,Citizens_Public,Goal,identify,Material,General Material,22,1162,246,1.89,30.49,9.0
+EU,Citizens_Public,Goal,give,Material,General Material,25,1162,501,2.15,34.65,8.94
+EU,Citizens_Public,Goal,affect,Material,Protection & Impact,20,1162,170,1.72,27.72,8.94
+EU,Citizens_Public,Goal,keep,Material,General Material,20,1162,170,1.72,27.72,8.94
+EU,Citizens_Public,Goal,serve,Relational,Relational,18,1162,64,1.55,24.95,8.91
+EU,Citizens_Public,Goal,tell,Verbal,Verbal,23,1162,467,1.98,31.88,8.85
+EU,Citizens_Public,Goal,benefit,Material,Protection & Impact,15,1162,34,1.29,20.79,8.68
+EU,Citizens_Public,Goal,hire,Material,Productive & Commercial,15,1162,62,1.29,20.79,8.65
+EU,Citizens_Public,Goal,replace,Material,Protection & Impact,15,1162,92,1.29,20.79,8.61
+EU,Citizens_Public,Goal,involve,Relational,Relational,16,1162,190,1.38,22.18,8.6
+EU,Citizens_Public,Goal,leave,Material,Productive & Commercial,15,1162,149,1.29,20.79,8.55
+EU,Citizens_Public,Goal,ask,Verbal,Verbal,14,1162,165,1.2,19.4,8.43
+EU,Citizens_Public,Goal,support,Material,Protection & Impact,13,1162,357,1.12,18.02,8.13
+EU,Citizens_Public,Goal,reach,Material,General Material,11,1162,208,0.95,15.25,8.04
+EU,Citizens_Public,Goal,target,Material,Protection & Impact,10,1162,83,0.86,13.86,8.04
+EU,Citizens_Public,Goal,enable,Material,Protection & Impact,10,1162,149,0.86,13.86,7.97
+EU,Citizens_Public,Goal,trick,Material,General Material,9,1162,11,0.77,12.47,7.97
+EU,Citizens_Public,Goal,employ,Material,General Material,9,1162,22,0.77,12.47,7.96
+EU,Citizens_Public,Goal,bring,Material,General Material,11,1162,313,0.95,15.25,7.93
+EU,Citizens_Public,Goal,require,Material,Regulatory & Deontic,11,1162,463,0.95,15.25,7.79
+EU,Citizens_Public,Goal,empower,Material,Protection & Impact,8,1162,30,0.69,11.09,7.78
+EU,Citizens_Public,Goal,expose,Material,Protection & Impact,8,1162,51,0.69,11.09,7.76
+EU,Citizens_Public,Goal,impact,Material,Protection & Impact,8,1162,70,0.69,11.09,7.73
+EU,Citizens_Public,Goal,put,Material,General Material,9,1162,251,0.77,12.47,7.71
+EU,Citizens_Public,Goal,help,Material,Protection & Impact,8,1162,93,0.69,11.09,7.71
+EU,Citizens_Public,Goal,endanger,Material,Protection & Impact,7,1162,17,0.6,9.7,7.6
+EU,Citizens_Public,Goal,assist,Material,Protection & Impact,7,1162,20,0.6,9.7,7.6
+EU,Citizens_Public,Goal,kill,Material,General Material,7,1162,27,0.6,9.7,7.59
+EU,Citizens_Public,Goal,advise,Verbal,Verbal,7,1162,29,0.6,9.7,7.59
+EU,Citizens_Public,Goal,harm,Material,Protection & Impact,7,1162,30,0.6,9.7,7.59
+EU,Citizens_Public,Goal,train,Material,Productive & Commercial,8,1162,206,0.69,11.09,7.58
+EU,Citizens_Public,Goal,guide,Material,General Material,7,1162,48,0.6,9.7,7.57
+EU,Citizens_Public,Goal,have,Relational,Relational,16,1162,1616,1.38,22.18,7.56
+EU,Citizens_Public,Goal,prepare,Material,General Material,7,1162,58,0.6,9.7,7.55
+EU,Citizens_Public,Goal,safeguard,Material,Protection & Impact,7,1162,68,0.6,9.7,7.54
+EU,Citizens_Public,Goal,send,Material,General Material,7,1162,77,0.6,9.7,7.53
+EU,Citizens_Public,Goal,allow,Material,Regulatory & Deontic,7,1162,125,0.6,9.7,7.48
+EU,Citizens_Public,Goal,provide,Material,Productive & Commercial,9,1162,516,0.77,12.47,7.46
+EU,Citizens_Public,Goal,need,Relational,Relational,8,1162,359,0.69,11.09,7.43
+EU,Citizens_Public,Goal,see,Mental,Mental,8,1162,353,0.69,11.09,7.43
+EU,Citizens_Public,Goal,equip,Material,General Material,6,1162,14,0.52,8.32,7.39
+EU,Citizens_Public,Goal,urge,Verbal,Verbal,6,1162,91,0.52,8.32,7.29
+EU,Citizens_Public,Goal,represent,Relational,Relational,6,1162,134,0.52,8.32,7.25
+EU,Citizens_Public,Goal,resemble,Relational,Relational,5,1162,13,0.43,6.93,7.12
+EU,Citizens_Public,Goal,judge,Mental,Mental,5,1162,15,0.43,6.93,7.12
+EU,Citizens_Public,Goal,teach,Material,General Material,5,1162,22,0.43,6.93,7.11
+EU,Citizens_Public,Goal,record,Material,General Material,5,1162,32,0.43,6.93,7.1
+EU,Citizens_Public,Goal,connect,Material,General Material,5,1162,53,0.43,6.93,7.08
+EU,Citizens_Public,Goal,classify,Material,General Material,5,1162,56,0.43,6.93,7.07
+EU,Citizens_Public,Goal,treat,Material,General Material,5,1162,76,0.43,6.93,7.05
+EU,Citizens_Public,Goal,place,Material,General Material,5,1162,110,0.43,6.93,7.01
+EU,Citizens_Public,Goal,meet,Material,General Material,5,1162,163,0.43,6.93,6.95
+EU,Citizens_Public,Goal,include,Relational,Relational,7,1162,700,0.6,9.7,6.94
+EU,Citizens_Public,Goal,mislead,Material,General Material,4,1162,9,0.34,5.54,6.81
+EU,Citizens_Public,Goal,greet,Material,General Material,4,1162,8,0.34,5.54,6.81
+EU,Citizens_Public,Goal,compensate,Material,General Material,4,1162,9,0.34,5.54,6.81
+EU,Citizens_Public,Goal,dazzle,Material,General Material,4,1162,5,0.34,5.54,6.81
+EU,Citizens_Public,Goal,let,Material,Regulatory & Deontic,4,1162,12,0.34,5.54,6.8
+EU,Citizens_Public,Goal,manipulate,Material,Protection & Impact,4,1162,34,0.34,5.54,6.78
+EU,Citizens_Public,Goal,miss,Material,General Material,4,1162,39,0.34,5.54,6.77
+EU,Citizens_Public,Goal,reshape,Material,General Material,4,1162,62,0.34,5.54,6.74
+EU,Citizens_Public,Goal,push,Material,General Material,4,1162,70,0.34,5.54,6.73
+EU,Citizens_Public,Goal,call,Verbal,Verbal,4,1162,76,0.34,5.54,6.73
+EU,Citizens_Public,Goal,monitor,Material,Regulatory & Deontic,4,1162,74,0.34,5.54,6.73
+EU,Citizens_Public,Goal,transform,Material,General Material,4,1162,83,0.34,5.54,6.72
+EU,Citizens_Public,Goal,prohibit,Material,Regulatory & Deontic,4,1162,87,0.34,5.54,6.71
+EU,Citizens_Public,Goal,recognize,Mental,Mental,4,1162,90,0.34,5.54,6.71
+EU,Citizens_Public,Goal,prevent,Material,General Material,4,1162,132,0.34,5.54,6.66
+EU,Citizens_Public,Goal,show,Relational,Relational,4,1162,145,0.34,5.54,6.65
+EU,Citizens_Public,Goal,offer,Material,Productive & Commercial,4,1162,254,0.34,5.54,6.53
+EU,Citizens_Public,Goal,ensure,Material,General Material,4,1162,327,0.34,5.54,6.46
+EU,Citizens_Public,Goal,deceive,Material,Protection & Impact,3,1162,5,0.26,4.16,6.4
+EU,Citizens_Public,Goal,outsmart,Material,General Material,3,1162,3,0.26,4.16,6.4
+EU,Citizens_Public,Goal,recruit,Material,General Material,3,1162,10,0.26,4.16,6.39
+EU,Citizens_Public,Goal,prosecute,Material,Regulatory & Deontic,3,1162,9,0.26,4.16,6.39
+EU,Citizens_Public,Goal,contact,Material,General Material,3,1162,9,0.26,4.16,6.39
+EU,Citizens_Public,Goal,unite,Material,General Material,3,1162,11,0.26,4.16,6.39
+EU,Citizens_Public,Goal,acquire,Material,Productive & Commercial,3,1162,18,0.26,4.16,6.38
+EU,Citizens_Public,Goal,select,Material,General Material,3,1162,16,0.26,4.16,6.38
+EU,Citizens_Public,Goal,redefine,Material,General Material,3,1162,16,0.26,4.16,6.38
+EU,Citizens_Public,Goal,direct,Material,General Material,3,1162,21,0.26,4.16,6.38
+EU,Citizens_Public,Goal,exclude,Material,General Material,3,1162,24,0.26,4.16,6.37
+EU,Citizens_Public,Goal,engage,Material,General Material,3,1162,24,0.26,4.16,6.37
+EU,Citizens_Public,Goal,exploit,Material,Protection & Impact,3,1162,36,0.26,4.16,6.36
+EU,Citizens_Public,Goal,take,Material,General Material,5,1162,844,0.43,6.93,6.35
+EU,Citizens_Public,Goal,warn,Verbal,Verbal,3,1162,42,0.26,4.16,6.35
+EU,Citizens_Public,Goal,force,Material,Regulatory & Deontic,3,1162,50,0.26,4.16,6.34
+EU,Citizens_Public,Goal,know,Mental,Mental,3,1162,60,0.26,4.16,6.33
+EU,Citizens_Public,Goal,defend,Material,Protection & Impact,3,1162,59,0.26,4.16,6.33
+EU,Citizens_Public,Goal,pay,Material,General Material,3,1162,68,0.26,4.16,6.32
+EU,Citizens_Public,Goal,contain,Relational,Relational,3,1162,66,0.26,4.16,6.32
+EU,Citizens_Public,Goal,stop,Material,Regulatory & Deontic,3,1162,66,0.26,4.16,6.32
+EU,Citizens_Public,Goal,want,Mental,Mental,3,1162,91,0.26,4.16,6.29
+EU,Citizens_Public,Goal,lose,Material,General Material,3,1162,114,0.26,4.16,6.27
+EU,Citizens_Public,Goal,get,Material,General Material,3,1162,181,0.26,4.16,6.19
+EU,Citizens_Public,Goal,ban,Material,Regulatory & Deontic,3,1162,203,0.26,4.16,6.17
+EU,Citizens_Public,Goal,find,Mental,Mental,3,1162,224,0.26,4.16,6.15
+EU,Citizens_Public,Goal,expect,Mental,Mental,3,1162,218,0.26,4.16,6.15
+EU,Citizens_Public,Goal,face,Relational,Relational,3,1162,293,0.26,4.16,6.08
+EU,Citizens_Public,Goal,make,Material,Productive & Commercial,3,1162,644,0.26,4.16,5.77
+EU,Citizens_Public,Goal,create,Material,Productive & Commercial,3,1162,801,0.26,4.16,5.65
+EU,EU_Regulators,Actor,say,Verbal,Verbal,256,2940,2879,8.71,354.83,10.49
+EU,EU_Regulators,Actor,have,Relational,Relational,124,2940,1157,4.22,171.87,9.95
+EU,EU_Regulators,Actor,propose,Verbal,Verbal,69,2940,144,2.35,95.64,9.52
+EU,EU_Regulators,Actor,want,Mental,Mental,53,2940,218,1.8,73.46,9.1
+EU,EU_Regulators,Actor,agree,Mental,Mental,48,2940,221,1.63,66.53,8.96
+EU,EU_Regulators,Actor,approve,Material,Regulatory & Deontic,43,2940,96,1.46,59.6,8.86
+EU,EU_Regulators,Actor,need,Relational,Relational,47,2940,426,1.6,65.14,8.84
+EU,EU_Regulators,Actor,adopt,Material,Regulatory & Deontic,41,2940,133,1.39,56.83,8.77
+EU,EU_Regulators,Actor,reach,Material,General Material,39,2940,155,1.33,54.06,8.69
+EU,EU_Regulators,Actor,call,Verbal,Verbal,34,2940,263,1.16,47.13,8.44
+EU,EU_Regulators,Actor,announce,Verbal,Verbal,31,2940,157,1.05,42.97,8.36
+EU,EU_Regulators,Actor,take,Material,General Material,32,2940,463,1.09,44.35,8.27
+EU,EU_Regulators,Actor,seek,Mental,Mental,26,2940,153,0.88,36.04,8.11
+EU,EU_Regulators,Actor,move,Material,General Material,25,2940,155,0.85,34.65,8.05
+EU,EU_Regulators,Actor,set,Material,General Material,25,2940,165,0.85,34.65,8.04
+EU,EU_Regulators,Actor,warn,Verbal,Verbal,25,2940,224,0.85,34.65,8.02
+EU,EU_Regulators,Actor,make,Material,Productive & Commercial,27,2940,533,0.92,37.42,7.99
+EU,EU_Regulators,Actor,work,Material,General Material,25,2940,274,0.85,34.65,7.99
+EU,EU_Regulators,Actor,try,Material,General Material,22,2940,83,0.75,30.49,7.9
+EU,EU_Regulators,Actor,remain,Relational,Relational,24,2940,408,0.82,33.27,7.88
+EU,EU_Regulators,Actor,consider,Mental,Mental,21,2940,99,0.71,29.11,7.82
+EU,EU_Regulators,Actor,lead,Material,Productive & Commercial,22,2940,278,0.75,30.49,7.81
+EU,EU_Regulators,Actor,pass,Material,Regulatory & Deontic,20,2940,72,0.68,27.72,7.77
+EU,EU_Regulators,Actor,present,Material,General Material,20,2940,106,0.68,27.72,7.75
+EU,EU_Regulators,Actor,give,Material,General Material,19,2940,171,0.65,26.33,7.64
+EU,EU_Regulators,Actor,aim,Mental,Mental,19,2940,177,0.65,26.33,7.64
+EU,EU_Regulators,Actor,negotiate,Verbal,Verbal,18,2940,26,0.61,24.95,7.64
+EU,EU_Regulators,Actor,continue,Material,General Material,19,2940,220,0.65,26.33,7.62
+EU,EU_Regulators,Actor,discuss,Verbal,Verbal,18,2940,89,0.61,24.95,7.61
+EU,EU_Regulators,Actor,publish,Verbal,Verbal,18,2940,109,0.61,24.95,7.6
+EU,EU_Regulators,Actor,go,Material,General Material,19,2940,296,0.65,26.33,7.59
+EU,EU_Regulators,Actor,tell,Verbal,Verbal,19,2940,367,0.65,26.33,7.56
+EU,EU_Regulators,Actor,regulate,Material,Regulatory & Deontic,17,2940,82,0.58,23.56,7.53
+EU,EU_Regulators,Actor,push,Material,General Material,17,2940,93,0.58,23.56,7.52
+EU,EU_Regulators,Actor,launch,Material,Productive & Commercial,17,2940,86,0.58,23.56,7.52
+EU,EU_Regulators,Actor,put,Material,General Material,17,2940,108,0.58,23.56,7.51
+EU,EU_Regulators,Actor,become,Relational,Relational,19,2940,513,0.65,26.33,7.49
+EU,EU_Regulators,Actor,face,Relational,Relational,16,2940,196,0.54,22.18,7.39
+EU,EU_Regulators,Actor,do,Material,General Material,16,2940,224,0.54,22.18,7.37
+EU,EU_Regulators,Actor,prepare,Material,General Material,15,2940,48,0.51,20.79,7.36
+EU,EU_Regulators,Actor,fail,Material,General Material,15,2940,68,0.51,20.79,7.35
+EU,EU_Regulators,Actor,ask,Verbal,Verbal,15,2940,114,0.51,20.79,7.33
+EU,EU_Regulators,Actor,begin,Material,General Material,15,2940,166,0.51,20.79,7.31
+EU,EU_Regulators,Actor,introduce,Material,General Material,14,2940,111,0.48,19.4,7.23
+EU,EU_Regulators,Actor,start,Material,General Material,14,2940,132,0.48,19.4,7.22
+EU,EU_Regulators,Actor,find,Mental,Mental,14,2940,221,0.48,19.4,7.18
+EU,EU_Regulators,Actor,enforce,Material,Regulatory & Deontic,13,2940,21,0.44,18.02,7.17
+EU,EU_Regulators,Actor,meet,Material,General Material,13,2940,119,0.44,18.02,7.12
+EU,EU_Regulators,Actor,look,Relational,Relational,13,2940,127,0.44,18.02,7.12
+EU,EU_Regulators,Actor,focus,Material,General Material,13,2940,159,0.44,18.02,7.1
+EU,EU_Regulators,Actor,come,Material,General Material,14,2940,474,0.48,19.4,7.07
+EU,EU_Regulators,Actor,use,Material,Productive & Commercial,14,2940,522,0.48,19.4,7.05
+EU,EU_Regulators,Actor,vote,Material,General Material,12,2940,36,0.41,16.63,7.05
+EU,EU_Regulators,Actor,confirm,Verbal,Verbal,12,2940,71,0.41,16.63,7.03
+EU,EU_Regulators,Actor,impose,Material,Regulatory & Deontic,12,2940,65,0.41,16.63,7.03
+EU,EU_Regulators,Actor,build,Material,Productive & Commercial,12,2940,106,0.41,16.63,7.01
+EU,EU_Regulators,Actor,argue,Verbal,Verbal,12,2940,134,0.41,16.63,7.0
+EU,EU_Regulators,Actor,believe,Mental,Mental,12,2940,145,0.41,16.63,6.99
+EU,EU_Regulators,Actor,provide,Material,Productive & Commercial,12,2940,265,0.41,16.63,6.94
+EU,EU_Regulators,Actor,scramble,Material,General Material,11,2940,18,0.37,15.25,6.93
+EU,EU_Regulators,Actor,create,Material,Productive & Commercial,12,2940,321,0.41,16.63,6.91
+EU,EU_Regulators,Actor,draw,Material,General Material,11,2940,64,0.37,15.25,6.91
+EU,EU_Regulators,Actor,point,Verbal,Verbal,11,2940,86,0.37,15.25,6.9
+EU,EU_Regulators,Actor,fall,Material,General Material,11,2940,98,0.37,15.25,6.89
+EU,EU_Regulators,Actor,hold,Relational,Relational,11,2940,112,0.37,15.25,6.88
+EU,EU_Regulators,Actor,send,Material,General Material,10,2940,52,0.34,13.86,6.78
+EU,EU_Regulators,Actor,endorse,Material,General Material,10,2940,34,0.34,13.86,6.78
+EU,EU_Regulators,Actor,back,Material,General Material,10,2940,59,0.34,13.86,6.77
+EU,EU_Regulators,Actor,lose,Material,General Material,10,2940,56,0.34,13.86,6.77
+EU,EU_Regulators,Actor,plan,Mental,Mental,10,2940,56,0.34,13.86,6.77
+EU,EU_Regulators,Actor,respond,Verbal,Verbal,10,2940,80,0.34,13.86,6.76
+EU,EU_Regulators,Actor,keep,Material,General Material,10,2940,75,0.34,13.86,6.76
+EU,EU_Regulators,Actor,get,Material,General Material,10,2940,114,0.34,13.86,6.75
+EU,EU_Regulators,Actor,see,Mental,Mental,10,2940,186,0.34,13.86,6.71
+EU,EU_Regulators,Actor,fine,Material,Regulatory & Deontic,9,2940,14,0.31,12.47,6.64
+EU,EU_Regulators,Actor,insist,Verbal,Verbal,9,2940,47,0.31,12.47,6.63
+EU,EU_Regulators,Actor,hop,Material,General Material,9,2940,37,0.31,12.47,6.63
+EU,EU_Regulators,Actor,welcome,Verbal,Verbal,9,2940,53,0.31,12.47,6.62
+EU,EU_Regulators,Actor,act,Relational,Relational,9,2940,69,0.31,12.47,6.61
+EU,EU_Regulators,Actor,support,Material,Protection & Impact,9,2940,179,0.31,12.47,6.56
+EU,EU_Regulators,Actor,develop,Material,Productive & Commercial,9,2940,210,0.31,12.47,6.55
+EU,EU_Regulators,Actor,possess,Relational,Relational,8,2940,16,0.27,11.09,6.47
+EU,EU_Regulators,Actor,position,Material,General Material,8,2940,20,0.27,11.09,6.47
+EU,EU_Regulators,Actor,lag,Material,General Material,8,2940,25,0.27,11.09,6.47
+EU,EU_Regulators,Actor,reject,Mental,Mental,8,2940,40,0.27,11.09,6.46
+EU,EU_Regulators,Actor,examine,Material,General Material,8,2940,38,0.27,11.09,6.46
+EU,EU_Regulators,Actor,promise,Verbal,Verbal,8,2940,44,0.27,11.09,6.46
+EU,EU_Regulators,Actor,struggle,Material,General Material,8,2940,46,0.27,11.09,6.46
+EU,EU_Regulators,Actor,open,Material,General Material,8,2940,60,0.27,11.09,6.45
+EU,EU_Regulators,Actor,implement,Material,Regulatory & Deontic,8,2940,57,0.27,11.09,6.45
+EU,EU_Regulators,Actor,conclude,Material,General Material,8,2940,50,0.27,11.09,6.45
+EU,EU_Regulators,Actor,expect,Mental,Mental,8,2940,64,0.27,11.09,6.45
+EU,EU_Regulators,Actor,express,Verbal,Verbal,8,2940,68,0.27,11.09,6.45
+EU,EU_Regulators,Actor,seem,Relational,Relational,8,2940,70,0.27,11.09,6.44
+EU,EU_Regulators,Actor,state,Verbal,Verbal,8,2940,88,0.27,11.09,6.44
+EU,EU_Regulators,Actor,change,Material,General Material,8,2940,110,0.27,11.09,6.43
+EU,EU_Regulators,Actor,investigate,Material,Regulatory & Deontic,7,2940,19,0.24,9.7,6.28
+EU,EU_Regulators,Actor,urge,Verbal,Verbal,7,2940,39,0.24,9.7,6.27
+EU,EU_Regulators,Actor,risk,Material,General Material,7,2940,26,0.24,9.7,6.27
+EU,EU_Regulators,Actor,strike,Material,General Material,7,2940,34,0.24,9.7,6.27
+EU,EU_Regulators,Actor,debate,Verbal,Verbal,7,2940,22,0.24,9.7,6.27
+EU,EU_Regulators,Actor,draft,Material,Regulatory & Deontic,7,2940,22,0.24,9.7,6.27
+EU,EU_Regulators,Actor,invest,Material,Productive & Commercial,7,2940,57,0.24,9.7,6.26
+EU,EU_Regulators,Actor,ban,Material,Regulatory & Deontic,7,2940,76,0.24,9.7,6.25
+EU,EU_Regulators,Actor,stand,Relational,Relational,7,2940,64,0.24,9.7,6.25
+EU,EU_Regulators,Actor,write,Verbal,Verbal,7,2940,112,0.24,9.7,6.23
+EU,EU_Regulators,Actor,produce,Material,Productive & Commercial,7,2940,146,0.24,9.7,6.22
+EU,EU_Regulators,Actor,sign,Material,General Material,7,2940,145,0.24,9.7,6.22
+EU,EU_Regulators,Actor,allow,Material,Regulatory & Deontic,7,2940,175,0.24,9.7,6.2
+EU,EU_Regulators,Actor,require,Material,Regulatory & Deontic,7,2940,256,0.24,9.7,6.17
+EU,EU_Regulators,Actor,afford,Material,General Material,6,2940,13,0.2,8.32,6.06
+EU,EU_Regulators,Actor,hash,Material,General Material,6,2940,6,0.2,8.32,6.06
+EU,EU_Regulators,Actor,monitor,Material,Regulatory & Deontic,6,2940,36,0.2,8.32,6.05
+EU,EU_Regulators,Actor,admit,Material,General Material,6,2940,29,0.2,8.32,6.05
+EU,EU_Regulators,Actor,oversee,Material,Regulatory & Deontic,6,2940,22,0.2,8.32,6.05
+EU,EU_Regulators,Actor,deny,Verbal,Verbal,6,2940,19,0.2,8.32,6.05
+EU,EU_Regulators,Actor,prohibit,Material,Regulatory & Deontic,6,2940,42,0.2,8.32,6.04
+EU,EU_Regulators,Actor,acknowledge,Material,General Material,6,2940,56,0.2,8.32,6.04
+EU,EU_Regulators,Actor,stress,Verbal,Verbal,6,2940,62,0.2,8.32,6.03
+EU,EU_Regulators,Actor,decide,Mental,Mental,6,2940,71,0.2,8.32,6.03
+EU,EU_Regulators,Actor,spend,Material,Productive & Commercial,6,2940,73,0.2,8.32,6.03
+EU,EU_Regulators,Actor,issue,Material,General Material,6,2940,59,0.2,8.32,6.03
+EU,EU_Regulators,Actor,play,Material,General Material,6,2940,89,0.2,8.32,6.02
+EU,EU_Regulators,Actor,emphasize,Verbal,Verbal,6,2940,83,0.2,8.32,6.02
+EU,EU_Regulators,Actor,describe,Verbal,Verbal,6,2940,111,0.2,8.32,6.01
+EU,EU_Regulators,Actor,suggest,Verbal,Verbal,6,2940,112,0.2,8.32,6.01
+EU,EU_Regulators,Actor,obtain,Material,General Material,5,2940,13,0.17,6.93,5.79
+EU,EU_Regulators,Actor,intend,Mental,Mental,5,2940,28,0.17,6.93,5.79
+EU,EU_Regulators,Actor,recommend,Verbal,Verbal,5,2940,31,0.17,6.93,5.79
+EU,EU_Regulators,Actor,defend,Material,Protection & Impact,5,2940,19,0.17,6.93,5.79
+EU,EU_Regulators,Actor,request,Material,General Material,5,2940,24,0.17,6.93,5.79
+EU,EU_Regulators,Actor,step,Material,General Material,5,2940,20,0.17,6.93,5.79
+EU,EU_Regulators,Actor,advocate,Material,General Material,5,2940,23,0.17,6.93,5.79
+EU,EU_Regulators,Actor,hope,Mental,Mental,5,2940,17,0.17,6.93,5.79
+EU,EU_Regulators,Actor,race,Material,General Material,5,2940,16,0.17,6.93,5.79
+EU,EU_Regulators,Actor,hail,Material,General Material,5,2940,14,0.17,6.93,5.79
+EU,EU_Regulators,Actor,control,Material,Regulatory & Deontic,5,2940,52,0.17,6.93,5.78
+EU,EU_Regulators,Actor,reduce,Material,General Material,5,2940,82,0.17,6.93,5.76
+EU,EU_Regulators,Actor,ensure,Material,General Material,5,2940,106,0.17,6.93,5.75
+EU,EU_Regulators,Actor,appear,Relational,Relational,5,2940,116,0.17,6.93,5.74
+EU,EU_Regulators,Actor,follow,Material,Regulatory & Deontic,5,2940,147,0.17,6.93,5.73
+EU,EU_Regulators,Actor,add,Verbal,Verbal,5,2940,178,0.17,6.93,5.72
+EU,EU_Regulators,Actor,help,Material,Protection & Impact,5,2940,201,0.17,6.93,5.7
+EU,EU_Regulators,Actor,finalize,Material,General Material,4,2940,5,0.14,5.54,5.48
+EU,EU_Regulators,Actor,miss,Material,General Material,4,2940,18,0.14,5.54,5.47
+EU,EU_Regulators,Actor,accept,Mental,Mental,4,2940,18,0.14,5.54,5.47
+EU,EU_Regulators,Actor,counter,Material,General Material,4,2940,7,0.14,5.54,5.47
+EU,EU_Regulators,Actor,restrict,Material,Regulatory & Deontic,4,2940,23,0.14,5.54,5.47
+EU,EU_Regulators,Actor,react,Material,General Material,4,2940,8,0.14,5.54,5.47
+EU,EU_Regulators,Actor,embark,Material,General Material,4,2940,7,0.14,5.54,5.47
+EU,EU_Regulators,Actor,rule,Material,Regulatory & Deontic,4,2940,20,0.14,5.54,5.47
+EU,EU_Regulators,Actor,watch,Mental,Mental,4,2940,20,0.14,5.54,5.47
+EU,EU_Regulators,Actor,intervene,Material,General Material,4,2940,11,0.14,5.54,5.47
+EU,EU_Regulators,Actor,ratify,Material,General Material,4,2940,8,0.14,5.54,5.47
+EU,EU_Regulators,Actor,unveil,Material,General Material,4,2940,32,0.14,5.54,5.46
+EU,EU_Regulators,Actor,handle,Material,General Material,4,2940,32,0.14,5.54,5.46
+EU,EU_Regulators,Actor,pay,Material,General Material,4,2940,38,0.14,5.54,5.46
+EU,EU_Regulators,Actor,deal,Material,General Material,4,2940,29,0.14,5.54,5.46
+EU,EU_Regulators,Actor,choose,Mental,Mental,4,2940,46,0.14,5.54,5.46
+EU,EU_Regulators,Actor,manage,Material,General Material,4,2940,48,0.14,5.54,5.46
+EU,EU_Regulators,Actor,adapt,Material,General Material,4,2940,39,0.14,5.54,5.46
+EU,EU_Regulators,Actor,fear,Mental,Mental,4,2940,29,0.14,5.54,5.46
+EU,EU_Regulators,Actor,compete,Material,Productive & Commercial,4,2940,31,0.14,5.54,5.46
+EU,EU_Regulators,Actor,refuse,Material,General Material,4,2940,29,0.14,5.54,5.46
+EU,EU_Regulators,Actor,determine,Material,General Material,4,2940,48,0.14,5.54,5.46
+EU,EU_Regulators,Actor,engage,Material,General Material,4,2940,33,0.14,5.54,5.46
+EU,EU_Regulators,Actor,review,Material,General Material,4,2940,33,0.14,5.54,5.46
+EU,EU_Regulators,Actor,host,Material,General Material,4,2940,61,0.14,5.54,5.45
+EU,EU_Regulators,Actor,gain,Material,General Material,4,2940,56,0.14,5.54,5.45
+EU,EU_Regulators,Actor,protect,Material,Protection & Impact,4,2940,66,0.14,5.54,5.45
+EU,EU_Regulators,Actor,place,Material,General Material,4,2940,50,0.14,5.54,5.45
+EU,EU_Regulators,Actor,think,Mental,Mental,4,2940,78,0.14,5.54,5.44
+EU,EU_Regulators,Actor,know,Mental,Mental,4,2940,75,0.14,5.54,5.44
+EU,EU_Regulators,Actor,rely,Relational,Relational,4,2940,79,0.14,5.54,5.44
+EU,EU_Regulators,Actor,receive,Material,General Material,4,2940,85,0.14,5.54,5.44
+EU,EU_Regulators,Actor,carry,Relational,Relational,4,2940,80,0.14,5.54,5.44
+EU,EU_Regulators,Actor,represent,Relational,Relational,4,2940,79,0.14,5.54,5.44
+EU,EU_Regulators,Actor,speak,Verbal,Verbal,4,2940,84,0.14,5.54,5.44
+EU,EU_Regulators,Actor,establish,Material,General Material,4,2940,103,0.14,5.54,5.43
+EU,EU_Regulators,Actor,note,Verbal,Verbal,4,2940,126,0.14,5.54,5.42
+EU,EU_Regulators,Actor,generate,Material,Productive & Commercial,4,2940,157,0.14,5.54,5.4
+EU,EU_Regulators,Actor,abandon,Material,General Material,3,2940,9,0.1,4.16,5.06
+EU,EU_Regulators,Actor,balance,Material,General Material,3,2940,13,0.1,4.16,5.06
+EU,EU_Regulators,Actor,delay,Material,Regulatory & Deontic,3,2940,15,0.1,4.16,5.06
+EU,EU_Regulators,Actor,rush,Material,General Material,3,2940,9,0.1,4.16,5.06
+EU,EU_Regulators,Actor,condemn,Material,General Material,3,2940,15,0.1,4.16,5.06
+EU,EU_Regulators,Actor,celebrate,Material,General Material,3,2940,17,0.1,4.16,5.06
+EU,EU_Regulators,Actor,tighten,Material,Regulatory & Deontic,3,2940,8,0.1,4.16,5.06
+EU,EU_Regulators,Actor,cave,Material,General Material,3,2940,3,0.1,4.16,5.06
+EU,EU_Regulators,Actor,supervise,Material,Regulatory & Deontic,3,2940,9,0.1,4.16,5.06
+EU,EU_Regulators,Actor,fight,Material,General Material,3,2940,14,0.1,4.16,5.06
+EU,EU_Regulators,Actor,declare,Verbal,Verbal,3,2940,17,0.1,4.16,5.06
+EU,EU_Regulators,Actor,trail,Material,General Material,3,2940,4,0.1,4.16,5.06
+EU,EU_Regulators,Actor,grapple,Material,General Material,3,2940,12,0.1,4.16,5.06
+EU,EU_Regulators,Actor,tackle,Material,General Material,3,2940,13,0.1,4.16,5.06
+EU,EU_Regulators,Actor,sprint,Material,General Material,3,2940,3,0.1,4.16,5.06
+EU,EU_Regulators,Actor,demand,Verbal,Verbal,3,2940,28,0.1,4.16,5.05
+EU,EU_Regulators,Actor,estimate,Material,General Material,3,2940,27,0.1,4.16,5.05
+EU,EU_Regulators,Actor,guarantee,Material,General Material,3,2940,28,0.1,4.16,5.05
+EU,EU_Regulators,Actor,accelerate,Material,General Material,3,2940,37,0.1,4.16,5.05
+EU,EU_Regulators,Actor,convene,Material,General Material,3,2940,19,0.1,4.16,5.05
+EU,EU_Regulators,Actor,prove,Relational,Relational,3,2940,33,0.1,4.16,5.05
+EU,EU_Regulators,Actor,sit,Material,General Material,3,2940,32,0.1,4.16,5.05
+EU,EU_Regulators,Actor,pledge,Verbal,Verbal,3,2940,18,0.1,4.16,5.05
+EU,EU_Regulators,Actor,treat,Material,General Material,3,2940,31,0.1,4.16,5.05
+EU,EU_Regulators,Actor,achieve,Material,General Material,3,2940,23,0.1,4.16,5.05
+EU,EU_Regulators,Actor,succeed,Material,General Material,3,2940,19,0.1,4.16,5.05
+EU,EU_Regulators,Actor,hear,Mental,Mental,3,2940,27,0.1,4.16,5.05
+EU,EU_Regulators,Actor,boost,Material,General Material,3,2940,27,0.1,4.16,5.05
+EU,EU_Regulators,Actor,target,Material,Protection & Impact,3,2940,30,0.1,4.16,5.05
+EU,EU_Regulators,Actor,learn,Mental,Mental,3,2940,43,0.1,4.16,5.04
+EU,EU_Regulators,Actor,cite,Verbal,Verbal,3,2940,39,0.1,4.16,5.04
+EU,EU_Regulators,Actor,recognize,Mental,Mental,3,2940,40,0.1,4.16,5.04
+EU,EU_Regulators,Actor,encourage,Material,General Material,3,2940,46,0.1,4.16,5.04
+EU,EU_Regulators,Actor,stop,Material,Regulatory & Deontic,3,2940,47,0.1,4.16,5.04
+EU,EU_Regulators,Actor,organize,Material,General Material,3,2940,57,0.1,4.16,5.04
+EU,EU_Regulators,Actor,attend,Material,General Material,3,2940,38,0.1,4.16,5.04
+EU,EU_Regulators,Actor,release,Material,Productive & Commercial,3,2940,38,0.1,4.16,5.04
+EU,EU_Regulators,Actor,depend,Relational,Relational,3,2940,74,0.1,4.16,5.03
+EU,EU_Regulators,Actor,reveal,Relational,Relational,3,2940,70,0.1,4.16,5.03
+EU,EU_Regulators,Actor,claim,Verbal,Verbal,3,2940,86,0.1,4.16,5.02
+EU,EU_Regulators,Actor,grow,Material,General Material,3,2940,111,0.1,4.16,5.01
+EU,EU_Regulators,Actor,address,Material,General Material,3,2940,102,0.1,4.16,5.01
+EU,EU_Regulators,Actor,bring,Material,General Material,3,2940,126,0.1,4.16,5.0
+EU,EU_Regulators,Actor,report,Verbal,Verbal,3,2940,156,0.1,4.16,4.99
+EU,EU_Regulators,Actor,show,Relational,Relational,3,2940,241,0.1,4.16,4.95
+EU,EU_Regulators,Actor,include,Relational,Relational,3,2940,297,0.1,4.16,4.92
+EU,EU_Regulators,Goal,urge,Verbal,Verbal,22,584,91,3.77,30.49,10.06
+EU,EU_Regulators,Goal,ask,Verbal,Verbal,23,584,165,3.94,31.88,9.97
+EU,EU_Regulators,Goal,expect,Mental,Mental,24,584,218,4.11,33.27,9.94
+EU,EU_Regulators,Goal,designate,Material,General Material,15,584,37,2.57,20.79,9.63
+EU,EU_Regulators,Goal,establish,Material,General Material,20,584,265,3.42,27.72,9.59
+EU,EU_Regulators,Goal,hold,Relational,Relational,16,584,164,2.74,22.18,9.45
+EU,EU_Regulators,Goal,give,Material,General Material,20,584,501,3.42,27.72,9.24
+EU,EU_Regulators,Goal,tell,Verbal,Verbal,19,584,467,3.25,26.33,9.21
+EU,EU_Regulators,Goal,leave,Material,Productive & Commercial,12,584,149,2.05,16.63,9.07
+EU,EU_Regulators,Goal,accuse,Verbal,Verbal,9,584,58,1.54,12.47,8.84
+EU,EU_Regulators,Goal,set,Material,General Material,13,584,366,2.23,18.02,8.81
+EU,EU_Regulators,Goal,join,Material,General Material,8,584,87,1.37,11.09,8.61
+EU,EU_Regulators,Goal,task,Material,General Material,7,584,11,1.2,9.7,8.59
+EU,EU_Regulators,Goal,put,Material,General Material,9,584,251,1.54,12.47,8.46
+EU,EU_Regulators,Goal,criticize,Verbal,Verbal,6,584,43,1.03,8.32,8.29
+EU,EU_Regulators,Goal,create,Material,Productive & Commercial,13,584,801,2.23,18.02,8.26
+EU,EU_Regulators,Goal,require,Material,Regulatory & Deontic,9,584,463,1.54,12.47,8.14
+EU,EU_Regulators,Goal,include,Relational,Relational,11,584,700,1.88,15.25,8.13
+EU,EU_Regulators,Goal,bring,Material,General Material,7,584,313,1.2,9.7,8.0
+EU,EU_Regulators,Goal,say,Verbal,Verbal,5,584,62,0.86,6.93,7.99
+EU,EU_Regulators,Goal,lead,Material,Productive & Commercial,5,584,142,0.86,6.93,7.82
+EU,EU_Regulators,Goal,rejoin,Material,General Material,4,584,5,0.68,5.54,7.8
+EU,EU_Regulators,Goal,unite,Material,General Material,4,584,11,0.68,5.54,7.78
+EU,EU_Regulators,Goal,recommend,Verbal,Verbal,4,584,22,0.68,5.54,7.76
+EU,EU_Regulators,Goal,advise,Verbal,Verbal,4,584,29,0.68,5.54,7.74
+EU,EU_Regulators,Goal,guide,Material,General Material,4,584,48,0.68,5.54,7.7
+EU,EU_Regulators,Goal,send,Material,General Material,4,584,77,0.68,5.54,7.63
+EU,EU_Regulators,Goal,propose,Verbal,Verbal,4,584,133,0.68,5.54,7.51
+EU,EU_Regulators,Goal,see,Mental,Mental,5,584,353,0.86,6.93,7.45
+EU,EU_Regulators,Goal,keep,Material,General Material,4,584,170,0.68,5.54,7.44
+EU,EU_Regulators,Goal,get,Material,General Material,4,584,181,0.68,5.54,7.42
+EU,EU_Regulators,Goal,brief,Material,General Material,3,584,7,0.51,4.16,7.38
+EU,EU_Regulators,Goal,comprise,Relational,Relational,3,584,23,0.51,4.16,7.34
+EU,EU_Regulators,Goal,take,Material,General Material,7,584,844,1.2,9.7,7.33
+EU,EU_Regulators,Goal,choose,Mental,Mental,3,584,36,0.51,4.16,7.31
+EU,EU_Regulators,Goal,warn,Verbal,Verbal,3,584,42,0.51,4.16,7.29
+EU,EU_Regulators,Goal,view,Mental,Mental,3,584,56,0.51,4.16,7.26
+EU,EU_Regulators,Goal,host,Material,General Material,3,584,68,0.51,4.16,7.24
+EU,EU_Regulators,Goal,face,Relational,Relational,4,584,293,0.68,5.54,7.22
+EU,EU_Regulators,Goal,define,Material,General Material,3,584,75,0.51,4.16,7.22
+EU,EU_Regulators,Goal,enter,Material,General Material,3,584,80,0.51,4.16,7.21
+EU,EU_Regulators,Goal,use,Material,Productive & Commercial,9,584,1417,1.54,12.47,7.2
+EU,EU_Regulators,Goal,turn,Material,General Material,3,584,84,0.51,4.16,7.2
+EU,EU_Regulators,Goal,play,Material,General Material,3,584,103,0.51,4.16,7.16
+EU,EU_Regulators,Goal,add,Verbal,Verbal,3,584,111,0.51,4.16,7.14
+EU,EU_Regulators,Goal,describe,Verbal,Verbal,3,584,116,0.51,4.16,7.13
+EU,EU_Regulators,Goal,support,Material,Protection & Impact,4,584,357,0.68,5.54,7.12
+EU,EU_Regulators,Goal,encourage,Material,General Material,3,584,140,0.51,4.16,7.09
+EU,EU_Regulators,Goal,show,Relational,Relational,3,584,145,0.51,4.16,7.08
+EU,EU_Regulators,Goal,involve,Relational,Relational,3,584,190,0.51,4.16,6.99
+EU,EU_Regulators,Goal,have,Relational,Relational,6,584,1616,1.03,8.32,6.48
+EU,Tech_Firms,Actor,have,Relational,Relational,123,2590,1157,4.75,170.48,10.07
+EU,Tech_Firms,Actor,use,Material,Productive & Commercial,78,2590,522,3.01,108.11,9.68
+EU,Tech_Firms,Actor,face,Relational,Relational,58,2590,196,2.24,80.39,9.41
+EU,Tech_Firms,Actor,develop,Material,Productive & Commercial,55,2590,210,2.12,76.23,9.33
+EU,Tech_Firms,Actor,say,Verbal,Verbal,102,2590,2879,3.94,141.38,9.26
+EU,Tech_Firms,Actor,need,Relational,Relational,49,2590,426,1.89,67.92,9.06
+EU,Tech_Firms,Actor,make,Material,Productive & Commercial,41,2590,533,1.58,56.83,8.75
+EU,Tech_Firms,Actor,announce,Verbal,Verbal,32,2590,157,1.24,44.35,8.58
+EU,Tech_Firms,Actor,provide,Material,Productive & Commercial,29,2590,265,1.12,40.2,8.38
+EU,Tech_Firms,Actor,comply,Material,Regulatory & Deontic,25,2590,67,0.97,34.65,8.27
+EU,Tech_Firms,Actor,do,Material,General Material,26,2590,224,1.0,36.04,8.24
+EU,Tech_Firms,Actor,work,Material,General Material,26,2590,274,1.0,36.04,8.22
+EU,Tech_Firms,Actor,sign,Material,General Material,23,2590,145,0.89,31.88,8.11
+EU,Tech_Firms,Actor,move,Material,General Material,22,2590,155,0.85,30.49,8.04
+EU,Tech_Firms,Actor,want,Mental,Mental,22,2590,218,0.85,30.49,8.0
+EU,Tech_Firms,Actor,ensure,Material,General Material,21,2590,106,0.81,29.11,8.0
+EU,Tech_Firms,Actor,take,Material,General Material,23,2590,463,0.89,31.88,7.95
+EU,Tech_Firms,Actor,build,Material,Productive & Commercial,20,2590,106,0.77,27.72,7.93
+EU,Tech_Firms,Actor,begin,Material,General Material,20,2590,166,0.77,27.72,7.89
+EU,Tech_Firms,Actor,find,Mental,Mental,19,2590,221,0.73,26.33,7.79
+EU,Tech_Firms,Actor,operate,Material,Productive & Commercial,18,2590,98,0.69,24.95,7.78
+EU,Tech_Firms,Actor,invest,Material,Productive & Commercial,17,2590,57,0.66,23.56,7.72
+EU,Tech_Firms,Actor,support,Material,Protection & Impact,17,2590,179,0.66,23.56,7.65
+EU,Tech_Firms,Actor,respond,Verbal,Verbal,16,2590,80,0.62,22.18,7.62
+EU,Tech_Firms,Actor,grow,Material,General Material,16,2590,111,0.62,22.18,7.6
+EU,Tech_Firms,Actor,offer,Material,Productive & Commercial,16,2590,123,0.62,22.18,7.59
+EU,Tech_Firms,Actor,own,Relational,Relational,15,2590,27,0.58,20.79,7.55
+EU,Tech_Firms,Actor,control,Material,Regulatory & Deontic,15,2590,52,0.58,20.79,7.54
+EU,Tech_Firms,Actor,decide,Mental,Mental,15,2590,71,0.58,20.79,7.53
+EU,Tech_Firms,Actor,adopt,Material,Regulatory & Deontic,15,2590,133,0.58,20.79,7.5
+EU,Tech_Firms,Actor,lead,Material,Productive & Commercial,15,2590,278,0.58,20.79,7.42
+EU,Tech_Firms,Actor,become,Relational,Relational,16,2590,513,0.62,22.18,7.4
+EU,Tech_Firms,Actor,create,Material,Productive & Commercial,15,2590,321,0.58,20.79,7.4
+EU,Tech_Firms,Actor,start,Material,General Material,14,2590,132,0.54,19.4,7.4
+EU,Tech_Firms,Actor,disclose,Verbal,Verbal,13,2590,31,0.5,18.02,7.34
+EU,Tech_Firms,Actor,spend,Material,Productive & Commercial,13,2590,73,0.5,18.02,7.32
+EU,Tech_Firms,Actor,raise,Material,General Material,13,2590,166,0.5,18.02,7.27
+EU,Tech_Firms,Actor,continue,Material,General Material,13,2590,220,0.5,18.02,7.24
+EU,Tech_Firms,Actor,come,Material,General Material,14,2590,474,0.54,19.4,7.23
+EU,Tech_Firms,Actor,go,Material,General Material,13,2590,296,0.5,18.02,7.21
+EU,Tech_Firms,Actor,establish,Material,General Material,12,2590,103,0.46,16.63,7.19
+EU,Tech_Firms,Actor,look,Relational,Relational,12,2590,127,0.46,16.63,7.18
+EU,Tech_Firms,Actor,seek,Mental,Mental,12,2590,153,0.46,16.63,7.16
+EU,Tech_Firms,Actor,lobby,Verbal,Verbal,11,2590,16,0.42,15.25,7.11
+EU,Tech_Firms,Actor,struggle,Material,General Material,11,2590,46,0.42,15.25,7.1
+EU,Tech_Firms,Actor,compete,Material,Productive & Commercial,11,2590,31,0.42,15.25,7.1
+EU,Tech_Firms,Actor,implement,Material,Regulatory & Deontic,11,2590,57,0.42,15.25,7.09
+EU,Tech_Firms,Actor,rely,Relational,Relational,11,2590,79,0.42,15.25,7.08
+EU,Tech_Firms,Actor,follow,Material,Regulatory & Deontic,11,2590,147,0.42,15.25,7.04
+EU,Tech_Firms,Actor,commit,Material,General Material,10,2590,30,0.39,13.86,6.97
+EU,Tech_Firms,Actor,plan,Mental,Mental,10,2590,56,0.39,13.86,6.95
+EU,Tech_Firms,Actor,act,Relational,Relational,10,2590,69,0.39,13.86,6.95
+EU,Tech_Firms,Actor,gain,Material,General Material,10,2590,56,0.39,13.86,6.95
+EU,Tech_Firms,Actor,know,Mental,Mental,10,2590,75,0.39,13.86,6.94
+EU,Tech_Firms,Actor,confirm,Verbal,Verbal,10,2590,71,0.39,13.86,6.94
+EU,Tech_Firms,Actor,launch,Material,Productive & Commercial,10,2590,86,0.39,13.86,6.94
+EU,Tech_Firms,Actor,try,Material,General Material,10,2590,83,0.39,13.86,6.94
+EU,Tech_Firms,Actor,remain,Relational,Relational,11,2590,408,0.42,15.25,6.91
+EU,Tech_Firms,Actor,call,Verbal,Verbal,10,2590,263,0.39,13.86,6.84
+EU,Tech_Firms,Actor,sell,Material,Productive & Commercial,9,2590,22,0.35,12.47,6.82
+EU,Tech_Firms,Actor,complain,Verbal,Verbal,9,2590,20,0.35,12.47,6.82
+EU,Tech_Firms,Actor,assess,Mental,Mental,9,2590,43,0.35,12.47,6.81
+EU,Tech_Firms,Actor,test,Material,Productive & Commercial,9,2590,38,0.35,12.47,6.81
+EU,Tech_Firms,Actor,choose,Mental,Mental,9,2590,46,0.35,12.47,6.81
+EU,Tech_Firms,Actor,deploy,Material,Productive & Commercial,9,2590,36,0.35,12.47,6.81
+EU,Tech_Firms,Actor,push,Material,General Material,9,2590,93,0.35,12.47,6.78
+EU,Tech_Firms,Actor,meet,Material,General Material,9,2590,119,0.35,12.47,6.77
+EU,Tech_Firms,Actor,allow,Material,Regulatory & Deontic,9,2590,175,0.35,12.47,6.74
+EU,Tech_Firms,Actor,submit,Material,General Material,8,2590,21,0.31,11.09,6.65
+EU,Tech_Firms,Actor,remove,Material,General Material,8,2590,30,0.31,11.09,6.64
+EU,Tech_Firms,Actor,release,Material,Productive & Commercial,8,2590,38,0.31,11.09,6.64
+EU,Tech_Firms,Actor,benefit,Material,Protection & Impact,8,2590,64,0.31,11.09,6.63
+EU,Tech_Firms,Actor,claim,Verbal,Verbal,8,2590,86,0.31,11.09,6.61
+EU,Tech_Firms,Actor,receive,Material,General Material,8,2590,85,0.31,11.09,6.61
+EU,Tech_Firms,Actor,focus,Material,General Material,8,2590,159,0.31,11.09,6.58
+EU,Tech_Firms,Actor,produce,Material,Productive & Commercial,8,2590,146,0.31,11.09,6.58
+EU,Tech_Firms,Actor,report,Verbal,Verbal,8,2590,156,0.31,11.09,6.58
+EU,Tech_Firms,Actor,see,Mental,Mental,8,2590,186,0.31,11.09,6.56
+EU,Tech_Firms,Actor,agree,Mental,Mental,8,2590,221,0.31,11.09,6.54
+EU,Tech_Firms,Actor,buy,Material,Productive & Commercial,7,2590,20,0.27,9.7,6.46
+EU,Tech_Firms,Actor,leverage,Material,General Material,7,2590,17,0.27,9.7,6.46
+EU,Tech_Firms,Actor,integrate,Material,Productive & Commercial,7,2590,34,0.27,9.7,6.45
+EU,Tech_Firms,Actor,worry,Mental,Mental,7,2590,29,0.27,9.7,6.45
+EU,Tech_Firms,Actor,decline,Material,General Material,7,2590,33,0.27,9.7,6.45
+EU,Tech_Firms,Actor,conduct,Material,General Material,7,2590,26,0.27,9.7,6.45
+EU,Tech_Firms,Actor,unveil,Material,General Material,7,2590,32,0.27,9.7,6.45
+EU,Tech_Firms,Actor,dominate,Material,Productive & Commercial,7,2590,50,0.27,9.7,6.44
+EU,Tech_Firms,Actor,manage,Material,General Material,7,2590,48,0.27,9.7,6.44
+EU,Tech_Firms,Actor,attract,Material,General Material,7,2590,46,0.27,9.7,6.44
+EU,Tech_Firms,Actor,back,Material,General Material,7,2590,59,0.27,9.7,6.44
+EU,Tech_Firms,Actor,reduce,Material,General Material,7,2590,82,0.27,9.7,6.42
+EU,Tech_Firms,Actor,play,Material,General Material,7,2590,89,0.27,9.7,6.42
+EU,Tech_Firms,Actor,consider,Mental,Mental,7,2590,99,0.27,9.7,6.41
+EU,Tech_Firms,Actor,publish,Verbal,Verbal,7,2590,109,0.27,9.7,6.41
+EU,Tech_Firms,Actor,race,Material,General Material,6,2590,16,0.23,8.32,6.24
+EU,Tech_Firms,Actor,scale,Material,Productive & Commercial,6,2590,20,0.23,8.32,6.24
+EU,Tech_Firms,Actor,profit,Material,General Material,6,2590,8,0.23,8.32,6.24
+EU,Tech_Firms,Actor,train,Material,Productive & Commercial,6,2590,15,0.23,8.32,6.24
+EU,Tech_Firms,Actor,break,Material,Regulatory & Deontic,6,2590,30,0.23,8.32,6.23
+EU,Tech_Firms,Actor,embrace,Material,General Material,6,2590,24,0.23,8.32,6.23
+EU,Tech_Firms,Actor,process,Material,General Material,6,2590,28,0.23,8.32,6.23
+EU,Tech_Firms,Actor,win,Material,General Material,6,2590,49,0.23,8.32,6.22
+EU,Tech_Firms,Actor,demonstrate,Relational,Relational,6,2590,52,0.23,8.32,6.22
+EU,Tech_Firms,Actor,capture,Material,General Material,6,2590,49,0.23,8.32,6.22
+EU,Tech_Firms,Actor,reveal,Relational,Relational,6,2590,70,0.23,8.32,6.21
+EU,Tech_Firms,Actor,expect,Mental,Mental,6,2590,64,0.23,8.32,6.21
+EU,Tech_Firms,Actor,evolve,Material,General Material,6,2590,60,0.23,8.32,6.21
+EU,Tech_Firms,Actor,feel,Mental,Mental,6,2590,76,0.23,8.32,6.2
+EU,Tech_Firms,Actor,identify,Material,General Material,6,2590,85,0.23,8.32,6.2
+EU,Tech_Firms,Actor,understand,Mental,Mental,6,2590,86,0.23,8.32,6.2
+EU,Tech_Firms,Actor,get,Material,General Material,6,2590,114,0.23,8.32,6.18
+EU,Tech_Firms,Actor,reach,Material,General Material,6,2590,155,0.23,8.32,6.16
+EU,Tech_Firms,Actor,apply,Material,Regulatory & Deontic,6,2590,168,0.23,8.32,6.16
+EU,Tech_Firms,Actor,help,Material,Protection & Impact,6,2590,201,0.23,8.32,6.14
+EU,Tech_Firms,Actor,require,Material,Regulatory & Deontic,6,2590,256,0.23,8.32,6.11
+EU,Tech_Firms,Actor,double,Material,General Material,5,2590,14,0.19,6.93,5.98
+EU,Tech_Firms,Actor,admit,Material,General Material,5,2590,29,0.19,6.93,5.97
+EU,Tech_Firms,Actor,stay,Material,General Material,5,2590,25,0.19,6.93,5.97
+EU,Tech_Firms,Actor,maintain,Material,General Material,5,2590,28,0.19,6.93,5.97
+EU,Tech_Firms,Actor,file,Material,General Material,5,2590,25,0.19,6.93,5.97
+EU,Tech_Firms,Actor,violate,Material,Regulatory & Deontic,5,2590,27,0.19,6.93,5.97
+EU,Tech_Firms,Actor,monitor,Material,Regulatory & Deontic,5,2590,36,0.19,6.93,5.96
+EU,Tech_Firms,Actor,tend,Material,General Material,5,2590,45,0.19,6.93,5.96
+EU,Tech_Firms,Actor,expand,Material,General Material,5,2590,54,0.19,6.93,5.95
+EU,Tech_Firms,Actor,lose,Material,General Material,5,2590,56,0.19,6.93,5.95
+EU,Tech_Firms,Actor,welcome,Verbal,Verbal,5,2590,53,0.19,6.93,5.95
+EU,Tech_Firms,Actor,ban,Material,Regulatory & Deontic,5,2590,76,0.19,6.93,5.94
+EU,Tech_Firms,Actor,keep,Material,General Material,5,2590,75,0.19,6.93,5.94
+EU,Tech_Firms,Actor,turn,Material,General Material,5,2590,75,0.19,6.93,5.94
+EU,Tech_Firms,Actor,fall,Material,General Material,5,2590,98,0.19,6.93,5.93
+EU,Tech_Firms,Actor,put,Material,General Material,5,2590,108,0.19,6.93,5.92
+EU,Tech_Firms,Actor,introduce,Material,General Material,5,2590,111,0.19,6.93,5.92
+EU,Tech_Firms,Actor,change,Material,General Material,5,2590,110,0.19,6.93,5.92
+EU,Tech_Firms,Actor,add,Verbal,Verbal,5,2590,178,0.19,6.93,5.89
+EU,Tech_Firms,Actor,give,Material,General Material,5,2590,171,0.19,6.93,5.89
+EU,Tech_Firms,Actor,show,Relational,Relational,5,2590,241,0.19,6.93,5.85
+EU,Tech_Firms,Actor,include,Relational,Relational,5,2590,297,0.19,6.93,5.83
+EU,Tech_Firms,Actor,tell,Verbal,Verbal,5,2590,367,0.19,6.93,5.79
+EU,Tech_Firms,Actor,cooperate,Material,General Material,4,2590,6,0.15,5.54,5.66
+EU,Tech_Firms,Actor,switch,Material,General Material,4,2590,5,0.15,5.54,5.66
+EU,Tech_Firms,Actor,partner,Material,General Material,4,2590,10,0.15,5.54,5.66
+EU,Tech_Firms,Actor,hire,Material,Productive & Commercial,4,2590,11,0.15,5.54,5.66
+EU,Tech_Firms,Actor,design,Material,Productive & Commercial,4,2590,9,0.15,5.54,5.66
+EU,Tech_Firms,Actor,market,Material,Productive & Commercial,4,2590,4,0.15,5.54,5.66
+EU,Tech_Firms,Actor,realize,Mental,Mental,4,2590,17,0.15,5.54,5.65
+EU,Tech_Firms,Actor,supply,Material,Productive & Commercial,4,2590,14,0.15,5.54,5.65
+EU,Tech_Firms,Actor,wait,Material,General Material,4,2590,17,0.15,5.54,5.65
+EU,Tech_Firms,Actor,risk,Material,General Material,4,2590,26,0.15,5.54,5.65
+EU,Tech_Firms,Actor,mitigate,Material,General Material,4,2590,13,0.15,5.54,5.65
+EU,Tech_Firms,Actor,undertake,Material,General Material,4,2590,15,0.15,5.54,5.65
+EU,Tech_Firms,Actor,explore,Material,General Material,4,2590,28,0.15,5.54,5.65
+EU,Tech_Firms,Actor,be,Relational,Relational,4,2590,39,0.15,5.54,5.64
+EU,Tech_Firms,Actor,detect,Material,General Material,4,2590,30,0.15,5.54,5.64
+EU,Tech_Firms,Actor,answer,Verbal,Verbal,4,2590,31,0.15,5.54,5.64
+EU,Tech_Firms,Actor,insist,Verbal,Verbal,4,2590,47,0.15,5.54,5.64
+EU,Tech_Firms,Actor,form,Material,General Material,4,2590,43,0.15,5.54,5.64
+EU,Tech_Firms,Actor,facilitate,Material,General Material,4,2590,32,0.15,5.54,5.64
+EU,Tech_Firms,Actor,organize,Material,General Material,4,2590,57,0.15,5.54,5.63
+EU,Tech_Firms,Actor,issue,Material,General Material,4,2590,59,0.15,5.54,5.63
+EU,Tech_Firms,Actor,determine,Material,General Material,4,2590,48,0.15,5.54,5.63
+EU,Tech_Firms,Actor,draw,Material,General Material,4,2590,64,0.15,5.54,5.63
+EU,Tech_Firms,Actor,protect,Material,Protection & Impact,4,2590,66,0.15,5.54,5.62
+EU,Tech_Firms,Actor,fail,Material,General Material,4,2590,68,0.15,5.54,5.62
+EU,Tech_Firms,Actor,speak,Verbal,Verbal,4,2590,84,0.15,5.54,5.62
+EU,Tech_Firms,Actor,enable,Material,Protection & Impact,4,2590,80,0.15,5.54,5.62
+EU,Tech_Firms,Actor,depend,Relational,Relational,4,2590,74,0.15,5.54,5.62
+EU,Tech_Firms,Actor,carry,Relational,Relational,4,2590,80,0.15,5.54,5.62
+EU,Tech_Firms,Actor,run,Material,Productive & Commercial,4,2590,68,0.15,5.54,5.62
+EU,Tech_Firms,Actor,share,Material,General Material,4,2590,67,0.15,5.54,5.62
+EU,Tech_Firms,Actor,express,Verbal,Verbal,4,2590,68,0.15,5.54,5.62
+EU,Tech_Firms,Actor,approve,Material,Regulatory & Deontic,4,2590,96,0.15,5.54,5.61
+EU,Tech_Firms,Actor,describe,Verbal,Verbal,4,2590,111,0.15,5.54,5.6
+EU,Tech_Firms,Actor,ask,Verbal,Verbal,4,2590,114,0.15,5.54,5.6
+EU,Tech_Firms,Actor,increase,Material,General Material,4,2590,115,0.15,5.54,5.6
+EU,Tech_Firms,Actor,set,Material,General Material,4,2590,165,0.15,5.54,5.57
+EU,Tech_Firms,Actor,warn,Verbal,Verbal,4,2590,224,0.15,5.54,5.54
+EU,Tech_Firms,Actor,encounter,Material,General Material,3,2590,8,0.12,4.16,5.24
+EU,Tech_Firms,Actor,purchase,Material,General Material,3,2590,5,0.12,4.16,5.24
+EU,Tech_Firms,Actor,retain,Material,General Material,3,2590,20,0.12,4.16,5.24
+EU,Tech_Firms,Actor,inform,Verbal,Verbal,3,2590,19,0.12,4.16,5.24
+EU,Tech_Firms,Actor,let,Material,Regulatory & Deontic,3,2590,18,0.12,4.16,5.24
+EU,Tech_Firms,Actor,store,Material,General Material,3,2590,8,0.12,4.16,5.24
+EU,Tech_Firms,Actor,bear,Relational,Relational,3,2590,11,0.12,4.16,5.24
+EU,Tech_Firms,Actor,pause,Material,General Material,3,2590,5,0.12,4.16,5.24
+EU,Tech_Firms,Actor,modernize,Material,General Material,3,2590,5,0.12,4.16,5.24
+EU,Tech_Firms,Actor,connect,Material,General Material,3,2590,19,0.12,4.16,5.24
+EU,Tech_Firms,Actor,save,Material,General Material,3,2590,9,0.12,4.16,5.24
+EU,Tech_Firms,Actor,shut,Material,General Material,3,2590,6,0.12,4.16,5.24
+EU,Tech_Firms,Actor,innovate,Material,Productive & Commercial,3,2590,9,0.12,4.16,5.24
+EU,Tech_Firms,Actor,respect,Material,Protection & Impact,3,2590,15,0.12,4.16,5.24
+EU,Tech_Firms,Actor,bet,Material,General Material,3,2590,5,0.12,4.16,5.24
+EU,Tech_Firms,Actor,balance,Material,General Material,3,2590,13,0.12,4.16,5.24
+EU,Tech_Firms,Actor,roll,Material,Productive & Commercial,3,2590,18,0.12,4.16,5.24
+EU,Tech_Firms,Actor,collaborate,Material,General Material,3,2590,17,0.12,4.16,5.24
+EU,Tech_Firms,Actor,incorporate,Material,General Material,3,2590,14,0.12,4.16,5.24
+EU,Tech_Firms,Actor,employ,Material,General Material,3,2590,14,0.12,4.16,5.24
+EU,Tech_Firms,Actor,investigate,Material,Regulatory & Deontic,3,2590,19,0.12,4.16,5.24
+EU,Tech_Firms,Actor,stoke,Material,General Material,3,2590,6,0.12,4.16,5.24
+EU,Tech_Firms,Actor,obtain,Material,General Material,3,2590,13,0.12,4.16,5.24
+EU,Tech_Firms,Actor,grapple,Material,General Material,3,2590,12,0.12,4.16,5.24
+EU,Tech_Firms,Actor,display,Material,General Material,3,2590,6,0.12,4.16,5.24
+EU,Tech_Firms,Actor,clamor,Material,General Material,3,2590,3,0.12,4.16,5.24
+EU,Tech_Firms,Actor,prove,Relational,Relational,3,2590,33,0.12,4.16,5.23
+EU,Tech_Firms,Actor,rank,Material,General Material,3,2590,30,0.12,4.16,5.23
+EU,Tech_Firms,Actor,deal,Material,General Material,3,2590,29,0.12,4.16,5.23
+EU,Tech_Firms,Actor,classify,Material,General Material,3,2590,38,0.12,4.16,5.23
+EU,Tech_Firms,Actor,pay,Material,General Material,3,2590,38,0.12,4.16,5.23
+EU,Tech_Firms,Actor,examine,Material,General Material,3,2590,38,0.12,4.16,5.23
+EU,Tech_Firms,Actor,hop,Material,General Material,3,2590,37,0.12,4.16,5.23
+EU,Tech_Firms,Actor,track,Material,Protection & Impact,3,2590,31,0.12,4.16,5.23
+EU,Tech_Firms,Actor,handle,Material,General Material,3,2590,32,0.12,4.16,5.23
+EU,Tech_Firms,Actor,access,Material,General Material,3,2590,26,0.12,4.16,5.23
+EU,Tech_Firms,Actor,participate,Material,General Material,3,2590,29,0.12,4.16,5.23
+EU,Tech_Firms,Actor,post,Material,General Material,3,2590,26,0.12,4.16,5.23
+EU,Tech_Firms,Actor,enhance,Material,General Material,3,2590,32,0.12,4.16,5.23
+EU,Tech_Firms,Actor,close,Material,General Material,3,2590,21,0.12,4.16,5.23
+EU,Tech_Firms,Actor,acknowledge,Material,General Material,3,2590,56,0.12,4.16,5.22
+EU,Tech_Firms,Actor,end,Material,General Material,3,2590,51,0.12,4.16,5.22
+EU,Tech_Firms,Actor,define,Material,General Material,3,2590,43,0.12,4.16,5.22
+EU,Tech_Firms,Actor,stop,Material,Regulatory & Deontic,3,2590,47,0.12,4.16,5.22
+EU,Tech_Firms,Actor,gather,Material,General Material,3,2590,41,0.12,4.16,5.22
+EU,Tech_Firms,Actor,cite,Verbal,Verbal,3,2590,39,0.12,4.16,5.22
+EU,Tech_Firms,Actor,prepare,Material,General Material,3,2590,48,0.12,4.16,5.22
+EU,Tech_Firms,Actor,transform,Material,General Material,3,2590,46,0.12,4.16,5.22
+EU,Tech_Firms,Actor,promise,Verbal,Verbal,3,2590,44,0.12,4.16,5.22
+EU,Tech_Firms,Actor,hit,Material,General Material,3,2590,41,0.12,4.16,5.22
+EU,Tech_Firms,Actor,host,Material,General Material,3,2590,61,0.12,4.16,5.21
+EU,Tech_Firms,Actor,improve,Material,General Material,3,2590,62,0.12,4.16,5.21
+EU,Tech_Firms,Actor,shape,Material,General Material,3,2590,67,0.12,4.16,5.21
+EU,Tech_Firms,Actor,open,Material,General Material,3,2590,60,0.12,4.16,5.21
+EU,Tech_Firms,Actor,join,Material,General Material,3,2590,64,0.12,4.16,5.21
+EU,Tech_Firms,Actor,enter,Material,General Material,3,2590,86,0.12,4.16,5.2
+EU,Tech_Firms,Actor,represent,Relational,Relational,3,2590,79,0.12,4.16,5.2
+EU,Tech_Firms,Actor,state,Verbal,Verbal,3,2590,88,0.12,4.16,5.2
+EU,Tech_Firms,Actor,emerge,Material,General Material,3,2590,81,0.12,4.16,5.2
+EU,Tech_Firms,Actor,serve,Relational,Relational,3,2590,96,0.12,4.16,5.19
+EU,Tech_Firms,Actor,hold,Relational,Relational,3,2590,112,0.12,4.16,5.19
+EU,Tech_Firms,Actor,address,Material,General Material,3,2590,102,0.12,4.16,5.19
+EU,Tech_Firms,Actor,drive,Material,General Material,3,2590,112,0.12,4.16,5.19
+EU,Tech_Firms,Actor,appear,Relational,Relational,3,2590,116,0.12,4.16,5.18
+EU,Tech_Firms,Actor,bring,Material,General Material,3,2590,126,0.12,4.16,5.18
+EU,Tech_Firms,Actor,explain,Verbal,Verbal,3,2590,123,0.12,4.16,5.18
+EU,Tech_Firms,Actor,believe,Mental,Mental,3,2590,145,0.12,4.16,5.17
+EU,Tech_Firms,Actor,aim,Mental,Mental,3,2590,177,0.12,4.16,5.15
+EU,Tech_Firms,Goal,require,Material,Regulatory & Deontic,67,1042,463,6.43,92.86,10.51
+EU,Tech_Firms,Goal,support,Material,Protection & Impact,34,1042,357,3.26,47.13,9.64
+EU,Tech_Firms,Goal,help,Material,Protection & Impact,21,1042,93,2.02,29.11,9.24
+EU,Tech_Firms,Goal,force,Material,Regulatory & Deontic,20,1042,50,1.92,27.72,9.23
+EU,Tech_Firms,Goal,fine,Material,Regulatory & Deontic,19,1042,49,1.82,26.33,9.16
+EU,Tech_Firms,Goal,give,Material,General Material,24,1042,501,2.3,33.27,8.99
+EU,Tech_Firms,Goal,include,Relational,Relational,26,1042,700,2.5,36.04,8.93
+EU,Tech_Firms,Goal,oblige,Material,Regulatory & Deontic,14,1042,23,1.34,19.4,8.75
+EU,Tech_Firms,Goal,sue,Material,Regulatory & Deontic,14,1042,22,1.34,19.4,8.75
+EU,Tech_Firms,Goal,do,Material,General Material,16,1042,196,1.54,22.18,8.73
+EU,Tech_Firms,Goal,accuse,Verbal,Verbal,14,1042,58,1.34,19.4,8.7
+EU,Tech_Firms,Goal,regulate,Material,Regulatory & Deontic,18,1042,403,1.73,24.95,8.67
+EU,Tech_Firms,Goal,ask,Verbal,Verbal,14,1042,165,1.34,19.4,8.57
+EU,Tech_Firms,Goal,involve,Relational,Relational,14,1042,190,1.34,19.4,8.54
+EU,Tech_Firms,Goal,leave,Material,Productive & Commercial,13,1042,149,1.25,18.02,8.48
+EU,Tech_Firms,Goal,represent,Relational,Relational,12,1042,134,1.15,16.63,8.39
+EU,Tech_Firms,Goal,provide,Material,Productive & Commercial,15,1042,516,1.44,20.79,8.3
+EU,Tech_Firms,Goal,build,Material,Productive & Commercial,13,1042,387,1.25,18.02,8.22
+EU,Tech_Firms,Goal,affect,Material,Protection & Impact,11,1042,170,1.06,15.25,8.22
+EU,Tech_Firms,Goal,bring,Material,General Material,12,1042,313,1.15,16.63,8.18
+EU,Tech_Firms,Goal,encourage,Material,General Material,10,1042,140,0.96,13.86,8.11
+EU,Tech_Firms,Goal,enable,Material,Protection & Impact,10,1042,149,0.96,13.86,8.1
+EU,Tech_Firms,Goal,hit,Material,General Material,9,1042,39,0.86,12.47,8.09
+EU,Tech_Firms,Goal,protect,Material,Protection & Impact,12,1042,419,1.15,16.63,8.07
+EU,Tech_Firms,Goal,impact,Material,Protection & Impact,9,1042,70,0.86,12.47,8.05
+EU,Tech_Firms,Goal,expect,Mental,Mental,10,1042,218,0.96,13.86,8.02
+EU,Tech_Firms,Goal,use,Material,Productive & Commercial,19,1042,1417,1.82,26.33,7.98
+EU,Tech_Firms,Goal,order,Material,General Material,8,1042,16,0.77,11.09,7.95
+EU,Tech_Firms,Goal,target,Material,Protection & Impact,8,1042,83,0.77,11.09,7.86
+EU,Tech_Firms,Goal,offer,Material,Productive & Commercial,9,1042,254,0.86,12.47,7.83
+EU,Tech_Firms,Goal,drive,Material,General Material,8,1042,137,0.77,11.09,7.8
+EU,Tech_Firms,Goal,push,Material,General Material,7,1042,70,0.67,9.7,7.69
+EU,Tech_Firms,Goal,prohibit,Material,Regulatory & Deontic,7,1042,87,0.67,9.7,7.67
+EU,Tech_Firms,Goal,put,Material,General Material,8,1042,251,0.77,11.09,7.66
+EU,Tech_Firms,Goal,urge,Verbal,Verbal,7,1042,91,0.67,9.7,7.66
+EU,Tech_Firms,Goal,open,Material,General Material,7,1042,104,0.67,9.7,7.64
+EU,Tech_Firms,Goal,tell,Verbal,Verbal,9,1042,467,0.86,12.47,7.61
+EU,Tech_Firms,Goal,keep,Material,General Material,7,1042,170,0.67,9.7,7.56
+EU,Tech_Firms,Goal,quit,Material,General Material,6,1042,12,0.58,8.32,7.54
+EU,Tech_Firms,Goal,scale,Material,Productive & Commercial,6,1042,40,0.58,8.32,7.51
+EU,Tech_Firms,Goal,stop,Material,Regulatory & Deontic,6,1042,66,0.58,8.32,7.47
+EU,Tech_Firms,Goal,transform,Material,General Material,6,1042,83,0.58,8.32,7.45
+EU,Tech_Firms,Goal,attract,Material,General Material,6,1042,98,0.58,8.32,7.43
+EU,Tech_Firms,Goal,allow,Material,Regulatory & Deontic,6,1042,125,0.58,8.32,7.4
+EU,Tech_Firms,Goal,have,Relational,Relational,13,1042,1616,1.25,18.02,7.32
+EU,Tech_Firms,Goal,create,Material,Productive & Commercial,9,1042,801,0.86,12.47,7.32
+EU,Tech_Firms,Goal,hack,Material,General Material,5,1042,18,0.48,6.93,7.27
+EU,Tech_Firms,Goal,own,Relational,Relational,5,1042,31,0.48,6.93,7.25
+EU,Tech_Firms,Goal,trust,Mental,Mental,5,1042,44,0.48,6.93,7.24
+EU,Tech_Firms,Goal,establish,Material,General Material,6,1042,265,0.58,8.32,7.23
+EU,Tech_Firms,Goal,boost,Material,General Material,5,1042,86,0.48,6.93,7.18
+EU,Tech_Firms,Goal,promote,Material,General Material,5,1042,185,0.48,6.93,7.06
+EU,Tech_Firms,Goal,develop,Material,Productive & Commercial,6,1042,457,0.58,8.32,7.04
+EU,Tech_Firms,Goal,cover,Material,General Material,5,1042,206,0.48,6.93,7.04
+EU,Tech_Firms,Goal,value,Material,General Material,4,1042,11,0.38,5.54,6.96
+EU,Tech_Firms,Goal,found,Material,General Material,4,1042,19,0.38,5.54,6.95
+EU,Tech_Firms,Goal,favor,Material,General Material,4,1042,32,0.38,5.54,6.93
+EU,Tech_Firms,Goal,back,Material,General Material,4,1042,30,0.38,5.54,6.93
+EU,Tech_Firms,Goal,invite,Material,General Material,4,1042,41,0.38,5.54,6.92
+EU,Tech_Firms,Goal,connect,Material,General Material,4,1042,53,0.38,5.54,6.9
+EU,Tech_Firms,Goal,hire,Material,Productive & Commercial,4,1042,62,0.38,5.54,6.89
+EU,Tech_Firms,Goal,know,Mental,Mental,4,1042,60,0.38,5.54,6.89
+EU,Tech_Firms,Goal,see,Mental,Mental,5,1042,353,0.48,6.93,6.88
+EU,Tech_Firms,Goal,inform,Verbal,Verbal,4,1042,68,0.38,5.54,6.88
+EU,Tech_Firms,Goal,run,Material,Productive & Commercial,4,1042,78,0.38,5.54,6.87
+EU,Tech_Firms,Goal,control,Material,Regulatory & Deontic,4,1042,84,0.38,5.54,6.86
+EU,Tech_Firms,Goal,join,Material,General Material,4,1042,87,0.38,5.54,6.86
+EU,Tech_Firms,Goal,lead,Material,Productive & Commercial,4,1042,142,0.38,5.54,6.79
+EU,Tech_Firms,Goal,launch,Material,Productive & Commercial,4,1042,155,0.38,5.54,6.77
+EU,Tech_Firms,Goal,hold,Relational,Relational,4,1042,164,0.38,5.54,6.76
+EU,Tech_Firms,Goal,strengthen,Material,Regulatory & Deontic,4,1042,202,0.38,5.54,6.72
+EU,Tech_Firms,Goal,compel,Material,Regulatory & Deontic,3,1042,3,0.29,4.16,6.56
+EU,Tech_Firms,Goal,bankroll,Material,General Material,3,1042,3,0.29,4.16,6.56
+EU,Tech_Firms,Goal,bind,Material,General Material,3,1042,7,0.29,4.16,6.55
+EU,Tech_Firms,Goal,remind,Material,General Material,3,1042,5,0.29,4.16,6.55
+EU,Tech_Firms,Goal,impersonate,Material,General Material,3,1042,5,0.29,4.16,6.55
+EU,Tech_Firms,Goal,burden,Material,General Material,3,1042,4,0.29,4.16,6.55
+EU,Tech_Firms,Goal,exempt,Material,Regulatory & Deontic,3,1042,10,0.29,4.16,6.55
+EU,Tech_Firms,Goal,count,Material,General Material,3,1042,10,0.29,4.16,6.55
+EU,Tech_Firms,Goal,forecast,Material,General Material,3,1042,12,0.29,4.16,6.54
+EU,Tech_Firms,Goal,rein,Material,General Material,3,1042,24,0.29,4.16,6.53
+EU,Tech_Firms,Goal,engage,Material,General Material,3,1042,24,0.29,4.16,6.53
+EU,Tech_Firms,Goal,startup,Material,General Material,3,1042,24,0.29,4.16,6.53
+EU,Tech_Firms,Goal,kill,Material,General Material,3,1042,27,0.29,4.16,6.52
+EU,Tech_Firms,Goal,start,Material,General Material,3,1042,31,0.29,4.16,6.52
+EU,Tech_Firms,Goal,gather,Material,General Material,3,1042,36,0.29,4.16,6.51
+EU,Tech_Firms,Goal,designate,Material,General Material,3,1042,37,0.29,4.16,6.51
+EU,Tech_Firms,Goal,disrupt,Material,General Material,3,1042,36,0.29,4.16,6.51
+EU,Tech_Firms,Goal,warn,Verbal,Verbal,3,1042,42,0.29,4.16,6.5
+EU,Tech_Firms,Goal,expose,Material,Protection & Impact,3,1042,51,0.29,4.16,6.49
+EU,Tech_Firms,Goal,guide,Material,General Material,3,1042,48,0.29,4.16,6.49
+EU,Tech_Firms,Goal,investigate,Material,Regulatory & Deontic,3,1042,53,0.29,4.16,6.49
+EU,Tech_Firms,Goal,oversee,Material,Regulatory & Deontic,3,1042,58,0.29,4.16,6.48
+EU,Tech_Firms,Goal,access,Material,General Material,3,1042,63,0.29,4.16,6.48
+EU,Tech_Firms,Goal,reshape,Material,General Material,3,1042,62,0.29,4.16,6.48
+EU,Tech_Firms,Goal,review,Material,General Material,3,1042,58,0.29,4.16,6.48
+EU,Tech_Firms,Goal,serve,Relational,Relational,3,1042,64,0.29,4.16,6.47
+EU,Tech_Firms,Goal,take,Material,General Material,5,1042,844,0.48,6.93,6.44
+EU,Tech_Firms,Goal,design,Material,Productive & Commercial,3,1042,112,0.29,4.16,6.41
+EU,Tech_Firms,Goal,produce,Material,Productive & Commercial,3,1042,245,0.29,4.16,6.26
+EU,Tech_Firms,Goal,face,Relational,Relational,3,1042,293,0.29,4.16,6.2
+EU,Tech_Firms,Goal,ensure,Material,General Material,3,1042,327,0.29,4.16,6.17
+EU,Tech_Firms,Goal,set,Material,General Material,3,1042,366,0.29,4.16,6.13
+US,Citizens_Public,Actor,use,Material,Productive & Commercial,146,2926,1286,4.99,92.69,10.15
+US,Citizens_Public,Actor,have,Relational,Relational,175,2926,2553,5.98,111.1,10.03
+US,Citizens_Public,Actor,understand,Mental,Mental,69,2926,227,2.36,43.81,9.49
+US,Citizens_Public,Actor,know,Mental,Mental,58,2926,239,1.98,36.82,9.23
+US,Citizens_Public,Actor,ask,Verbal,Verbal,54,2926,314,1.85,34.28,9.09
+US,Citizens_Public,Actor,want,Mental,Mental,54,2926,508,1.85,34.28,9.01
+US,Citizens_Public,Actor,need,Relational,Relational,58,2926,1046,1.98,36.82,8.9
+US,Citizens_Public,Actor,do,Material,General Material,51,2926,623,1.74,32.38,8.88
+US,Citizens_Public,Actor,feel,Mental,Mental,42,2926,168,1.44,26.66,8.8
+US,Citizens_Public,Actor,make,Material,Productive & Commercial,55,2926,1290,1.88,34.92,8.74
+US,Citizens_Public,Actor,get,Material,General Material,41,2926,452,1.4,26.03,8.64
+US,Citizens_Public,Actor,trust,Mental,Mental,34,2926,87,1.16,21.59,8.53
+US,Citizens_Public,Actor,create,Material,Productive & Commercial,40,2926,668,1.37,25.39,8.51
+US,Citizens_Public,Actor,see,Mental,Mental,37,2926,413,1.26,23.49,8.5
+US,Citizens_Public,Actor,think,Mental,Mental,30,2926,216,1.03,19.05,8.29
+US,Citizens_Public,Actor,say,Verbal,Verbal,66,2926,4828,2.26,41.9,8.12
+US,Citizens_Public,Actor,build,Material,Productive & Commercial,28,2926,389,0.96,17.78,8.11
+US,Citizens_Public,Actor,work,Material,General Material,27,2926,761,0.92,17.14,7.91
+US,Citizens_Public,Actor,write,Verbal,Verbal,23,2926,401,0.79,14.6,7.82
+US,Citizens_Public,Actor,go,Material,General Material,25,2926,917,0.85,15.87,7.74
+US,Citizens_Public,Actor,learn,Mental,Mental,19,2926,147,0.65,12.06,7.66
+US,Citizens_Public,Actor,interact,Material,General Material,17,2926,46,0.58,10.79,7.55
+US,Citizens_Public,Actor,express,Verbal,Verbal,16,2926,102,0.55,10.16,7.44
+US,Citizens_Public,Actor,find,Mental,Mental,18,2926,496,0.62,11.43,7.43
+US,Citizens_Public,Actor,choose,Mental,Mental,16,2926,109,0.55,10.16,7.43
+US,Citizens_Public,Actor,receive,Material,General Material,16,2926,118,0.55,10.16,7.43
+US,Citizens_Public,Actor,call,Verbal,Verbal,17,2926,499,0.58,10.79,7.35
+US,Citizens_Public,Actor,warn,Verbal,Verbal,16,2926,324,0.55,10.16,7.33
+US,Citizens_Public,Actor,generate,Material,Productive & Commercial,16,2926,365,0.55,10.16,7.32
+US,Citizens_Public,Actor,turn,Material,General Material,15,2926,166,0.51,9.52,7.31
+US,Citizens_Public,Actor,take,Material,General Material,19,2926,1053,0.65,12.06,7.29
+US,Citizens_Public,Actor,pay,Material,General Material,14,2926,116,0.48,8.89,7.24
+US,Citizens_Public,Actor,share,Material,General Material,14,2926,155,0.48,8.89,7.22
+US,Citizens_Public,Actor,believe,Mental,Mental,14,2926,172,0.48,8.89,7.21
+US,Citizens_Public,Actor,identify,Material,General Material,14,2926,193,0.48,8.89,7.2
+US,Citizens_Public,Actor,access,Material,General Material,13,2926,59,0.44,8.25,7.16
+US,Citizens_Public,Actor,review,Material,General Material,13,2926,61,0.44,8.25,7.16
+US,Citizens_Public,Actor,raise,Material,General Material,14,2926,311,0.48,8.89,7.15
+US,Citizens_Public,Actor,spend,Material,Productive & Commercial,13,2926,146,0.44,8.25,7.12
+US,Citizens_Public,Actor,point,Verbal,Verbal,13,2926,160,0.44,8.25,7.11
+US,Citizens_Public,Actor,try,Material,General Material,13,2926,246,0.44,8.25,7.07
+US,Citizens_Public,Actor,sue,Material,Regulatory & Deontic,12,2926,53,0.41,7.62,7.04
+US,Citizens_Public,Actor,opt,Material,General Material,12,2926,55,0.41,7.62,7.04
+US,Citizens_Public,Actor,sign,Material,General Material,13,2926,362,0.44,8.25,7.02
+US,Citizens_Public,Actor,benefit,Material,Protection & Impact,12,2926,135,0.41,7.62,7.01
+US,Citizens_Public,Actor,put,Material,General Material,12,2926,262,0.41,7.62,6.95
+US,Citizens_Public,Actor,become,Relational,Relational,15,2926,1072,0.51,9.52,6.94
+US,Citizens_Public,Actor,develop,Material,Productive & Commercial,12,2926,377,0.41,7.62,6.9
+US,Citizens_Public,Actor,talk,Verbal,Verbal,11,2926,86,0.38,6.98,6.9
+US,Citizens_Public,Actor,come,Material,General Material,14,2926,1002,0.48,8.89,6.87
+US,Citizens_Public,Actor,decide,Mental,Mental,11,2926,146,0.38,6.98,6.87
+US,Citizens_Public,Actor,rely,Relational,Relational,11,2926,193,0.38,6.98,6.85
+US,Citizens_Public,Actor,respond,Verbal,Verbal,11,2926,216,0.38,6.98,6.84
+US,Citizens_Public,Actor,deserve,Material,General Material,10,2926,33,0.34,6.35,6.79
+US,Citizens_Public,Actor,live,Material,General Material,10,2926,74,0.34,6.35,6.77
+US,Citizens_Public,Actor,vote,Material,General Material,10,2926,78,0.34,6.35,6.77
+US,Citizens_Public,Actor,control,Material,Regulatory & Deontic,10,2926,81,0.34,6.35,6.77
+US,Citizens_Public,Actor,engage,Material,General Material,10,2926,69,0.34,6.35,6.77
+US,Citizens_Public,Actor,stop,Material,Regulatory & Deontic,10,2926,100,0.34,6.35,6.76
+US,Citizens_Public,Actor,expect,Mental,Mental,10,2926,131,0.34,6.35,6.74
+US,Citizens_Public,Actor,tell,Verbal,Verbal,12,2926,770,0.41,7.62,6.73
+US,Citizens_Public,Actor,adopt,Material,Regulatory & Deontic,10,2926,250,0.34,6.35,6.69
+US,Citizens_Public,Actor,note,Verbal,Verbal,10,2926,258,0.34,6.35,6.69
+US,Citizens_Public,Actor,click,Material,General Material,9,2926,13,0.31,5.71,6.65
+US,Citizens_Public,Actor,fear,Mental,Mental,9,2926,36,0.31,5.71,6.64
+US,Citizens_Public,Actor,start,Material,General Material,10,2926,380,0.34,6.35,6.63
+US,Citizens_Public,Actor,experience,Mental,Mental,9,2926,45,0.31,5.71,6.63
+US,Citizens_Public,Actor,move,Material,General Material,10,2926,403,0.34,6.35,6.62
+US,Citizens_Public,Actor,own,Relational,Relational,9,2926,78,0.31,5.71,6.62
+US,Citizens_Public,Actor,file,Material,General Material,9,2926,68,0.31,5.71,6.62
+US,Citizens_Public,Actor,lose,Material,General Material,9,2926,82,0.31,5.71,6.62
+US,Citizens_Public,Actor,face,Relational,Relational,10,2926,421,0.34,6.35,6.61
+US,Citizens_Public,Actor,report,Verbal,Verbal,9,2926,390,0.31,5.71,6.47
+US,Citizens_Public,Actor,hear,Mental,Mental,8,2926,32,0.27,5.08,6.47
+US,Citizens_Public,Actor,assume,Material,General Material,8,2926,55,0.27,5.08,6.46
+US,Citizens_Public,Actor,worry,Mental,Mental,8,2926,77,0.27,5.08,6.45
+US,Citizens_Public,Actor,remain,Relational,Relational,9,2926,467,0.31,5.71,6.44
+US,Citizens_Public,Actor,act,Relational,Relational,8,2926,186,0.27,5.08,6.4
+US,Citizens_Public,Actor,help,Material,Protection & Impact,9,2926,600,0.31,5.71,6.39
+US,Citizens_Public,Actor,upload,Material,General Material,7,2926,14,0.24,4.44,6.29
+US,Citizens_Public,Actor,enjoy,Mental,Mental,7,2926,23,0.24,4.44,6.28
+US,Citizens_Public,Actor,explore,Material,General Material,7,2926,47,0.24,4.44,6.27
+US,Citizens_Public,Actor,view,Mental,Mental,7,2926,54,0.24,4.44,6.27
+US,Citizens_Public,Actor,realize,Mental,Mental,7,2926,39,0.24,4.44,6.27
+US,Citizens_Public,Actor,stand,Relational,Relational,7,2926,111,0.24,4.44,6.24
+US,Citizens_Public,Actor,speak,Verbal,Verbal,7,2926,129,0.24,4.44,6.23
+US,Citizens_Public,Actor,claim,Verbal,Verbal,7,2926,191,0.24,4.44,6.2
+US,Citizens_Public,Actor,seek,Mental,Mental,7,2926,248,0.24,4.44,6.18
+US,Citizens_Public,Actor,show,Relational,Relational,7,2926,434,0.24,4.44,6.09
+US,Citizens_Public,Actor,override,Material,General Material,6,2926,16,0.21,3.81,6.06
+US,Citizens_Public,Actor,encounter,Material,General Material,6,2926,16,0.21,3.81,6.06
+US,Citizens_Public,Actor,switch,Material,General Material,6,2926,20,0.21,3.81,6.06
+US,Citizens_Public,Actor,provide,Material,Productive & Commercial,7,2926,544,0.24,4.44,6.05
+US,Citizens_Public,Actor,connect,Material,General Material,6,2926,43,0.21,3.81,6.05
+US,Citizens_Public,Actor,interpret,Material,General Material,6,2926,36,0.21,3.81,6.05
+US,Citizens_Public,Actor,care,Mental,Mental,6,2926,34,0.21,3.81,6.05
+US,Citizens_Public,Actor,suffer,Mental,Mental,6,2926,37,0.21,3.81,6.05
+US,Citizens_Public,Actor,behave,Material,General Material,6,2926,42,0.21,3.81,6.05
+US,Citizens_Public,Actor,oversee,Material,Regulatory & Deontic,6,2926,62,0.21,3.81,6.04
+US,Citizens_Public,Actor,buy,Material,Productive & Commercial,6,2926,53,0.21,3.81,6.04
+US,Citizens_Public,Actor,test,Material,Productive & Commercial,6,2926,75,0.21,3.81,6.03
+US,Citizens_Public,Actor,read,Material,General Material,6,2926,79,0.21,3.81,6.03
+US,Citizens_Public,Actor,recognize,Mental,Mental,6,2926,105,0.21,3.81,6.02
+US,Citizens_Public,Actor,manage,Material,General Material,6,2926,116,0.21,3.81,6.01
+US,Citizens_Public,Actor,seem,Relational,Relational,6,2926,229,0.21,3.81,5.96
+US,Citizens_Public,Actor,argue,Verbal,Verbal,6,2926,260,0.21,3.81,5.95
+US,Citizens_Public,Actor,keep,Material,General Material,6,2926,255,0.21,3.81,5.95
+US,Citizens_Public,Actor,agree,Mental,Mental,6,2926,273,0.21,3.81,5.94
+US,Citizens_Public,Actor,produce,Material,Productive & Commercial,6,2926,279,0.21,3.81,5.94
+US,Citizens_Public,Actor,focus,Material,General Material,6,2926,301,0.21,3.81,5.93
+US,Citizens_Public,Actor,follow,Material,Regulatory & Deontic,6,2926,330,0.21,3.81,5.92
+US,Citizens_Public,Actor,set,Material,General Material,6,2926,331,0.21,3.81,5.92
+US,Citizens_Public,Actor,give,Material,General Material,6,2926,357,0.21,3.81,5.9
+US,Citizens_Public,Actor,continue,Material,General Material,6,2926,452,0.21,3.81,5.86
+US,Citizens_Public,Actor,download,Material,General Material,5,2926,6,0.17,3.17,5.8
+US,Citizens_Public,Actor,paste,Material,General Material,5,2926,6,0.17,3.17,5.8
+US,Citizens_Public,Actor,appreciate,Material,General Material,5,2926,9,0.17,3.17,5.8
+US,Citizens_Public,Actor,lean,Material,General Material,5,2926,39,0.17,3.17,5.79
+US,Citizens_Public,Actor,visit,Material,General Material,5,2926,28,0.17,3.17,5.79
+US,Citizens_Public,Actor,afford,Material,General Material,5,2926,39,0.17,3.17,5.79
+US,Citizens_Public,Actor,die,Material,General Material,5,2926,29,0.17,3.17,5.79
+US,Citizens_Public,Actor,submit,Material,General Material,5,2926,30,0.17,3.17,5.79
+US,Citizens_Public,Actor,challenge,Material,General Material,5,2926,49,0.17,3.17,5.78
+US,Citizens_Public,Actor,weigh,Material,General Material,5,2926,50,0.17,3.17,5.78
+US,Citizens_Public,Actor,sit,Material,General Material,5,2926,121,0.17,3.17,5.75
+US,Citizens_Public,Actor,run,Material,Productive & Commercial,5,2926,235,0.17,3.17,5.7
+US,Citizens_Public,Actor,drive,Material,General Material,5,2926,283,0.17,3.17,5.67
+US,Citizens_Public,Actor,begin,Material,General Material,5,2926,345,0.17,3.17,5.65
+US,Citizens_Public,Actor,look,Relational,Relational,5,2926,438,0.17,3.17,5.61
+US,Citizens_Public,Actor,react,Material,General Material,4,2926,18,0.14,2.54,5.48
+US,Citizens_Public,Actor,craft,Material,General Material,4,2926,20,0.14,2.54,5.48
+US,Citizens_Public,Actor,notice,Mental,Mental,4,2926,17,0.14,2.54,5.48
+US,Citizens_Public,Actor,love,Mental,Mental,4,2926,15,0.14,2.54,5.48
+US,Citizens_Public,Actor,like,Mental,Mental,4,2926,18,0.14,2.54,5.48
+US,Citizens_Public,Actor,spot,Material,General Material,4,2926,14,0.14,2.54,5.48
+US,Citizens_Public,Actor,check,Material,General Material,4,2926,41,0.14,2.54,5.47
+US,Citizens_Public,Actor,experiment,Material,General Material,4,2926,35,0.14,2.54,5.47
+US,Citizens_Public,Actor,wait,Material,General Material,4,2926,41,0.14,2.54,5.47
+US,Citizens_Public,Actor,initiate,Material,General Material,4,2926,33,0.14,2.54,5.47
+US,Citizens_Public,Actor,authorize,Material,General Material,4,2926,24,0.14,2.54,5.47
+US,Citizens_Public,Actor,compare,Material,General Material,4,2926,37,0.14,2.54,5.47
+US,Citizens_Public,Actor,travel,Material,General Material,4,2926,33,0.14,2.54,5.47
+US,Citizens_Public,Actor,prefer,Mental,Mental,4,2926,24,0.14,2.54,5.47
+US,Citizens_Public,Actor,walk,Material,General Material,4,2926,22,0.14,2.54,5.47
+US,Citizens_Public,Actor,request,Material,General Material,4,2926,39,0.14,2.54,5.47
+US,Citizens_Public,Actor,include,Relational,Relational,5,2926,803,0.17,3.17,5.46
+US,Citizens_Public,Actor,detect,Material,General Material,4,2926,55,0.14,2.54,5.46
+US,Citizens_Public,Actor,prompt,Material,General Material,4,2926,57,0.14,2.54,5.46
+US,Citizens_Public,Actor,welcome,Verbal,Verbal,4,2926,50,0.14,2.54,5.46
+US,Citizens_Public,Actor,retain,Material,General Material,4,2926,45,0.14,2.54,5.46
+US,Citizens_Public,Actor,flag,Material,General Material,4,2926,48,0.14,2.54,5.46
+US,Citizens_Public,Actor,design,Material,Productive & Commercial,4,2926,42,0.14,2.54,5.46
+US,Citizens_Public,Actor,intend,Mental,Mental,4,2926,44,0.14,2.54,5.46
+US,Citizens_Public,Actor,post,Material,General Material,4,2926,50,0.14,2.54,5.46
+US,Citizens_Public,Actor,achieve,Material,General Material,4,2926,54,0.14,2.54,5.46
+US,Citizens_Public,Actor,tend,Material,General Material,4,2926,82,0.14,2.54,5.45
+US,Citizens_Public,Actor,advocate,Material,General Material,4,2926,63,0.14,2.54,5.45
+US,Citizens_Public,Actor,train,Material,Productive & Commercial,4,2926,79,0.14,2.54,5.45
+US,Citizens_Public,Actor,maintain,Material,General Material,4,2926,99,0.14,2.54,5.44
+US,Citizens_Public,Actor,send,Material,General Material,4,2926,99,0.14,2.54,5.44
+US,Citizens_Public,Actor,commit,Material,General Material,4,2926,104,0.14,2.54,5.43
+US,Citizens_Public,Actor,handle,Material,General Material,4,2926,107,0.14,2.54,5.43
+US,Citizens_Public,Actor,demand,Verbal,Verbal,4,2926,124,0.14,2.54,5.43
+US,Citizens_Public,Actor,stay,Material,General Material,4,2926,118,0.14,2.54,5.43
+US,Citizens_Public,Actor,contribute,Material,General Material,4,2926,143,0.14,2.54,5.42
+US,Citizens_Public,Actor,describe,Verbal,Verbal,4,2926,141,0.14,2.54,5.42
+US,Citizens_Public,Actor,gain,Material,General Material,4,2926,127,0.14,2.54,5.42
+US,Citizens_Public,Actor,reach,Material,General Material,4,2926,209,0.14,2.54,5.39
+US,Citizens_Public,Actor,meet,Material,General Material,4,2926,224,0.14,2.54,5.38
+US,Citizens_Public,Actor,play,Material,General Material,4,2926,213,0.14,2.54,5.38
+US,Citizens_Public,Actor,push,Material,General Material,4,2926,223,0.14,2.54,5.38
+US,Citizens_Public,Actor,bring,Material,General Material,4,2926,276,0.14,2.54,5.36
+US,Citizens_Public,Actor,aim,Mental,Mental,4,2926,261,0.14,2.54,5.36
+US,Citizens_Public,Actor,grow,Material,General Material,4,2926,257,0.14,2.54,5.36
+US,Citizens_Public,Actor,register,Material,General Material,3,2926,8,0.1,1.9,5.07
+US,Citizens_Public,Actor,misunderstand,Material,General Material,3,2926,7,0.1,1.9,5.07
+US,Citizens_Public,Actor,consent,Material,General Material,3,2926,5,0.1,1.9,5.07
+US,Citizens_Public,Actor,input,Material,General Material,3,2926,5,0.1,1.9,5.07
+US,Citizens_Public,Actor,intervene,Material,General Material,3,2926,16,0.1,1.9,5.06
+US,Citizens_Public,Actor,oppose,Material,General Material,3,2926,28,0.1,1.9,5.06
+US,Citizens_Public,Actor,grant,Material,General Material,3,2926,29,0.1,1.9,5.06
+US,Citizens_Public,Actor,distinguish,Material,General Material,3,2926,16,0.1,1.9,5.06
+US,Citizens_Public,Actor,complain,Verbal,Verbal,3,2926,21,0.1,1.9,5.06
+US,Citizens_Public,Actor,declare,Verbal,Verbal,3,2926,23,0.1,1.9,5.06
+US,Citizens_Public,Actor,bypass,Material,Regulatory & Deontic,3,2926,14,0.1,1.9,5.06
+US,Citizens_Public,Actor,assign,Material,General Material,3,2926,23,0.1,1.9,5.06
+US,Citizens_Public,Actor,save,Material,General Material,3,2926,28,0.1,1.9,5.06
+US,Citizens_Public,Actor,select,Material,General Material,3,2926,15,0.1,1.9,5.06
+US,Citizens_Public,Actor,license,Material,General Material,3,2926,23,0.1,1.9,5.06
+US,Citizens_Public,Actor,store,Material,General Material,3,2926,23,0.1,1.9,5.06
+US,Citizens_Public,Actor,figure,Material,General Material,3,2926,26,0.1,1.9,5.06
+US,Citizens_Public,Actor,reject,Mental,Mental,3,2926,51,0.1,1.9,5.05
+US,Citizens_Public,Actor,verify,Material,General Material,3,2926,39,0.1,1.9,5.05
+US,Citizens_Public,Actor,navigate,Material,General Material,3,2926,41,0.1,1.9,5.05
+US,Citizens_Public,Actor,touch,Material,General Material,3,2926,49,0.1,1.9,5.05
+US,Citizens_Public,Actor,deny,Verbal,Verbal,3,2926,36,0.1,1.9,5.05
+US,Citizens_Public,Actor,consume,Material,General Material,3,2926,34,0.1,1.9,5.05
+US,Citizens_Public,Actor,miss,Material,General Material,3,2926,46,0.1,1.9,5.05
+US,Citizens_Public,Actor,acquire,Material,Productive & Commercial,3,2926,42,0.1,1.9,5.05
+US,Citizens_Public,Actor,study,Material,General Material,3,2926,37,0.1,1.9,5.05
+US,Citizens_Public,Actor,watch,Mental,Mental,3,2926,57,0.1,1.9,5.04
+US,Citizens_Public,Actor,grapple,Material,General Material,3,2926,52,0.1,1.9,5.04
+US,Citizens_Public,Actor,embed,Material,General Material,3,2926,57,0.1,1.9,5.04
+US,Citizens_Public,Actor,process,Material,General Material,3,2926,68,0.1,1.9,5.04
+US,Citizens_Public,Actor,cite,Verbal,Verbal,3,2926,75,0.1,1.9,5.03
+US,Citizens_Public,Actor,replace,Material,Protection & Impact,3,2926,90,0.1,1.9,5.03
+US,Citizens_Public,Actor,let,Material,Regulatory & Deontic,3,2926,90,0.1,1.9,5.03
+US,Citizens_Public,Actor,lie,Material,General Material,3,2926,89,0.1,1.9,5.03
+US,Citizens_Public,Actor,be,Relational,Relational,3,2926,76,0.1,1.9,5.03
+US,Citizens_Public,Actor,disclose,Verbal,Verbal,3,2926,73,0.1,1.9,5.03
+US,Citizens_Public,Actor,perform,Material,General Material,3,2926,79,0.1,1.9,5.03
+US,Citizens_Public,Actor,urge,Verbal,Verbal,3,2926,89,0.1,1.9,5.03
+US,Citizens_Public,Actor,open,Material,General Material,3,2926,95,0.1,1.9,5.02
+US,Citizens_Public,Actor,confirm,Verbal,Verbal,3,2926,98,0.1,1.9,5.02
+US,Citizens_Public,Actor,struggle,Material,General Material,3,2926,110,0.1,1.9,5.02
+US,Citizens_Public,Actor,end,Material,General Material,3,2926,130,0.1,1.9,5.01
+US,Citizens_Public,Actor,join,Material,General Material,3,2926,129,0.1,1.9,5.01
+US,Citizens_Public,Actor,leave,Material,Productive & Commercial,3,2926,150,0.1,1.9,5.0
+US,Citizens_Public,Actor,happen,Material,General Material,3,2926,150,0.1,1.9,5.0
+US,Citizens_Public,Actor,approve,Material,Regulatory & Deontic,3,2926,145,0.1,1.9,5.0
+US,Citizens_Public,Actor,represent,Relational,Relational,3,2926,169,0.1,1.9,4.99
+US,Citizens_Public,Actor,increase,Material,General Material,3,2926,168,0.1,1.9,4.99
+US,Citizens_Public,Actor,consider,Mental,Mental,3,2926,196,0.1,1.9,4.98
+US,Citizens_Public,Actor,exist,Relational,Relational,3,2926,197,0.1,1.9,4.98
+US,Citizens_Public,Actor,hold,Relational,Relational,3,2926,239,0.1,1.9,4.96
+US,Citizens_Public,Actor,fall,Material,General Material,3,2926,235,0.1,1.9,4.96
+US,Citizens_Public,Actor,support,Material,Protection & Impact,3,2926,266,0.1,1.9,4.94
+US,Citizens_Public,Actor,protect,Material,Protection & Impact,3,2926,268,0.1,1.9,4.94
+US,Citizens_Public,Actor,apply,Material,Regulatory & Deontic,3,2926,423,0.1,1.9,4.88
+US,Citizens_Public,Actor,lead,Material,Productive & Commercial,3,2926,684,0.1,1.9,4.77
+US,Citizens_Public,Goal,protect,Material,Protection & Impact,250,2155,941,11.6,158.72,11.37
+US,Citizens_Public,Goal,give,Material,General Material,76,2155,1324,3.53,48.25,9.48
+US,Citizens_Public,Goal,inform,Verbal,Verbal,39,2155,133,1.81,24.76,9.13
+US,Citizens_Public,Goal,affect,Material,Protection & Impact,37,2155,297,1.72,23.49,8.95
+US,Citizens_Public,Goal,keep,Material,General Material,39,2155,451,1.81,24.76,8.94
+US,Citizens_Public,Goal,serve,Relational,Relational,34,2155,142,1.58,21.59,8.92
+US,Citizens_Public,Goal,identify,Material,General Material,35,2155,418,1.62,22.22,8.8
+US,Citizens_Public,Goal,enable,Material,Protection & Impact,34,2155,392,1.58,21.59,8.77
+US,Citizens_Public,Goal,tell,Verbal,Verbal,38,2155,798,1.76,24.12,8.72
+US,Citizens_Public,Goal,help,Material,Protection & Impact,30,2155,206,1.39,19.05,8.7
+US,Citizens_Public,Goal,manipulate,Material,Protection & Impact,28,2155,96,1.3,17.78,8.67
+US,Citizens_Public,Goal,target,Material,Protection & Impact,29,2155,209,1.35,18.41,8.65
+US,Citizens_Public,Goal,ask,Verbal,Verbal,28,2155,455,1.3,17.78,8.46
+US,Citizens_Public,Goal,harm,Material,Protection & Impact,22,2155,76,1.02,13.97,8.34
+US,Citizens_Public,Goal,leave,Material,Productive & Commercial,24,2155,347,1.11,15.24,8.3
+US,Citizens_Public,Goal,mislead,Material,General Material,21,2155,30,0.97,13.33,8.3
+US,Citizens_Public,Goal,trick,Material,General Material,21,2155,35,0.97,13.33,8.3
+US,Citizens_Public,Goal,benefit,Material,Protection & Impact,21,2155,85,0.97,13.33,8.26
+US,Citizens_Public,Goal,empower,Material,Protection & Impact,21,2155,102,0.97,13.33,8.25
+US,Citizens_Public,Goal,reach,Material,General Material,23,2155,331,1.07,14.6,8.24
+US,Citizens_Public,Goal,have,Relational,Relational,46,2155,3582,2.13,29.2,8.04
+US,Citizens_Public,Goal,support,Material,Protection & Impact,21,2155,600,0.97,13.33,7.96
+US,Citizens_Public,Goal,bring,Material,General Material,21,2155,611,0.97,13.33,7.96
+US,Citizens_Public,Goal,involve,Relational,Relational,19,2155,346,0.88,12.06,7.96
+US,Citizens_Public,Goal,profile,Material,General Material,16,2155,19,0.74,10.16,7.91
+US,Citizens_Public,Goal,educate,Material,Protection & Impact,16,2155,43,0.74,10.16,7.9
+US,Citizens_Public,Goal,put,Material,General Material,19,2155,580,0.88,12.06,7.83
+US,Citizens_Public,Goal,outsmart,Material,General Material,15,2155,15,0.7,9.52,7.82
+US,Citizens_Public,Goal,require,Material,Regulatory & Deontic,23,2155,1357,1.07,14.6,7.75
+US,Citizens_Public,Goal,influence,Material,General Material,15,2155,149,0.7,9.52,7.74
+US,Citizens_Public,Goal,provide,Material,Productive & Commercial,21,2155,1125,0.97,13.33,7.71
+US,Citizens_Public,Goal,encourage,Material,General Material,15,2155,267,0.7,9.52,7.66
+US,Citizens_Public,Goal,represent,Relational,Relational,15,2155,287,0.7,9.52,7.65
+US,Citizens_Public,Goal,exploit,Material,Protection & Impact,13,2155,103,0.6,8.25,7.56
+US,Citizens_Public,Goal,replace,Material,Protection & Impact,13,2155,138,0.6,8.25,7.54
+US,Citizens_Public,Goal,pay,Material,General Material,13,2155,188,0.6,8.25,7.51
+US,Citizens_Public,Goal,compensate,Material,General Material,12,2155,25,0.56,7.62,7.49
+US,Citizens_Public,Goal,teach,Material,General Material,12,2155,61,0.56,7.62,7.47
+US,Citizens_Public,Goal,dazzle,Material,General Material,11,2155,19,0.51,6.98,7.37
+US,Citizens_Public,Goal,employ,Material,General Material,11,2155,60,0.51,6.98,7.35
+US,Citizens_Public,Goal,safeguard,Material,Protection & Impact,11,2155,130,0.51,6.98,7.3
+US,Citizens_Public,Goal,judge,Mental,Mental,10,2155,23,0.46,6.35,7.23
+US,Citizens_Public,Goal,warn,Verbal,Verbal,10,2155,84,0.46,6.35,7.19
+US,Citizens_Public,Goal,hire,Material,Productive & Commercial,10,2155,148,0.46,6.35,7.15
+US,Citizens_Public,Goal,force,Material,Regulatory & Deontic,10,2155,181,0.46,6.35,7.13
+US,Citizens_Public,Goal,offer,Material,Productive & Commercial,12,2155,718,0.56,7.62,7.1
+US,Citizens_Public,Goal,expose,Material,Protection & Impact,9,2155,137,0.42,5.71,7.01
+US,Citizens_Public,Goal,stop,Material,Regulatory & Deontic,9,2155,135,0.42,5.71,7.01
+US,Citizens_Public,Goal,allow,Material,Regulatory & Deontic,9,2155,173,0.42,5.71,6.99
+US,Citizens_Public,Goal,prevent,Material,General Material,10,2155,451,0.46,6.35,6.97
+US,Citizens_Public,Goal,impact,Material,Protection & Impact,9,2155,198,0.42,5.71,6.97
+US,Citizens_Public,Goal,ensure,Material,General Material,11,2155,738,0.51,6.98,6.96
+US,Citizens_Public,Goal,draw,Material,General Material,9,2155,206,0.42,5.71,6.96
+US,Citizens_Public,Goal,ban,Material,Regulatory & Deontic,9,2155,304,0.42,5.71,6.91
+US,Citizens_Public,Goal,notify,Verbal,Verbal,8,2155,29,0.37,5.08,6.91
+US,Citizens_Public,Goal,impersonate,Material,General Material,8,2155,33,0.37,5.08,6.9
+US,Citizens_Public,Goal,assign,Material,General Material,8,2155,73,0.37,5.08,6.88
+US,Citizens_Public,Goal,show,Relational,Relational,8,2155,268,0.37,5.08,6.76
+US,Citizens_Public,Goal,alert,Material,General Material,7,2155,25,0.32,4.44,6.72
+US,Citizens_Public,Goal,outperform,Material,General Material,7,2155,37,0.32,4.44,6.71
+US,Citizens_Public,Goal,categorize,Material,General Material,7,2155,57,0.32,4.44,6.7
+US,Citizens_Public,Goal,lose,Material,General Material,7,2155,191,0.32,4.44,6.61
+US,Citizens_Public,Goal,include,Relational,Relational,11,2155,1673,0.51,6.98,6.56
+US,Citizens_Public,Goal,induce,Material,General Material,6,2155,11,0.28,3.81,6.5
+US,Citizens_Public,Goal,reward,Material,General Material,6,2155,32,0.28,3.81,6.49
+US,Citizens_Public,Goal,equip,Material,General Material,6,2155,30,0.28,3.81,6.49
+US,Citizens_Public,Goal,rank,Material,General Material,6,2155,35,0.28,3.81,6.49
+US,Citizens_Public,Goal,shield,Material,Protection & Impact,6,2155,27,0.28,3.81,6.49
+US,Citizens_Public,Goal,prepare,Material,General Material,6,2155,61,0.28,3.81,6.47
+US,Citizens_Public,Goal,attract,Material,General Material,6,2155,85,0.28,3.81,6.46
+US,Citizens_Public,Goal,classify,Material,General Material,6,2155,89,0.28,3.81,6.45
+US,Citizens_Public,Goal,retain,Material,General Material,6,2155,102,0.28,3.81,6.44
+US,Citizens_Public,Goal,urge,Verbal,Verbal,6,2155,153,0.28,3.81,6.41
+US,Citizens_Public,Goal,assess,Mental,Mental,6,2155,205,0.28,3.81,6.38
+US,Citizens_Public,Goal,treat,Material,General Material,6,2155,229,0.28,3.81,6.37
+US,Citizens_Public,Goal,get,Material,General Material,7,2155,724,0.32,4.44,6.32
+US,Citizens_Public,Goal,need,Relational,Relational,7,2155,783,0.32,4.44,6.29
+US,Citizens_Public,Goal,understand,Mental,Mental,6,2155,394,0.28,3.81,6.27
+US,Citizens_Public,Goal,deceive,Material,Protection & Impact,5,2155,11,0.23,3.17,6.24
+US,Citizens_Public,Goal,survey,Material,General Material,5,2155,30,0.23,3.17,6.23
+US,Citizens_Public,Goal,bar,Material,General Material,5,2155,27,0.23,3.17,6.23
+US,Citizens_Public,Goal,engage,Material,General Material,5,2155,22,0.23,3.17,6.23
+US,Citizens_Public,Goal,advise,Verbal,Verbal,5,2155,43,0.23,3.17,6.22
+US,Citizens_Public,Goal,touch,Material,General Material,5,2155,45,0.23,3.17,6.22
+US,Citizens_Public,Goal,hurt,Material,Protection & Impact,5,2155,40,0.23,3.17,6.22
+US,Citizens_Public,Goal,assist,Material,Protection & Impact,5,2155,43,0.23,3.17,6.22
+US,Citizens_Public,Goal,take,Material,General Material,9,2155,1845,0.42,5.71,6.2
+US,Citizens_Public,Goal,threaten,Verbal,Verbal,5,2155,116,0.23,3.17,6.17
+US,Citizens_Public,Goal,know,Mental,Mental,5,2155,156,0.23,3.17,6.15
+US,Citizens_Public,Goal,track,Material,Protection & Impact,5,2155,145,0.23,3.17,6.15
+US,Citizens_Public,Goal,remove,Material,General Material,5,2155,172,0.23,3.17,6.14
+US,Citizens_Public,Goal,transform,Material,General Material,5,2155,198,0.23,3.17,6.12
+US,Citizens_Public,Goal,push,Material,General Material,5,2155,200,0.23,3.17,6.12
+US,Citizens_Public,Goal,train,Material,Productive & Commercial,6,2155,690,0.28,3.81,6.11
+US,Citizens_Public,Goal,cause,Material,General Material,5,2155,247,0.23,3.17,6.09
+US,Citizens_Public,Goal,lead,Material,Productive & Commercial,5,2155,412,0.23,3.17,6.0
+US,Citizens_Public,Goal,improve,Material,General Material,5,2155,413,0.23,3.17,6.0
+US,Citizens_Public,Goal,find,Mental,Mental,5,2155,459,0.23,3.17,5.97
+US,Citizens_Public,Goal,owe,Material,General Material,4,2155,12,0.19,2.54,5.92
+US,Citizens_Public,Goal,reassure,Material,General Material,4,2155,12,0.19,2.54,5.92
+US,Citizens_Public,Goal,inspire,Material,General Material,4,2155,26,0.19,2.54,5.91
+US,Citizens_Public,Goal,displace,Material,Protection & Impact,4,2155,18,0.19,2.54,5.91
+US,Citizens_Public,Goal,recruit,Material,General Material,4,2155,21,0.19,2.54,5.91
+US,Citizens_Public,Goal,convince,Material,General Material,4,2155,37,0.19,2.54,5.9
+US,Citizens_Public,Goal,mimic,Material,General Material,4,2155,36,0.19,2.54,5.9
+US,Citizens_Public,Goal,deny,Verbal,Verbal,4,2155,62,0.19,2.54,5.89
+US,Citizens_Public,Goal,kill,Material,General Material,4,2155,64,0.19,2.54,5.88
+US,Citizens_Public,Goal,direct,Material,General Material,4,2155,71,0.19,2.54,5.88
+US,Citizens_Public,Goal,erode,Material,General Material,4,2155,63,0.19,2.54,5.88
+US,Citizens_Public,Goal,invite,Material,General Material,4,2155,92,0.19,2.54,5.87
+US,Citizens_Public,Goal,flag,Material,General Material,4,2155,84,0.19,2.54,5.87
+US,Citizens_Public,Goal,welcome,Verbal,Verbal,4,2155,100,0.19,2.54,5.86
+US,Citizens_Public,Goal,guide,Material,General Material,4,2155,105,0.19,2.54,5.86
+US,Citizens_Public,Goal,trust,Mental,Mental,4,2155,116,0.19,2.54,5.85
+US,Citizens_Public,Goal,win,Material,General Material,4,2155,122,0.19,2.54,5.85
+US,Citizens_Public,Goal,lay,Material,General Material,4,2155,139,0.19,2.54,5.84
+US,Citizens_Public,Goal,see,Mental,Mental,5,2155,823,0.23,3.17,5.78
+US,Citizens_Public,Goal,make,Material,Productive & Commercial,6,2155,1558,0.28,3.81,5.73
+US,Citizens_Public,Goal,expect,Mental,Mental,4,2155,340,0.19,2.54,5.72
+US,Citizens_Public,Goal,create,Material,Productive & Commercial,6,2155,1661,0.28,3.81,5.69
+US,Citizens_Public,Goal,meet,Material,General Material,4,2155,387,0.19,2.54,5.69
+US,Citizens_Public,Goal,build,Material,Productive & Commercial,5,2155,1279,0.23,3.17,5.58
+US,Citizens_Public,Goal,harass,Material,General Material,3,2155,3,0.14,1.9,5.51
+US,Citizens_Public,Goal,frustrate,Material,General Material,3,2155,4,0.14,1.9,5.51
+US,Citizens_Public,Goal,uplift,Material,General Material,3,2155,5,0.14,1.9,5.51
+US,Citizens_Public,Goal,deprive,Material,General Material,3,2155,4,0.14,1.9,5.51
+US,Citizens_Public,Goal,impoverish,Material,General Material,3,2155,5,0.14,1.9,5.51
+US,Citizens_Public,Goal,fool,Material,General Material,3,2155,14,0.14,1.9,5.5
+US,Citizens_Public,Goal,let,Material,Regulatory & Deontic,3,2155,34,0.14,1.9,5.49
+US,Citizens_Public,Goal,end,Material,General Material,3,2155,47,0.14,1.9,5.48
+US,Citizens_Public,Goal,destroy,Material,General Material,3,2155,47,0.14,1.9,5.48
+US,Citizens_Public,Goal,shut,Material,General Material,3,2155,48,0.14,1.9,5.48
+US,Citizens_Public,Goal,accuse,Verbal,Verbal,3,2155,85,0.14,1.9,5.46
+US,Citizens_Public,Goal,grant,Material,General Material,3,2155,92,0.14,1.9,5.45
+US,Citizens_Public,Goal,cut,Material,General Material,3,2155,119,0.14,1.9,5.43
+US,Citizens_Public,Goal,restrict,Material,Regulatory & Deontic,3,2155,118,0.14,1.9,5.43
+US,Citizens_Public,Goal,predict,Material,General Material,3,2155,126,0.14,1.9,5.43
+US,Citizens_Public,Goal,block,Material,Regulatory & Deontic,3,2155,119,0.14,1.9,5.43
+US,Citizens_Public,Goal,label,Material,General Material,3,2155,126,0.14,1.9,5.43
+US,Citizens_Public,Goal,feature,Material,General Material,3,2155,142,0.14,1.9,5.42
+US,Citizens_Public,Goal,place,Material,General Material,3,2155,161,0.14,1.9,5.41
+US,Citizens_Public,Goal,collect,Material,General Material,3,2155,153,0.14,1.9,5.41
+US,Citizens_Public,Goal,use,Material,Productive & Commercial,7,2155,3276,0.32,4.44,5.4
+US,Citizens_Public,Goal,monitor,Material,Regulatory & Deontic,3,2155,176,0.14,1.9,5.4
+US,Citizens_Public,Goal,mean,Relational,Relational,3,2155,246,0.14,1.9,5.36
+US,Citizens_Public,Goal,avoid,Material,General Material,3,2155,258,0.14,1.9,5.35
+US,Citizens_Public,Goal,regulate,Material,Regulatory & Deontic,4,2155,1097,0.19,2.54,5.33
+US,Citizens_Public,Goal,add,Verbal,Verbal,3,2155,352,0.14,1.9,5.29
+US,Citizens_Public,Goal,cover,Material,General Material,3,2155,365,0.14,1.9,5.29
+US,Citizens_Public,Goal,manage,Material,General Material,3,2155,395,0.14,1.9,5.27
+US,EU_Regulators,Actor,say,Verbal,Verbal,198,3955,4828,5.01,125.7,9.53
+US,EU_Regulators,Actor,have,Relational,Relational,144,3955,2553,3.64,91.42,9.5
+US,EU_Regulators,Actor,pass,Material,Regulatory & Deontic,88,3955,321,2.23,55.87,9.4
+US,EU_Regulators,Actor,propose,Verbal,Verbal,80,3955,236,2.02,50.79,9.29
+US,EU_Regulators,Actor,take,Material,General Material,93,3955,1053,2.35,59.04,9.25
+US,EU_Regulators,Actor,want,Mental,Mental,73,3955,508,1.85,46.34,9.07
+US,EU_Regulators,Actor,approve,Material,Regulatory & Deontic,66,3955,145,1.67,41.9,9.04
+US,EU_Regulators,Actor,need,Relational,Relational,69,3955,1046,1.74,43.81,8.82
+US,EU_Regulators,Actor,work,Material,General Material,60,3955,761,1.52,38.09,8.7
+US,EU_Regulators,Actor,agree,Mental,Mental,50,3955,273,1.26,31.74,8.6
+US,EU_Regulators,Actor,move,Material,General Material,47,3955,403,1.19,29.84,8.47
+US,EU_Regulators,Actor,adopt,Material,Regulatory & Deontic,45,3955,250,1.14,28.57,8.45
+US,EU_Regulators,Actor,seek,Mental,Mental,41,3955,248,1.04,26.03,8.32
+US,EU_Regulators,Actor,try,Material,General Material,38,3955,246,0.96,24.12,8.21
+US,EU_Regulators,Actor,introduce,Material,General Material,38,3955,303,0.96,24.12,8.19
+US,EU_Regulators,Actor,publish,Verbal,Verbal,35,3955,196,0.88,22.22,8.11
+US,EU_Regulators,Actor,vote,Material,General Material,34,3955,78,0.86,21.59,8.11
+US,EU_Regulators,Actor,consider,Mental,Mental,33,3955,196,0.83,20.95,8.03
+US,EU_Regulators,Actor,push,Material,General Material,33,3955,223,0.83,20.95,8.02
+US,EU_Regulators,Actor,make,Material,Productive & Commercial,39,3955,1290,0.99,24.76,7.93
+US,EU_Regulators,Actor,set,Material,General Material,32,3955,331,0.81,20.32,7.93
+US,EU_Regulators,Actor,ask,Verbal,Verbal,30,3955,314,0.76,19.05,7.85
+US,EU_Regulators,Actor,negotiate,Verbal,Verbal,26,3955,45,0.66,16.51,7.73
+US,EU_Regulators,Actor,focus,Material,General Material,26,3955,301,0.66,16.51,7.65
+US,EU_Regulators,Actor,look,Relational,Relational,26,3955,438,0.66,16.51,7.6
+US,EU_Regulators,Actor,lead,Material,Productive & Commercial,27,3955,684,0.68,17.14,7.58
+US,EU_Regulators,Actor,call,Verbal,Verbal,26,3955,499,0.66,16.51,7.58
+US,EU_Regulators,Actor,reach,Material,General Material,24,3955,209,0.61,15.24,7.56
+US,EU_Regulators,Actor,put,Material,General Material,24,3955,262,0.61,15.24,7.54
+US,EU_Regulators,Actor,present,Material,General Material,22,3955,114,0.56,13.97,7.47
+US,EU_Regulators,Actor,become,Relational,Relational,27,3955,1072,0.68,17.14,7.46
+US,EU_Regulators,Actor,announce,Verbal,Verbal,23,3955,346,0.58,14.6,7.45
+US,EU_Regulators,Actor,begin,Material,General Material,23,3955,345,0.58,14.6,7.45
+US,EU_Regulators,Actor,write,Verbal,Verbal,23,3955,401,0.58,14.6,7.43
+US,EU_Regulators,Actor,respond,Verbal,Verbal,22,3955,216,0.56,13.97,7.43
+US,EU_Regulators,Actor,issue,Material,General Material,21,3955,194,0.53,13.33,7.37
+US,EU_Regulators,Actor,do,Material,General Material,23,3955,623,0.58,14.6,7.36
+US,EU_Regulators,Actor,launch,Material,Productive & Commercial,21,3955,237,0.53,13.33,7.36
+US,EU_Regulators,Actor,enforce,Material,Regulatory & Deontic,20,3955,72,0.51,12.7,7.35
+US,EU_Regulators,Actor,start,Material,General Material,20,3955,380,0.51,12.7,7.24
+US,EU_Regulators,Actor,aim,Mental,Mental,19,3955,261,0.48,12.06,7.21
+US,EU_Regulators,Actor,force,Material,Regulatory & Deontic,18,3955,97,0.46,11.43,7.19
+US,EU_Regulators,Actor,plan,Mental,Mental,18,3955,148,0.46,11.43,7.17
+US,EU_Regulators,Actor,fine,Material,Regulatory & Deontic,17,3955,28,0.43,10.79,7.13
+US,EU_Regulators,Actor,give,Material,General Material,18,3955,357,0.46,11.43,7.1
+US,EU_Regulators,Actor,add,Verbal,Verbal,18,3955,362,0.46,11.43,7.09
+US,EU_Regulators,Actor,face,Relational,Relational,18,3955,421,0.46,11.43,7.07
+US,EU_Regulators,Actor,continue,Material,General Material,18,3955,452,0.46,11.43,7.06
+US,EU_Regulators,Actor,finalize,Material,General Material,16,3955,23,0.4,10.16,7.04
+US,EU_Regulators,Actor,head,Material,General Material,16,3955,50,0.4,10.16,7.03
+US,EU_Regulators,Actor,regulate,Material,Regulatory & Deontic,16,3955,131,0.4,10.16,7.0
+US,EU_Regulators,Actor,establish,Material,General Material,16,3955,183,0.4,10.16,6.99
+US,EU_Regulators,Actor,get,Material,General Material,17,3955,452,0.43,10.79,6.98
+US,EU_Regulators,Actor,find,Mental,Mental,17,3955,496,0.43,10.79,6.97
+US,EU_Regulators,Actor,note,Verbal,Verbal,16,3955,258,0.4,10.16,6.96
+US,EU_Regulators,Actor,suggest,Verbal,Verbal,16,3955,306,0.4,10.16,6.94
+US,EU_Regulators,Actor,sign,Material,General Material,16,3955,362,0.4,10.16,6.92
+US,EU_Regulators,Actor,create,Material,Productive & Commercial,17,3955,668,0.43,10.79,6.91
+US,EU_Regulators,Actor,require,Material,Regulatory & Deontic,17,3955,805,0.43,10.79,6.87
+US,EU_Regulators,Actor,impose,Material,Regulatory & Deontic,14,3955,116,0.35,8.89,6.82
+US,EU_Regulators,Actor,use,Material,Productive & Commercial,18,3955,1286,0.46,11.43,6.81
+US,EU_Regulators,Actor,implement,Material,Regulatory & Deontic,14,3955,134,0.35,8.89,6.81
+US,EU_Regulators,Actor,tell,Verbal,Verbal,16,3955,770,0.4,10.16,6.79
+US,EU_Regulators,Actor,think,Mental,Mental,14,3955,216,0.35,8.89,6.78
+US,EU_Regulators,Actor,hold,Relational,Relational,14,3955,239,0.35,8.89,6.77
+US,EU_Regulators,Actor,develop,Material,Productive & Commercial,14,3955,377,0.35,8.89,6.73
+US,EU_Regulators,Actor,hop,Material,General Material,13,3955,70,0.33,8.25,6.73
+US,EU_Regulators,Actor,unveil,Material,General Material,13,3955,73,0.33,8.25,6.72
+US,EU_Regulators,Actor,prepare,Material,General Material,13,3955,78,0.33,8.25,6.72
+US,EU_Regulators,Actor,back,Material,General Material,13,3955,139,0.33,8.25,6.7
+US,EU_Regulators,Actor,argue,Verbal,Verbal,13,3955,260,0.33,8.25,6.66
+US,EU_Regulators,Actor,appear,Relational,Relational,13,3955,243,0.33,8.25,6.66
+US,EU_Regulators,Actor,draft,Material,Regulatory & Deontic,12,3955,40,0.3,7.62,6.62
+US,EU_Regulators,Actor,scramble,Material,General Material,12,3955,59,0.3,7.62,6.61
+US,EU_Regulators,Actor,race,Material,General Material,12,3955,85,0.3,7.62,6.6
+US,EU_Regulators,Actor,ban,Material,Regulatory & Deontic,12,3955,124,0.3,7.62,6.59
+US,EU_Regulators,Actor,decide,Mental,Mental,12,3955,146,0.3,7.62,6.58
+US,EU_Regulators,Actor,play,Material,General Material,12,3955,213,0.3,7.62,6.56
+US,EU_Regulators,Actor,warn,Verbal,Verbal,12,3955,324,0.3,7.62,6.52
+US,EU_Regulators,Actor,enact,Material,Regulatory & Deontic,11,3955,54,0.28,6.98,6.49
+US,EU_Regulators,Actor,oversee,Material,Regulatory & Deontic,11,3955,62,0.28,6.98,6.49
+US,EU_Regulators,Actor,step,Material,General Material,11,3955,55,0.28,6.98,6.49
+US,EU_Regulators,Actor,open,Material,General Material,11,3955,95,0.28,6.98,6.48
+US,EU_Regulators,Actor,catch,Material,General Material,11,3955,83,0.28,6.98,6.48
+US,EU_Regulators,Actor,draw,Material,General Material,11,3955,132,0.28,6.98,6.46
+US,EU_Regulators,Actor,go,Material,General Material,13,3955,917,0.33,8.25,6.45
+US,EU_Regulators,Actor,address,Material,General Material,11,3955,206,0.28,6.98,6.44
+US,EU_Regulators,Actor,raise,Material,General Material,11,3955,311,0.28,6.98,6.4
+US,EU_Regulators,Actor,blaze,Material,General Material,10,3955,10,0.25,6.35,6.37
+US,EU_Regulators,Actor,apply,Material,Regulatory & Deontic,11,3955,423,0.28,6.98,6.36
+US,EU_Regulators,Actor,remain,Relational,Relational,11,3955,467,0.28,6.98,6.35
+US,EU_Regulators,Actor,confirm,Verbal,Verbal,10,3955,98,0.25,6.35,6.34
+US,EU_Regulators,Actor,discuss,Verbal,Verbal,10,3955,83,0.25,6.35,6.34
+US,EU_Regulators,Actor,expect,Mental,Mental,10,3955,131,0.25,6.35,6.33
+US,EU_Regulators,Actor,point,Verbal,Verbal,10,3955,160,0.25,6.35,6.32
+US,EU_Regulators,Actor,help,Material,Protection & Impact,11,3955,600,0.28,6.98,6.31
+US,EU_Regulators,Actor,fail,Material,General Material,10,3955,209,0.25,6.35,6.3
+US,EU_Regulators,Actor,know,Mental,Mental,10,3955,239,0.25,6.35,6.29
+US,EU_Regulators,Actor,release,Material,Productive & Commercial,10,3955,239,0.25,6.35,6.29
+US,EU_Regulators,Actor,support,Material,Protection & Impact,10,3955,266,0.25,6.35,6.28
+US,EU_Regulators,Actor,see,Mental,Mental,10,3955,413,0.25,6.35,6.23
+US,EU_Regulators,Actor,tighten,Material,Regulatory & Deontic,9,3955,23,0.23,5.71,6.21
+US,EU_Regulators,Actor,struggle,Material,General Material,9,3955,110,0.23,5.71,6.18
+US,EU_Regulators,Actor,manage,Material,General Material,9,3955,116,0.23,5.71,6.18
+US,EU_Regulators,Actor,demand,Verbal,Verbal,9,3955,124,0.23,5.71,6.18
+US,EU_Regulators,Actor,spend,Material,Productive & Commercial,9,3955,146,0.23,5.71,6.17
+US,EU_Regulators,Actor,keep,Material,General Material,9,3955,255,0.23,5.71,6.13
+US,EU_Regulators,Actor,follow,Material,Regulatory & Deontic,9,3955,330,0.23,5.71,6.1
+US,EU_Regulators,Actor,offer,Material,Productive & Commercial,9,3955,393,0.23,5.71,6.08
+US,EU_Regulators,Actor,show,Relational,Relational,9,3955,434,0.23,5.71,6.07
+US,EU_Regulators,Actor,revise,Material,Regulatory & Deontic,8,3955,9,0.2,5.08,6.05
+US,EU_Regulators,Actor,stake,Material,General Material,8,3955,14,0.2,5.08,6.05
+US,EU_Regulators,Actor,deem,Material,General Material,8,3955,30,0.2,5.08,6.04
+US,EU_Regulators,Actor,examine,Material,General Material,8,3955,39,0.2,5.08,6.04
+US,EU_Regulators,Actor,deny,Verbal,Verbal,8,3955,36,0.2,5.08,6.04
+US,EU_Regulators,Actor,assess,Mental,Mental,8,3955,75,0.2,5.08,6.02
+US,EU_Regulators,Actor,lay,Material,General Material,8,3955,91,0.2,5.08,6.02
+US,EU_Regulators,Actor,recognize,Mental,Mental,8,3955,105,0.2,5.08,6.01
+US,EU_Regulators,Actor,meet,Material,General Material,8,3955,224,0.2,5.08,5.97
+US,EU_Regulators,Actor,crack,Material,General Material,7,3955,15,0.18,4.44,5.85
+US,EU_Regulators,Actor,order,Material,General Material,7,3955,27,0.18,4.44,5.85
+US,EU_Regulators,Actor,insist,Verbal,Verbal,7,3955,31,0.18,4.44,5.85
+US,EU_Regulators,Actor,debate,Verbal,Verbal,7,3955,23,0.18,4.44,5.85
+US,EU_Regulators,Actor,rush,Material,General Material,7,3955,28,0.18,4.44,5.85
+US,EU_Regulators,Actor,devise,Material,General Material,7,3955,8,0.18,4.44,5.85
+US,EU_Regulators,Actor,monitor,Material,Regulatory & Deontic,7,3955,60,0.18,4.44,5.84
+US,EU_Regulators,Actor,investigate,Material,Regulatory & Deontic,7,3955,41,0.18,4.44,5.84
+US,EU_Regulators,Actor,request,Material,General Material,7,3955,39,0.18,4.44,5.84
+US,EU_Regulators,Actor,reject,Mental,Mental,7,3955,51,0.18,4.44,5.84
+US,EU_Regulators,Actor,state,Verbal,Verbal,7,3955,89,0.18,4.44,5.83
+US,EU_Regulators,Actor,cite,Verbal,Verbal,7,3955,75,0.18,4.44,5.83
+US,EU_Regulators,Actor,roll,Material,Productive & Commercial,7,3955,78,0.18,4.44,5.83
+US,EU_Regulators,Actor,pay,Material,General Material,7,3955,116,0.18,4.44,5.82
+US,EU_Regulators,Actor,speak,Verbal,Verbal,7,3955,129,0.18,4.44,5.81
+US,EU_Regulators,Actor,describe,Verbal,Verbal,7,3955,141,0.18,4.44,5.81
+US,EU_Regulators,Actor,invest,Material,Productive & Commercial,7,3955,133,0.18,4.44,5.81
+US,EU_Regulators,Actor,deploy,Material,Productive & Commercial,7,3955,142,0.18,4.44,5.81
+US,EU_Regulators,Actor,believe,Mental,Mental,7,3955,172,0.18,4.44,5.8
+US,EU_Regulators,Actor,act,Relational,Relational,7,3955,186,0.18,4.44,5.79
+US,EU_Regulators,Actor,include,Relational,Relational,8,3955,803,0.2,5.08,5.78
+US,EU_Regulators,Actor,ensure,Material,General Material,7,3955,259,0.18,4.44,5.77
+US,EU_Regulators,Actor,produce,Material,Productive & Commercial,7,3955,279,0.18,4.44,5.76
+US,EU_Regulators,Actor,bring,Material,General Material,7,3955,276,0.18,4.44,5.76
+US,EU_Regulators,Actor,allow,Material,Regulatory & Deontic,7,3955,342,0.18,4.44,5.74
+US,EU_Regulators,Actor,provide,Material,Productive & Commercial,7,3955,544,0.18,4.44,5.67
+US,EU_Regulators,Actor,hash,Material,General Material,6,3955,7,0.15,3.81,5.63
+US,EU_Regulators,Actor,beef,Material,General Material,6,3955,8,0.15,3.81,5.63
+US,EU_Regulators,Actor,restrict,Material,Regulatory & Deontic,6,3955,44,0.15,3.81,5.62
+US,EU_Regulators,Actor,close,Material,General Material,6,3955,48,0.15,3.81,5.62
+US,EU_Regulators,Actor,delay,Material,Regulatory & Deontic,6,3955,37,0.15,3.81,5.62
+US,EU_Regulators,Actor,weigh,Material,General Material,6,3955,50,0.15,3.81,5.62
+US,EU_Regulators,Actor,kick,Material,General Material,6,3955,40,0.15,3.81,5.62
+US,EU_Regulators,Actor,intend,Mental,Mental,6,3955,44,0.15,3.81,5.62
+US,EU_Regulators,Actor,risk,Material,General Material,6,3955,76,0.15,3.81,5.61
+US,EU_Regulators,Actor,review,Material,General Material,6,3955,61,0.15,3.81,5.61
+US,EU_Regulators,Actor,acknowledge,Material,General Material,6,3955,100,0.15,3.81,5.6
+US,EU_Regulators,Actor,break,Material,Regulatory & Deontic,6,3955,92,0.15,3.81,5.6
+US,EU_Regulators,Actor,stand,Relational,Relational,6,3955,111,0.15,3.81,5.6
+US,EU_Regulators,Actor,promise,Verbal,Verbal,6,3955,98,0.15,3.81,5.6
+US,EU_Regulators,Actor,maintain,Material,General Material,6,3955,99,0.15,3.81,5.6
+US,EU_Regulators,Actor,expand,Material,General Material,6,3955,132,0.15,3.81,5.59
+US,EU_Regulators,Actor,emphasize,Verbal,Verbal,6,3955,115,0.15,3.81,5.59
+US,EU_Regulators,Actor,turn,Material,General Material,6,3955,166,0.15,3.81,5.58
+US,EU_Regulators,Actor,fall,Material,General Material,6,3955,235,0.15,3.81,5.55
+US,EU_Regulators,Actor,understand,Mental,Mental,6,3955,227,0.15,3.81,5.55
+US,EU_Regulators,Actor,mean,Relational,Relational,6,3955,330,0.15,3.81,5.52
+US,EU_Regulators,Actor,build,Material,Productive & Commercial,6,3955,389,0.15,3.81,5.5
+US,EU_Regulators,Actor,designate,Material,General Material,5,3955,19,0.13,3.17,5.37
+US,EU_Regulators,Actor,postpone,Material,Regulatory & Deontic,5,3955,10,0.13,3.17,5.37
+US,EU_Regulators,Actor,hope,Mental,Mental,5,3955,11,0.13,3.17,5.37
+US,EU_Regulators,Actor,clinch,Material,General Material,5,3955,12,0.13,3.17,5.37
+US,EU_Regulators,Actor,greenlighte,Material,General Material,5,3955,5,0.13,3.17,5.37
+US,EU_Regulators,Actor,rein,Material,General Material,5,3955,6,0.13,3.17,5.37
+US,EU_Regulators,Actor,convene,Material,General Material,5,3955,37,0.13,3.17,5.36
+US,EU_Regulators,Actor,lag,Material,General Material,5,3955,45,0.13,3.17,5.36
+US,EU_Regulators,Actor,tackle,Material,General Material,5,3955,30,0.13,3.17,5.36
+US,EU_Regulators,Actor,endorse,Material,General Material,5,3955,33,0.13,3.17,5.36
+US,EU_Regulators,Actor,invite,Material,General Material,5,3955,39,0.13,3.17,5.36
+US,EU_Regulators,Actor,achieve,Material,General Material,5,3955,54,0.13,3.17,5.35
+US,EU_Regulators,Actor,watch,Mental,Mental,5,3955,57,0.13,3.17,5.35
+US,EU_Regulators,Actor,update,Material,General Material,5,3955,51,0.13,3.17,5.35
+US,EU_Regulators,Actor,attempt,Material,General Material,5,3955,74,0.13,3.17,5.35
+US,EU_Regulators,Actor,mandate,Material,Regulatory & Deontic,5,3955,74,0.13,3.17,5.35
+US,EU_Regulators,Actor,avoid,Material,General Material,5,3955,72,0.13,3.17,5.35
+US,EU_Regulators,Actor,opt,Material,General Material,5,3955,55,0.13,3.17,5.35
+US,EU_Regulators,Actor,target,Material,Protection & Impact,5,3955,85,0.13,3.17,5.34
+US,EU_Regulators,Actor,lose,Material,General Material,5,3955,82,0.13,3.17,5.34
+US,EU_Regulators,Actor,choose,Mental,Mental,5,3955,109,0.13,3.17,5.33
+US,EU_Regulators,Actor,carry,Relational,Relational,5,3955,155,0.13,3.17,5.32
+US,EU_Regulators,Actor,define,Material,General Material,5,3955,144,0.13,3.17,5.32
+US,EU_Regulators,Actor,feel,Mental,Mental,5,3955,168,0.13,3.17,5.31
+US,EU_Regulators,Actor,drive,Material,General Material,5,3955,283,0.13,3.17,5.27
+US,EU_Regulators,Actor,come,Material,General Material,5,3955,1002,0.13,3.17,5.05
+US,EU_Regulators,Actor,hammer,Material,General Material,4,3955,13,0.1,2.54,5.05
+US,EU_Regulators,Actor,lean,Material,General Material,4,3955,39,0.1,2.54,5.04
+US,EU_Regulators,Actor,appoint,Material,General Material,4,3955,16,0.1,2.54,5.04
+US,EU_Regulators,Actor,question,Verbal,Verbal,4,3955,21,0.1,2.54,5.04
+US,EU_Regulators,Actor,realize,Mental,Mental,4,3955,39,0.1,2.54,5.04
+US,EU_Regulators,Actor,strike,Material,General Material,4,3955,42,0.1,2.54,5.04
+US,EU_Regulators,Actor,fund,Material,Productive & Commercial,4,3955,33,0.1,2.54,5.04
+US,EU_Regulators,Actor,afford,Material,General Material,4,3955,39,0.1,2.54,5.04
+US,EU_Regulators,Actor,craft,Material,General Material,4,3955,20,0.1,2.54,5.04
+US,EU_Regulators,Actor,drop,Material,General Material,4,3955,48,0.1,2.54,5.03
+US,EU_Regulators,Actor,place,Material,General Material,4,3955,67,0.1,2.54,5.03
+US,EU_Regulators,Actor,pursue,Material,General Material,4,3955,47,0.1,2.54,5.03
+US,EU_Regulators,Actor,evaluate,Mental,Mental,4,3955,57,0.1,2.54,5.03
+US,EU_Regulators,Actor,prohibit,Material,Regulatory & Deontic,4,3955,62,0.1,2.54,5.03
+US,EU_Regulators,Actor,grapple,Material,General Material,4,3955,52,0.1,2.54,5.03
+US,EU_Regulators,Actor,accuse,Verbal,Verbal,4,3955,50,0.1,2.54,5.03
+US,EU_Regulators,Actor,approach,Material,General Material,4,3955,53,0.1,2.54,5.03
+US,EU_Regulators,Actor,strengthen,Material,Regulatory & Deontic,4,3955,61,0.1,2.54,5.03
+US,EU_Regulators,Actor,decline,Material,General Material,4,3955,76,0.1,2.54,5.02
+US,EU_Regulators,Actor,worry,Mental,Mental,4,3955,77,0.1,2.54,5.02
+US,EU_Regulators,Actor,advance,Material,General Material,4,3955,89,0.1,2.54,5.02
+US,EU_Regulators,Actor,talk,Verbal,Verbal,4,3955,86,0.1,2.54,5.02
+US,EU_Regulators,Actor,outline,Verbal,Verbal,4,3955,80,0.1,2.54,5.02
+US,EU_Regulators,Actor,sit,Material,General Material,4,3955,121,0.1,2.54,5.01
+US,EU_Regulators,Actor,handle,Material,General Material,4,3955,107,0.1,2.54,5.01
+US,EU_Regulators,Actor,express,Verbal,Verbal,4,3955,102,0.1,2.54,5.01
+US,EU_Regulators,Actor,accelerate,Material,General Material,4,3955,130,0.1,2.54,5.0
+US,EU_Regulators,Actor,explain,Verbal,Verbal,4,3955,182,0.1,2.54,4.99
+US,EU_Regulators,Actor,reveal,Relational,Relational,4,3955,159,0.1,2.54,4.99
+US,EU_Regulators,Actor,shape,Material,General Material,4,3955,165,0.1,2.54,4.99
+US,EU_Regulators,Actor,represent,Relational,Relational,4,3955,169,0.1,2.54,4.99
+US,EU_Regulators,Actor,rely,Relational,Relational,4,3955,193,0.1,2.54,4.98
+US,EU_Regulators,Actor,identify,Material,General Material,4,3955,193,0.1,2.54,4.98
+US,EU_Regulators,Actor,seem,Relational,Relational,4,3955,229,0.1,2.54,4.97
+US,EU_Regulators,Actor,grow,Material,General Material,4,3955,257,0.1,2.54,4.96
+US,EU_Regulators,Actor,report,Verbal,Verbal,4,3955,390,0.1,2.54,4.91
+US,EU_Regulators,Actor,accept,Mental,Mental,3,3955,28,0.08,1.9,4.63
+US,EU_Regulators,Actor,ignore,Material,General Material,3,3955,28,0.08,1.9,4.63
+US,EU_Regulators,Actor,facilitate,Material,General Material,3,3955,26,0.08,1.9,4.63
+US,EU_Regulators,Actor,frame,Material,General Material,3,3955,23,0.08,1.9,4.63
+US,EU_Regulators,Actor,clash,Material,General Material,3,3955,13,0.08,1.9,4.63
+US,EU_Regulators,Actor,cave,Material,General Material,3,3955,3,0.08,1.9,4.63
+US,EU_Regulators,Actor,contemplate,Material,General Material,3,3955,7,0.08,1.9,4.63
+US,EU_Regulators,Actor,trail,Material,General Material,3,3955,15,0.08,1.9,4.63
+US,EU_Regulators,Actor,mobilize,Material,General Material,3,3955,8,0.08,1.9,4.63
+US,EU_Regulators,Actor,consult,Material,General Material,3,3955,11,0.08,1.9,4.63
+US,EU_Regulators,Actor,disagree,Mental,Mental,3,3955,15,0.08,1.9,4.63
+US,EU_Regulators,Actor,eye,Material,General Material,3,3955,8,0.08,1.9,4.63
+US,EU_Regulators,Actor,dub,Material,General Material,3,3955,11,0.08,1.9,4.63
+US,EU_Regulators,Actor,scrutinize,Material,Regulatory & Deontic,3,3955,9,0.08,1.9,4.63
+US,EU_Regulators,Actor,lock,Material,General Material,3,3955,16,0.08,1.9,4.63
+US,EU_Regulators,Actor,press,Material,General Material,3,3955,13,0.08,1.9,4.63
+US,EU_Regulators,Actor,infringe,Material,General Material,3,3955,12,0.08,1.9,4.63
+US,EU_Regulators,Actor,settle,Material,General Material,3,3955,11,0.08,1.9,4.63
+US,EU_Regulators,Actor,verify,Material,General Material,3,3955,39,0.08,1.9,4.62
+US,EU_Regulators,Actor,anticipate,Material,General Material,3,3955,39,0.08,1.9,4.62
+US,EU_Regulators,Actor,welcome,Verbal,Verbal,3,3955,50,0.08,1.9,4.62
+US,EU_Regulators,Actor,promote,Material,General Material,3,3955,52,0.08,1.9,4.62
+US,EU_Regulators,Actor,challenge,Material,General Material,3,3955,49,0.08,1.9,4.62
+US,EU_Regulators,Actor,miss,Material,General Material,3,3955,46,0.08,1.9,4.62
+US,EU_Regulators,Actor,conclude,Material,General Material,3,3955,43,0.08,1.9,4.62
+US,EU_Regulators,Actor,foster,Material,General Material,3,3955,34,0.08,1.9,4.62
+US,EU_Regulators,Actor,voice,Verbal,Verbal,3,3955,31,0.08,1.9,4.62
+US,EU_Regulators,Actor,attend,Material,General Material,3,3955,41,0.08,1.9,4.62
+US,EU_Regulators,Actor,tend,Material,General Material,3,3955,82,0.08,1.9,4.61
+US,EU_Regulators,Actor,test,Material,Productive & Commercial,3,3955,75,0.08,1.9,4.61
+US,EU_Regulators,Actor,conduct,Material,General Material,3,3955,74,0.08,1.9,4.61
+US,EU_Regulators,Actor,embrace,Material,General Material,3,3955,76,0.08,1.9,4.61
+US,EU_Regulators,Actor,hit,Material,General Material,3,3955,78,0.08,1.9,4.61
+US,EU_Regulators,Actor,engage,Material,General Material,3,3955,69,0.08,1.9,4.61
+US,EU_Regulators,Actor,determine,Material,General Material,3,3955,79,0.08,1.9,4.61
+US,EU_Regulators,Actor,pledge,Verbal,Verbal,3,3955,61,0.08,1.9,4.61
+US,EU_Regulators,Actor,refer,Material,General Material,3,3955,85,0.08,1.9,4.6
+US,EU_Regulators,Actor,treat,Material,General Material,3,3955,105,0.08,1.9,4.6
+US,EU_Regulators,Actor,let,Material,Regulatory & Deontic,3,3955,90,0.08,1.9,4.6
+US,EU_Regulators,Actor,stop,Material,Regulatory & Deontic,3,3955,100,0.08,1.9,4.6
+US,EU_Regulators,Actor,prioritize,Material,General Material,3,3955,105,0.08,1.9,4.6
+US,EU_Regulators,Actor,trust,Mental,Mental,3,3955,87,0.08,1.9,4.6
+US,EU_Regulators,Actor,enter,Material,General Material,3,3955,109,0.08,1.9,4.6
+US,EU_Regulators,Actor,send,Material,General Material,3,3955,99,0.08,1.9,4.6
+US,EU_Regulators,Actor,highlight,Verbal,Verbal,3,3955,122,0.08,1.9,4.59
+US,EU_Regulators,Actor,learn,Mental,Mental,3,3955,147,0.08,1.9,4.58
+US,EU_Regulators,Actor,reduce,Material,General Material,3,3955,145,0.08,1.9,4.58
+US,EU_Regulators,Actor,share,Material,General Material,3,3955,155,0.08,1.9,4.58
+US,EU_Regulators,Actor,protect,Material,Protection & Impact,3,3955,268,0.08,1.9,4.54
+US,EU_Regulators,Goal,urge,Verbal,Verbal,47,818,153,5.75,29.84,10.63
+US,EU_Regulators,Goal,leave,Material,Productive & Commercial,29,818,347,3.55,18.41,9.67
+US,EU_Regulators,Goal,set,Material,General Material,35,818,786,4.28,22.22,9.48
+US,EU_Regulators,Goal,lobby,Verbal,Verbal,17,818,28,2.08,10.79,9.36
+US,EU_Regulators,Goal,involve,Relational,Relational,23,818,346,2.81,14.6,9.34
+US,EU_Regulators,Goal,ask,Verbal,Verbal,22,818,455,2.69,13.97,9.15
+US,EU_Regulators,Goal,establish,Material,General Material,17,818,543,2.08,10.79,8.68
+US,EU_Regulators,Goal,expect,Mental,Mental,14,818,340,1.71,8.89,8.63
+US,EU_Regulators,Goal,hold,Relational,Relational,13,818,293,1.59,8.25,8.58
+US,EU_Regulators,Goal,tell,Verbal,Verbal,18,818,798,2.2,11.43,8.51
+US,EU_Regulators,Goal,bring,Material,General Material,15,818,611,1.83,9.52,8.43
+US,EU_Regulators,Goal,give,Material,General Material,21,818,1324,2.57,13.33,8.33
+US,EU_Regulators,Goal,push,Material,General Material,10,818,200,1.22,6.35,8.33
+US,EU_Regulators,Goal,empower,Material,Protection & Impact,9,818,102,1.1,5.71,8.32
+US,EU_Regulators,Goal,accuse,Verbal,Verbal,8,818,85,0.98,5.08,8.18
+US,EU_Regulators,Goal,create,Material,Productive & Commercial,21,818,1661,2.57,13.33,8.12
+US,EU_Regulators,Goal,position,Material,General Material,7,818,52,0.86,4.44,8.04
+US,EU_Regulators,Goal,grant,Material,General Material,7,818,92,0.86,4.44,7.98
+US,EU_Regulators,Goal,lead,Material,Productive & Commercial,9,818,412,1.1,5.71,7.91
+US,EU_Regulators,Goal,wield,Material,General Material,6,818,21,0.73,3.81,7.87
+US,EU_Regulators,Goal,convince,Material,General Material,6,818,37,0.73,3.81,7.85
+US,EU_Regulators,Goal,meet,Material,General Material,8,818,387,0.98,5.08,7.77
+US,EU_Regulators,Goal,warn,Verbal,Verbal,6,818,84,0.73,3.81,7.77
+US,EU_Regulators,Goal,put,Material,General Material,9,818,580,1.1,5.71,7.72
+US,EU_Regulators,Goal,place,Material,General Material,6,818,161,0.73,3.81,7.65
+US,EU_Regulators,Goal,appease,Material,General Material,5,818,9,0.61,3.17,7.63
+US,EU_Regulators,Goal,notify,Verbal,Verbal,5,818,29,0.61,3.17,7.6
+US,EU_Regulators,Goal,pitch,Material,General Material,5,818,29,0.61,3.17,7.6
+US,EU_Regulators,Goal,have,Relational,Relational,25,818,3582,3.06,15.87,7.54
+US,EU_Regulators,Goal,need,Relational,Relational,9,818,783,1.1,5.71,7.53
+US,EU_Regulators,Goal,catch,Material,General Material,5,818,81,0.61,3.17,7.51
+US,EU_Regulators,Goal,prompt,Material,General Material,5,818,90,0.61,3.17,7.5
+US,EU_Regulators,Goal,require,Material,Regulatory & Deontic,11,818,1357,1.34,6.98,7.37
+US,EU_Regulators,Goal,force,Material,Regulatory & Deontic,5,818,181,0.61,3.17,7.36
+US,EU_Regulators,Goal,receive,Material,General Material,5,818,210,0.61,3.17,7.32
+US,EU_Regulators,Goal,include,Relational,Relational,12,818,1673,1.47,7.62,7.3
+US,EU_Regulators,Goal,reassure,Material,General Material,4,818,12,0.49,2.54,7.3
+US,EU_Regulators,Goal,alert,Material,General Material,4,818,25,0.49,2.54,7.28
+US,EU_Regulators,Goal,educate,Material,Protection & Impact,4,818,43,0.49,2.54,7.25
+US,EU_Regulators,Goal,show,Relational,Relational,5,818,268,0.61,3.17,7.24
+US,EU_Regulators,Goal,concern,Material,General Material,4,818,60,0.49,2.54,7.22
+US,EU_Regulators,Goal,criticize,Verbal,Verbal,4,818,77,0.49,2.54,7.19
+US,EU_Regulators,Goal,focus,Material,General Material,4,818,79,0.49,2.54,7.19
+US,EU_Regulators,Goal,back,Material,General Material,4,818,91,0.49,2.54,7.17
+US,EU_Regulators,Goal,see,Mental,Mental,7,818,823,0.86,4.44,7.13
+US,EU_Regulators,Goal,feature,Material,General Material,4,818,142,0.49,2.54,7.09
+US,EU_Regulators,Goal,know,Mental,Mental,4,818,156,0.49,2.54,7.07
+US,EU_Regulators,Goal,describe,Verbal,Verbal,4,818,165,0.49,2.54,7.06
+US,EU_Regulators,Goal,expand,Material,General Material,4,818,195,0.49,2.54,7.02
+US,EU_Regulators,Goal,help,Material,Protection & Impact,4,818,206,0.49,2.54,7.0
+US,EU_Regulators,Goal,rejoin,Material,General Material,3,818,4,0.37,1.9,6.9
+US,EU_Regulators,Goal,task,Material,General Material,3,818,20,0.37,1.9,6.87
+US,EU_Regulators,Goal,satisfy,Material,General Material,3,818,27,0.37,1.9,6.86
+US,EU_Regulators,Goal,exclude,Material,General Material,3,818,31,0.37,1.9,6.86
+US,EU_Regulators,Goal,justify,Material,General Material,3,818,37,0.37,1.9,6.85
+US,EU_Regulators,Goal,convene,Material,General Material,3,818,42,0.37,1.9,6.84
+US,EU_Regulators,Goal,assist,Material,Protection & Impact,3,818,43,0.37,1.9,6.84
+US,EU_Regulators,Goal,advise,Verbal,Verbal,3,818,43,0.37,1.9,6.84
+US,EU_Regulators,Goal,reach,Material,General Material,4,818,331,0.49,2.54,6.83
+US,EU_Regulators,Goal,exceed,Material,General Material,3,818,48,0.37,1.9,6.83
+US,EU_Regulators,Goal,fine,Material,Regulatory & Deontic,3,818,54,0.37,1.9,6.82
+US,EU_Regulators,Goal,take,Material,General Material,9,818,1845,1.1,5.71,6.79
+US,EU_Regulators,Goal,retain,Material,General Material,3,818,102,0.37,1.9,6.74
+US,EU_Regulators,Goal,join,Material,General Material,3,818,169,0.37,1.9,6.64
+US,EU_Regulators,Goal,encourage,Material,General Material,3,818,267,0.37,1.9,6.5
+US,EU_Regulators,Goal,maintain,Material,General Material,3,818,377,0.37,1.9,6.36
+US,EU_Regulators,Goal,face,Relational,Relational,3,818,582,0.37,1.9,6.13
+US,EU_Regulators,Goal,provide,Material,Productive & Commercial,4,818,1125,0.49,2.54,6.08
+US,Tech_Firms,Actor,have,Relational,Relational,401,8004,2553,5.01,254.58,10.28
+US,Tech_Firms,Actor,use,Material,Productive & Commercial,255,8004,1286,3.19,161.89,9.81
+US,Tech_Firms,Actor,say,Verbal,Verbal,336,8004,4828,4.2,213.31,9.74
+US,Tech_Firms,Actor,need,Relational,Relational,179,8004,1046,2.24,113.64,9.34
+US,Tech_Firms,Actor,make,Material,Productive & Commercial,142,8004,1290,1.77,90.15,8.97
+US,Tech_Firms,Actor,face,Relational,Relational,119,8004,421,1.49,75.55,8.85
+US,Tech_Firms,Actor,develop,Material,Productive & Commercial,113,8004,377,1.41,71.74,8.79
+US,Tech_Firms,Actor,build,Material,Productive & Commercial,110,8004,389,1.37,69.83,8.75
+US,Tech_Firms,Actor,announce,Verbal,Verbal,98,8004,346,1.22,62.22,8.59
+US,Tech_Firms,Actor,take,Material,General Material,87,8004,1053,1.09,55.23,8.3
+US,Tech_Firms,Actor,provide,Material,Productive & Commercial,74,8004,544,0.92,46.98,8.15
+US,Tech_Firms,Actor,want,Mental,Mental,72,8004,508,0.9,45.71,8.11
+US,Tech_Firms,Actor,release,Material,Productive & Commercial,68,8004,239,0.85,43.17,8.08
+US,Tech_Firms,Actor,respond,Verbal,Verbal,65,8004,216,0.81,41.27,8.02
+US,Tech_Firms,Actor,do,Material,General Material,65,8004,623,0.81,41.27,7.95
+US,Tech_Firms,Actor,work,Material,General Material,65,8004,761,0.81,41.27,7.92
+US,Tech_Firms,Actor,invest,Material,Productive & Commercial,60,8004,133,0.75,38.09,7.92
+US,Tech_Firms,Actor,get,Material,General Material,59,8004,452,0.74,37.46,7.84
+US,Tech_Firms,Actor,operate,Material,Productive & Commercial,57,8004,210,0.71,36.19,7.83
+US,Tech_Firms,Actor,offer,Material,Productive & Commercial,54,8004,393,0.67,34.28,7.72
+US,Tech_Firms,Actor,lead,Material,Productive & Commercial,55,8004,684,0.69,34.92,7.7
+US,Tech_Firms,Actor,sign,Material,General Material,53,8004,362,0.66,33.65,7.7
+US,Tech_Firms,Actor,claim,Verbal,Verbal,52,8004,191,0.65,33.01,7.7
+US,Tech_Firms,Actor,create,Material,Productive & Commercial,53,8004,668,0.66,33.65,7.65
+US,Tech_Firms,Actor,find,Mental,Mental,52,8004,496,0.65,33.01,7.65
+US,Tech_Firms,Actor,deploy,Material,Productive & Commercial,50,8004,142,0.62,31.74,7.65
+US,Tech_Firms,Actor,go,Material,General Material,51,8004,917,0.64,32.38,7.55
+US,Tech_Firms,Actor,commit,Material,General Material,46,8004,104,0.57,29.2,7.54
+US,Tech_Firms,Actor,call,Verbal,Verbal,46,8004,499,0.57,29.2,7.47
+US,Tech_Firms,Actor,comply,Material,Regulatory & Deontic,44,8004,106,0.55,27.93,7.47
+US,Tech_Firms,Actor,launch,Material,Productive & Commercial,44,8004,237,0.55,27.93,7.45
+US,Tech_Firms,Actor,lobby,Verbal,Verbal,43,8004,61,0.54,27.3,7.45
+US,Tech_Firms,Actor,start,Material,General Material,44,8004,380,0.55,27.93,7.43
+US,Tech_Firms,Actor,move,Material,General Material,43,8004,403,0.54,27.3,7.39
+US,Tech_Firms,Actor,disclose,Verbal,Verbal,41,8004,73,0.51,26.03,7.38
+US,Tech_Firms,Actor,look,Relational,Relational,42,8004,438,0.52,26.66,7.35
+US,Tech_Firms,Actor,continue,Material,General Material,41,8004,452,0.51,26.03,7.31
+US,Tech_Firms,Actor,argue,Verbal,Verbal,40,8004,260,0.5,25.39,7.31
+US,Tech_Firms,Actor,adopt,Material,Regulatory & Deontic,39,8004,250,0.49,24.76,7.27
+US,Tech_Firms,Actor,raise,Material,General Material,38,8004,311,0.47,24.12,7.23
+US,Tech_Firms,Actor,implement,Material,Regulatory & Deontic,37,8004,134,0.46,23.49,7.22
+US,Tech_Firms,Actor,see,Mental,Mental,38,8004,413,0.47,24.12,7.21
+US,Tech_Firms,Actor,try,Material,General Material,36,8004,246,0.45,22.86,7.16
+US,Tech_Firms,Actor,pledge,Verbal,Verbal,35,8004,61,0.44,22.22,7.15
+US,Tech_Firms,Actor,add,Verbal,Verbal,35,8004,362,0.44,22.22,7.1
+US,Tech_Firms,Actor,run,Material,Productive & Commercial,34,8004,235,0.42,21.59,7.08
+US,Tech_Firms,Actor,plan,Mental,Mental,33,8004,148,0.41,20.95,7.05
+US,Tech_Firms,Actor,rely,Relational,Relational,33,8004,193,0.41,20.95,7.04
+US,Tech_Firms,Actor,become,Relational,Relational,36,8004,1072,0.45,22.86,7.02
+US,Tech_Firms,Actor,integrate,Material,Productive & Commercial,32,8004,73,0.4,20.32,7.02
+US,Tech_Firms,Actor,agree,Mental,Mental,32,8004,273,0.4,20.32,6.99
+US,Tech_Firms,Actor,push,Material,General Material,32,8004,223,0.4,20.32,6.99
+US,Tech_Firms,Actor,introduce,Material,General Material,32,8004,303,0.4,20.32,6.98
+US,Tech_Firms,Actor,compete,Material,Productive & Commercial,31,8004,80,0.39,19.68,6.97
+US,Tech_Firms,Actor,tell,Verbal,Verbal,33,8004,770,0.41,20.95,6.95
+US,Tech_Firms,Actor,race,Material,General Material,30,8004,85,0.37,19.05,6.93
+US,Tech_Firms,Actor,begin,Material,General Material,30,8004,345,0.37,19.05,6.88
+US,Tech_Firms,Actor,give,Material,General Material,30,8004,357,0.37,19.05,6.88
+US,Tech_Firms,Actor,train,Material,Productive & Commercial,29,8004,79,0.36,18.41,6.88
+US,Tech_Firms,Actor,choose,Mental,Mental,29,8004,109,0.36,18.41,6.87
+US,Tech_Firms,Actor,fail,Material,General Material,29,8004,209,0.36,18.41,6.85
+US,Tech_Firms,Actor,focus,Material,General Material,29,8004,301,0.36,18.41,6.84
+US,Tech_Firms,Actor,write,Verbal,Verbal,28,8004,401,0.35,17.78,6.77
+US,Tech_Firms,Actor,own,Relational,Relational,27,8004,78,0.34,17.14,6.77
+US,Tech_Firms,Actor,come,Material,General Material,29,8004,1002,0.36,18.41,6.72
+US,Tech_Firms,Actor,hold,Relational,Relational,26,8004,239,0.32,16.51,6.69
+US,Tech_Firms,Actor,generate,Material,Productive & Commercial,26,8004,365,0.32,16.51,6.67
+US,Tech_Firms,Actor,maintain,Material,General Material,25,8004,99,0.31,15.87,6.66
+US,Tech_Firms,Actor,pay,Material,General Material,25,8004,116,0.31,15.87,6.66
+US,Tech_Firms,Actor,spend,Material,Productive & Commercial,24,8004,146,0.3,15.24,6.59
+US,Tech_Firms,Actor,share,Material,General Material,24,8004,155,0.3,15.24,6.59
+US,Tech_Firms,Actor,consider,Mental,Mental,24,8004,196,0.3,15.24,6.58
+US,Tech_Firms,Actor,follow,Material,Regulatory & Deontic,24,8004,330,0.3,15.24,6.56
+US,Tech_Firms,Actor,include,Relational,Relational,25,8004,803,0.31,15.87,6.54
+US,Tech_Firms,Actor,understand,Mental,Mental,23,8004,227,0.29,14.6,6.52
+US,Tech_Firms,Actor,meet,Material,General Material,23,8004,224,0.29,14.6,6.52
+US,Tech_Firms,Actor,know,Mental,Mental,23,8004,239,0.29,14.6,6.51
+US,Tech_Firms,Actor,support,Material,Protection & Impact,23,8004,266,0.29,14.6,6.51
+US,Tech_Firms,Actor,seek,Mental,Mental,23,8004,248,0.29,14.6,6.51
+US,Tech_Firms,Actor,grow,Material,General Material,23,8004,257,0.29,14.6,6.51
+US,Tech_Firms,Actor,warn,Verbal,Verbal,23,8004,324,0.29,14.6,6.5
+US,Tech_Firms,Actor,roll,Material,Productive & Commercial,22,8004,78,0.27,13.97,6.48
+US,Tech_Firms,Actor,treat,Material,General Material,22,8004,105,0.27,13.97,6.47
+US,Tech_Firms,Actor,ensure,Material,General Material,22,8004,259,0.27,13.97,6.45
+US,Tech_Firms,Actor,produce,Material,Productive & Commercial,22,8004,279,0.27,13.97,6.44
+US,Tech_Firms,Actor,collect,Material,General Material,21,8004,58,0.26,13.33,6.42
+US,Tech_Firms,Actor,hire,Material,Productive & Commercial,21,8004,39,0.26,13.33,6.42
+US,Tech_Firms,Actor,dominate,Material,Productive & Commercial,21,8004,106,0.26,13.33,6.41
+US,Tech_Firms,Actor,manage,Material,General Material,21,8004,116,0.26,13.33,6.41
+US,Tech_Firms,Actor,adapt,Material,General Material,21,8004,78,0.26,13.33,6.41
+US,Tech_Firms,Actor,join,Material,General Material,21,8004,129,0.26,13.33,6.4
+US,Tech_Firms,Actor,receive,Material,General Material,21,8004,118,0.26,13.33,6.4
+US,Tech_Firms,Actor,publish,Verbal,Verbal,21,8004,196,0.26,13.33,6.39
+US,Tech_Firms,Actor,set,Material,General Material,21,8004,331,0.26,13.33,6.37
+US,Tech_Firms,Actor,sell,Material,Productive & Commercial,20,8004,51,0.25,12.7,6.35
+US,Tech_Firms,Actor,handle,Material,General Material,20,8004,107,0.25,12.7,6.34
+US,Tech_Firms,Actor,decline,Material,General Material,20,8004,76,0.25,12.7,6.34
+US,Tech_Firms,Actor,embrace,Material,General Material,20,8004,76,0.25,12.7,6.34
+US,Tech_Firms,Actor,struggle,Material,General Material,20,8004,110,0.25,12.7,6.34
+US,Tech_Firms,Actor,express,Verbal,Verbal,20,8004,102,0.25,12.7,6.34
+US,Tech_Firms,Actor,violate,Material,Regulatory & Deontic,20,8004,65,0.25,12.7,6.34
+US,Tech_Firms,Actor,put,Material,General Material,20,8004,262,0.25,12.7,6.31
+US,Tech_Firms,Actor,report,Verbal,Verbal,20,8004,390,0.25,12.7,6.29
+US,Tech_Firms,Actor,lose,Material,General Material,19,8004,82,0.24,12.06,6.27
+US,Tech_Firms,Actor,benefit,Material,Protection & Impact,19,8004,135,0.24,12.06,6.26
+US,Tech_Firms,Actor,back,Material,General Material,19,8004,139,0.24,12.06,6.26
+US,Tech_Firms,Actor,gain,Material,General Material,19,8004,127,0.24,12.06,6.26
+US,Tech_Firms,Actor,help,Material,Protection & Impact,20,8004,600,0.25,12.7,6.25
+US,Tech_Firms,Actor,turn,Material,General Material,19,8004,166,0.24,12.06,6.25
+US,Tech_Firms,Actor,address,Material,General Material,19,8004,206,0.24,12.06,6.24
+US,Tech_Firms,Actor,show,Relational,Relational,19,8004,434,0.24,12.06,6.21
+US,Tech_Firms,Actor,apply,Material,Regulatory & Deontic,19,8004,423,0.24,12.06,6.21
+US,Tech_Firms,Actor,buy,Material,Productive & Commercial,18,8004,53,0.22,11.43,6.19
+US,Tech_Firms,Actor,explain,Verbal,Verbal,18,8004,182,0.22,11.43,6.17
+US,Tech_Firms,Actor,keep,Material,General Material,18,8004,255,0.22,11.43,6.16
+US,Tech_Firms,Actor,ask,Verbal,Verbal,18,8004,314,0.22,11.43,6.15
+US,Tech_Firms,Actor,lack,Relational,Relational,17,8004,79,0.21,10.79,6.11
+US,Tech_Firms,Actor,prepare,Material,General Material,17,8004,78,0.21,10.79,6.11
+US,Tech_Firms,Actor,risk,Material,General Material,17,8004,76,0.21,10.79,6.11
+US,Tech_Firms,Actor,expand,Material,General Material,17,8004,132,0.21,10.79,6.1
+US,Tech_Firms,Actor,prioritize,Material,General Material,17,8004,105,0.21,10.79,6.1
+US,Tech_Firms,Actor,decide,Mental,Mental,17,8004,146,0.21,10.79,6.09
+US,Tech_Firms,Actor,deliver,Material,General Material,17,8004,174,0.21,10.79,6.09
+US,Tech_Firms,Actor,fall,Material,General Material,17,8004,235,0.21,10.79,6.08
+US,Tech_Firms,Actor,think,Mental,Mental,17,8004,216,0.21,10.79,6.08
+US,Tech_Firms,Actor,allow,Material,Regulatory & Deontic,17,8004,342,0.21,10.79,6.06
+US,Tech_Firms,Actor,navigate,Material,General Material,16,8004,41,0.2,10.16,6.03
+US,Tech_Firms,Actor,acquire,Material,Productive & Commercial,15,8004,42,0.19,9.52,5.93
+US,Tech_Firms,Actor,employ,Material,General Material,15,8004,45,0.19,9.52,5.93
+US,Tech_Firms,Actor,unveil,Material,General Material,15,8004,73,0.19,9.52,5.93
+US,Tech_Firms,Actor,establish,Material,General Material,15,8004,183,0.19,9.52,5.91
+US,Tech_Firms,Actor,drive,Material,General Material,15,8004,283,0.19,9.52,5.89
+US,Tech_Firms,Actor,avoid,Material,General Material,14,8004,72,0.17,8.89,5.83
+US,Tech_Firms,Actor,acknowledge,Material,General Material,14,8004,100,0.17,8.89,5.82
+US,Tech_Firms,Actor,issue,Material,General Material,14,8004,194,0.17,8.89,5.81
+US,Tech_Firms,Actor,protect,Material,Protection & Impact,14,8004,268,0.17,8.89,5.79
+US,Tech_Firms,Actor,design,Material,Productive & Commercial,13,8004,42,0.16,8.25,5.73
+US,Tech_Firms,Actor,analyze,Material,General Material,13,8004,81,0.16,8.25,5.72
+US,Tech_Firms,Actor,hop,Material,General Material,13,8004,70,0.16,8.25,5.72
+US,Tech_Firms,Actor,win,Material,General Material,13,8004,76,0.16,8.25,5.72
+US,Tech_Firms,Actor,stay,Material,General Material,13,8004,118,0.16,8.25,5.71
+US,Tech_Firms,Actor,require,Material,Regulatory & Deontic,14,8004,805,0.17,8.89,5.7
+US,Tech_Firms,Actor,appear,Relational,Relational,13,8004,243,0.16,8.25,5.69
+US,Tech_Firms,Actor,bring,Material,General Material,13,8004,276,0.16,8.25,5.69
+US,Tech_Firms,Actor,suggest,Verbal,Verbal,13,8004,306,0.16,8.25,5.68
+US,Tech_Firms,Actor,cease,Material,General Material,12,8004,19,0.15,7.62,5.62
+US,Tech_Firms,Actor,incorporate,Material,General Material,12,8004,49,0.15,7.62,5.61
+US,Tech_Firms,Actor,stop,Material,Regulatory & Deontic,12,8004,100,0.15,7.62,5.6
+US,Tech_Firms,Actor,confirm,Verbal,Verbal,12,8004,98,0.15,7.62,5.6
+US,Tech_Firms,Actor,reduce,Material,General Material,12,8004,145,0.15,7.62,5.59
+US,Tech_Firms,Actor,reveal,Relational,Relational,12,8004,159,0.15,7.62,5.59
+US,Tech_Firms,Actor,identify,Material,General Material,12,8004,193,0.15,7.62,5.58
+US,Tech_Firms,Actor,seem,Relational,Relational,12,8004,229,0.15,7.62,5.58
+US,Tech_Firms,Actor,remain,Relational,Relational,12,8004,467,0.15,7.62,5.54
+US,Tech_Firms,Actor,partner,Material,General Material,11,8004,30,0.14,6.98,5.49
+US,Tech_Firms,Actor,resist,Material,General Material,11,8004,34,0.14,6.98,5.49
+US,Tech_Firms,Actor,refuse,Material,General Material,11,8004,36,0.14,6.98,5.49
+US,Tech_Firms,Actor,prefer,Mental,Mental,11,8004,24,0.14,6.98,5.49
+US,Tech_Firms,Actor,file,Material,General Material,11,8004,68,0.14,6.98,5.48
+US,Tech_Firms,Actor,trust,Mental,Mental,11,8004,87,0.14,6.98,5.48
+US,Tech_Firms,Actor,assess,Mental,Mental,11,8004,75,0.14,6.98,5.48
+US,Tech_Firms,Actor,break,Material,Regulatory & Deontic,11,8004,92,0.14,6.98,5.48
+US,Tech_Firms,Actor,answer,Verbal,Verbal,11,8004,79,0.14,6.98,5.48
+US,Tech_Firms,Actor,test,Material,Productive & Commercial,11,8004,75,0.14,6.98,5.48
+US,Tech_Firms,Actor,process,Material,General Material,11,8004,68,0.14,6.98,5.48
+US,Tech_Firms,Actor,criticize,Verbal,Verbal,11,8004,67,0.14,6.98,5.48
+US,Tech_Firms,Actor,describe,Verbal,Verbal,11,8004,141,0.14,6.98,5.47
+US,Tech_Firms,Actor,improve,Material,General Material,11,8004,154,0.14,6.98,5.47
+US,Tech_Firms,Actor,expect,Mental,Mental,11,8004,131,0.14,6.98,5.47
+US,Tech_Firms,Actor,act,Relational,Relational,11,8004,186,0.14,6.98,5.46
+US,Tech_Firms,Actor,increase,Material,General Material,11,8004,168,0.14,6.98,5.46
+US,Tech_Firms,Actor,note,Verbal,Verbal,11,8004,258,0.14,6.98,5.45
+US,Tech_Firms,Actor,remove,Material,General Material,10,8004,52,0.12,6.35,5.35
+US,Tech_Firms,Actor,opt,Material,General Material,10,8004,55,0.12,6.35,5.35
+US,Tech_Firms,Actor,lean,Material,General Material,10,8004,39,0.12,6.35,5.35
+US,Tech_Firms,Actor,delay,Material,Regulatory & Deontic,10,8004,37,0.12,6.35,5.35
+US,Tech_Firms,Actor,fight,Material,General Material,10,8004,30,0.12,6.35,5.35
+US,Tech_Firms,Actor,lay,Material,General Material,10,8004,91,0.12,6.35,5.34
+US,Tech_Firms,Actor,control,Material,Regulatory & Deontic,10,8004,81,0.12,6.35,5.34
+US,Tech_Firms,Actor,recognize,Mental,Mental,10,8004,105,0.12,6.35,5.34
+US,Tech_Firms,Actor,promise,Verbal,Verbal,10,8004,98,0.12,6.35,5.34
+US,Tech_Firms,Actor,access,Material,General Material,10,8004,59,0.12,6.35,5.34
+US,Tech_Firms,Actor,align,Material,General Material,10,8004,93,0.12,6.35,5.34
+US,Tech_Firms,Actor,form,Material,General Material,10,8004,72,0.12,6.35,5.34
+US,Tech_Firms,Actor,leave,Material,Productive & Commercial,10,8004,150,0.12,6.35,5.33
+US,Tech_Firms,Actor,play,Material,General Material,10,8004,213,0.12,6.35,5.32
+US,Tech_Firms,Actor,change,Material,General Material,10,8004,279,0.12,6.35,5.31
+US,Tech_Firms,Actor,deny,Verbal,Verbal,9,8004,36,0.11,5.71,5.2
+US,Tech_Firms,Actor,collaborate,Material,General Material,9,8004,44,0.11,5.71,5.2
+US,Tech_Firms,Actor,rush,Material,General Material,9,8004,28,0.11,5.71,5.2
+US,Tech_Firms,Actor,secure,Material,General Material,9,8004,55,0.11,5.71,5.19
+US,Tech_Firms,Actor,pull,Material,Productive & Commercial,9,8004,51,0.11,5.71,5.19
+US,Tech_Firms,Actor,embed,Material,General Material,9,8004,57,0.11,5.71,5.19
+US,Tech_Firms,Actor,approach,Material,General Material,9,8004,53,0.11,5.71,5.19
+US,Tech_Firms,Actor,stand,Relational,Relational,9,8004,111,0.11,5.71,5.18
+US,Tech_Firms,Actor,demonstrate,Relational,Relational,9,8004,122,0.11,5.71,5.18
+US,Tech_Firms,Actor,accelerate,Material,General Material,9,8004,130,0.11,5.71,5.18
+US,Tech_Firms,Actor,reach,Material,General Material,9,8004,209,0.11,5.71,5.17
+US,Tech_Firms,Actor,enable,Material,Protection & Impact,9,8004,197,0.11,5.71,5.17
+US,Tech_Firms,Actor,breach,Material,Regulatory & Deontic,8,8004,25,0.1,5.08,5.03
+US,Tech_Firms,Actor,scrape,Material,General Material,8,8004,11,0.1,5.08,5.03
+US,Tech_Firms,Actor,thrive,Material,General Material,8,8004,47,0.1,5.08,5.03
+US,Tech_Firms,Actor,explore,Material,General Material,8,8004,47,0.1,5.08,5.03
+US,Tech_Firms,Actor,label,Material,General Material,8,8004,25,0.1,5.08,5.03
+US,Tech_Firms,Actor,afford,Material,General Material,8,8004,39,0.1,5.08,5.03
+US,Tech_Firms,Actor,adhere,Material,General Material,8,8004,33,0.1,5.08,5.03
+US,Tech_Firms,Actor,specialize,Material,General Material,8,8004,16,0.1,5.08,5.03
+US,Tech_Firms,Actor,endorse,Material,General Material,8,8004,33,0.1,5.08,5.03
+US,Tech_Firms,Actor,oppose,Material,General Material,8,8004,28,0.1,5.08,5.03
+US,Tech_Firms,Actor,state,Verbal,Verbal,8,8004,89,0.1,5.08,5.02
+US,Tech_Firms,Actor,track,Material,Protection & Impact,8,8004,70,0.1,5.08,5.02
+US,Tech_Firms,Actor,govern,Material,Regulatory & Deontic,8,8004,102,0.1,5.08,5.02
+US,Tech_Firms,Actor,let,Material,Regulatory & Deontic,8,8004,90,0.1,5.08,5.02
+US,Tech_Firms,Actor,exploit,Material,Protection & Impact,8,8004,54,0.1,5.08,5.02
+US,Tech_Firms,Actor,talk,Verbal,Verbal,8,8004,86,0.1,5.08,5.02
+US,Tech_Firms,Actor,sue,Material,Regulatory & Deontic,8,8004,53,0.1,5.08,5.02
+US,Tech_Firms,Actor,engage,Material,General Material,8,8004,69,0.1,5.08,5.02
+US,Tech_Firms,Actor,carry,Relational,Relational,8,8004,155,0.1,5.08,5.01
+US,Tech_Firms,Actor,prove,Relational,Relational,8,8004,127,0.1,5.08,5.01
+US,Tech_Firms,Actor,serve,Relational,Relational,8,8004,150,0.1,5.08,5.01
+US,Tech_Firms,Actor,believe,Mental,Mental,8,8004,172,0.1,5.08,5.0
+US,Tech_Firms,Actor,feel,Mental,Mental,8,8004,168,0.1,5.08,5.0
+US,Tech_Firms,Actor,undergo,Material,General Material,7,8004,31,0.09,4.44,4.84
+US,Tech_Firms,Actor,submit,Material,General Material,7,8004,30,0.09,4.44,4.84
+US,Tech_Firms,Actor,innovate,Material,Productive & Commercial,7,8004,29,0.09,4.44,4.84
+US,Tech_Firms,Actor,clamor,Material,General Material,7,8004,8,0.09,4.44,4.84
+US,Tech_Firms,Actor,bear,Relational,Relational,7,8004,26,0.09,4.44,4.84
+US,Tech_Firms,Actor,discover,Mental,Mental,7,8004,36,0.09,4.44,4.83
+US,Tech_Firms,Actor,verify,Material,General Material,7,8004,39,0.09,4.44,4.83
+US,Tech_Firms,Actor,be,Relational,Relational,7,8004,76,0.09,4.44,4.83
+US,Tech_Firms,Actor,update,Material,General Material,7,8004,51,0.09,4.44,4.83
+US,Tech_Firms,Actor,scramble,Material,General Material,7,8004,59,0.09,4.44,4.83
+US,Tech_Firms,Actor,realize,Mental,Mental,7,8004,39,0.09,4.44,4.83
+US,Tech_Firms,Actor,scale,Material,Productive & Commercial,7,8004,62,0.09,4.44,4.83
+US,Tech_Firms,Actor,conduct,Material,General Material,7,8004,74,0.09,4.44,4.83
+US,Tech_Firms,Actor,favor,Material,General Material,7,8004,46,0.09,4.44,4.83
+US,Tech_Firms,Actor,grapple,Material,General Material,7,8004,52,0.09,4.44,4.83
+US,Tech_Firms,Actor,leverage,Material,General Material,7,8004,44,0.09,4.44,4.83
+US,Tech_Firms,Actor,send,Material,General Material,7,8004,99,0.09,4.44,4.82
+US,Tech_Firms,Actor,open,Material,General Material,7,8004,95,0.09,4.44,4.82
+US,Tech_Firms,Actor,depend,Relational,Relational,7,8004,151,0.09,4.44,4.81
+US,Tech_Firms,Actor,learn,Mental,Mental,7,8004,147,0.09,4.44,4.81
+US,Tech_Firms,Actor,shape,Material,General Material,7,8004,165,0.09,4.44,4.81
+US,Tech_Firms,Actor,aim,Mental,Mental,7,8004,261,0.09,4.44,4.79
+US,Tech_Firms,Actor,market,Material,Productive & Commercial,6,8004,9,0.07,3.81,4.62
+US,Tech_Firms,Actor,contend,Material,General Material,6,8004,14,0.07,3.81,4.62
+US,Tech_Firms,Actor,name,Material,General Material,6,8004,24,0.07,3.81,4.61
+US,Tech_Firms,Actor,succeed,Material,General Material,6,8004,39,0.07,3.81,4.61
+US,Tech_Firms,Actor,display,Material,General Material,6,8004,24,0.07,3.81,4.61
+US,Tech_Firms,Actor,ignore,Material,General Material,6,8004,28,0.07,3.81,4.61
+US,Tech_Firms,Actor,document,Material,General Material,6,8004,27,0.07,3.81,4.61
+US,Tech_Firms,Actor,tout,Material,General Material,6,8004,27,0.07,3.81,4.61
+US,Tech_Firms,Actor,post,Material,General Material,6,8004,50,0.07,3.81,4.61
+US,Tech_Firms,Actor,measure,Material,General Material,6,8004,34,0.07,3.81,4.61
+US,Tech_Firms,Actor,place,Material,General Material,6,8004,67,0.07,3.81,4.61
+US,Tech_Firms,Actor,detect,Material,General Material,6,8004,55,0.07,3.81,4.61
+US,Tech_Firms,Actor,cut,Material,General Material,6,8004,51,0.07,3.81,4.61
+US,Tech_Firms,Actor,wait,Material,General Material,6,8004,41,0.07,3.81,4.61
+US,Tech_Firms,Actor,defend,Material,Protection & Impact,6,8004,28,0.07,3.81,4.61
+US,Tech_Firms,Actor,experiment,Material,General Material,6,8004,35,0.07,3.81,4.61
+US,Tech_Firms,Actor,enjoy,Mental,Mental,6,8004,23,0.07,3.81,4.61
+US,Tech_Firms,Actor,streamline,Material,General Material,6,8004,25,0.07,3.81,4.61
+US,Tech_Firms,Actor,voice,Verbal,Verbal,6,8004,31,0.07,3.81,4.61
+US,Tech_Firms,Actor,discuss,Verbal,Verbal,6,8004,83,0.07,3.81,4.6
+US,Tech_Firms,Actor,demand,Verbal,Verbal,6,8004,124,0.07,3.81,4.6
+US,Tech_Firms,Actor,host,Material,General Material,6,8004,90,0.07,3.81,4.6
+US,Tech_Firms,Actor,tend,Material,General Material,6,8004,82,0.07,3.81,4.6
+US,Tech_Firms,Actor,draw,Material,General Material,6,8004,132,0.07,3.81,4.59
+US,Tech_Firms,Actor,emerge,Material,General Material,6,8004,209,0.07,3.81,4.58
+US,Tech_Firms,Actor,evolve,Material,General Material,6,8004,245,0.07,3.81,4.57
+US,Tech_Firms,Actor,pour,Material,General Material,5,8004,18,0.06,3.17,4.35
+US,Tech_Firms,Actor,pause,Material,General Material,5,8004,18,0.06,3.17,4.35
+US,Tech_Firms,Actor,throw,Material,General Material,5,8004,24,0.06,3.17,4.35
+US,Tech_Firms,Actor,miss,Material,General Material,5,8004,46,0.06,3.17,4.35
+US,Tech_Firms,Actor,welcome,Verbal,Verbal,5,8004,50,0.06,3.17,4.35
+US,Tech_Firms,Actor,bet,Material,General Material,5,8004,14,0.06,3.17,4.35
+US,Tech_Firms,Actor,complete,Material,General Material,5,8004,37,0.06,3.17,4.35
+US,Tech_Firms,Actor,achieve,Material,General Material,5,8004,54,0.06,3.17,4.35
+US,Tech_Firms,Actor,fire,Material,General Material,5,8004,21,0.06,3.17,4.35
+US,Tech_Firms,Actor,watch,Mental,Mental,5,8004,57,0.06,3.17,4.35
+US,Tech_Firms,Actor,experience,Mental,Mental,5,8004,45,0.06,3.17,4.35
+US,Tech_Firms,Actor,charge,Material,Regulatory & Deontic,5,8004,17,0.06,3.17,4.35
+US,Tech_Firms,Actor,escape,Material,General Material,5,8004,21,0.06,3.17,4.35
+US,Tech_Firms,Actor,scrap,Material,General Material,5,8004,25,0.06,3.17,4.35
+US,Tech_Firms,Actor,anticipate,Material,General Material,5,8004,39,0.06,3.17,4.35
+US,Tech_Firms,Actor,fear,Mental,Mental,5,8004,36,0.06,3.17,4.35
+US,Tech_Firms,Actor,return,Material,General Material,5,8004,45,0.06,3.17,4.35
+US,Tech_Firms,Actor,profit,Material,General Material,5,8004,7,0.06,3.17,4.35
+US,Tech_Firms,Actor,challenge,Material,General Material,5,8004,49,0.06,3.17,4.35
+US,Tech_Firms,Actor,tap,Material,General Material,5,8004,16,0.06,3.17,4.35
+US,Tech_Firms,Actor,close,Material,General Material,5,8004,48,0.06,3.17,4.35
+US,Tech_Firms,Actor,stoke,Material,General Material,5,8004,8,0.06,3.17,4.35
+US,Tech_Firms,Actor,advance,Material,General Material,5,8004,89,0.06,3.17,4.34
+US,Tech_Firms,Actor,transform,Material,General Material,5,8004,99,0.06,3.17,4.34
+US,Tech_Firms,Actor,monitor,Material,Regulatory & Deontic,5,8004,60,0.06,3.17,4.34
+US,Tech_Firms,Actor,enhance,Material,General Material,5,8004,75,0.06,3.17,4.34
+US,Tech_Firms,Actor,attempt,Material,General Material,5,8004,74,0.06,3.17,4.34
+US,Tech_Firms,Actor,urge,Verbal,Verbal,5,8004,89,0.06,3.17,4.34
+US,Tech_Firms,Actor,sound,Relational,Relational,5,8004,72,0.06,3.17,4.34
+US,Tech_Firms,Actor,contribute,Material,General Material,5,8004,143,0.06,3.17,4.33
+US,Tech_Firms,Actor,end,Material,General Material,5,8004,130,0.06,3.17,4.33
+US,Tech_Firms,Actor,represent,Relational,Relational,5,8004,169,0.06,3.17,4.33
+US,Tech_Firms,Actor,assign,Material,General Material,4,8004,23,0.05,2.54,4.03
+US,Tech_Firms,Actor,guarantee,Material,General Material,4,8004,25,0.05,2.54,4.03
+US,Tech_Firms,Actor,tackle,Material,General Material,4,8004,30,0.05,2.54,4.03
+US,Tech_Firms,Actor,abuse,Material,General Material,4,8004,15,0.05,2.54,4.03
+US,Tech_Firms,Actor,hesitate,Material,General Material,4,8004,9,0.05,2.54,4.03
+US,Tech_Firms,Actor,restrict,Material,Regulatory & Deontic,4,8004,44,0.05,2.54,4.03
+US,Tech_Firms,Actor,outsource,Material,General Material,4,8004,8,0.05,2.54,4.03
+US,Tech_Firms,Actor,unleash,Material,General Material,4,8004,11,0.05,2.54,4.03
+US,Tech_Firms,Actor,shut,Material,General Material,4,8004,12,0.05,2.54,4.03
+US,Tech_Firms,Actor,eye,Material,General Material,4,8004,8,0.05,2.54,4.03
+US,Tech_Firms,Actor,retain,Material,General Material,4,8004,45,0.05,2.54,4.03
+US,Tech_Firms,Actor,detail,Verbal,Verbal,4,8004,18,0.05,2.54,4.03
+US,Tech_Firms,Actor,audit,Material,Regulatory & Deontic,4,8004,10,0.05,2.54,4.03
+US,Tech_Firms,Actor,intend,Mental,Mental,4,8004,44,0.05,2.54,4.03
+US,Tech_Firms,Actor,ramp,Material,General Material,4,8004,15,0.05,2.54,4.03
+US,Tech_Firms,Actor,wield,Material,General Material,4,8004,11,0.05,2.54,4.03
+US,Tech_Firms,Actor,purchase,Material,General Material,4,8004,9,0.05,2.54,4.03
+US,Tech_Firms,Actor,insist,Verbal,Verbal,4,8004,31,0.05,2.54,4.03
+US,Tech_Firms,Actor,dictate,Material,General Material,4,8004,22,0.05,2.54,4.03
+US,Tech_Firms,Actor,unlock,Material,General Material,4,8004,24,0.05,2.54,4.03
+US,Tech_Firms,Actor,overcome,Material,General Material,4,8004,11,0.05,2.54,4.03
+US,Tech_Firms,Actor,balance,Material,General Material,4,8004,35,0.05,2.54,4.03
+US,Tech_Firms,Actor,attract,Material,General Material,4,8004,44,0.05,2.54,4.03
+US,Tech_Firms,Actor,behave,Material,General Material,4,8004,42,0.05,2.54,4.03
+US,Tech_Firms,Actor,participate,Material,General Material,4,8004,37,0.05,2.54,4.03
+US,Tech_Firms,Actor,harness,Material,General Material,4,8004,20,0.05,2.54,4.03
+US,Tech_Firms,Actor,lag,Material,General Material,4,8004,45,0.05,2.54,4.03
+US,Tech_Firms,Actor,switch,Material,General Material,4,8004,20,0.05,2.54,4.03
+US,Tech_Firms,Actor,license,Material,General Material,4,8004,23,0.05,2.54,4.03
+US,Tech_Firms,Actor,amass,Material,General Material,4,8004,9,0.05,2.54,4.03
+US,Tech_Firms,Actor,walk,Material,General Material,4,8004,22,0.05,2.54,4.03
+US,Tech_Firms,Actor,fine,Material,Regulatory & Deontic,4,8004,28,0.05,2.54,4.03
+US,Tech_Firms,Actor,love,Mental,Mental,4,8004,15,0.05,2.54,4.03
+US,Tech_Firms,Actor,live,Material,General Material,4,8004,74,0.05,2.54,4.02
+US,Tech_Firms,Actor,limit,Material,Regulatory & Deontic,4,8004,72,0.05,2.54,4.02
+US,Tech_Firms,Actor,refer,Material,General Material,4,8004,85,0.05,2.54,4.02
+US,Tech_Firms,Actor,hit,Material,General Material,4,8004,78,0.05,2.54,4.02
+US,Tech_Firms,Actor,combine,Material,General Material,4,8004,49,0.05,2.54,4.02
+US,Tech_Firms,Actor,rise,Material,General Material,4,8004,73,0.05,2.54,4.02
+US,Tech_Firms,Actor,evaluate,Mental,Mental,4,8004,57,0.05,2.54,4.02
+US,Tech_Firms,Actor,prevent,Material,General Material,4,8004,56,0.05,2.54,4.02
+US,Tech_Firms,Actor,position,Material,General Material,4,8004,50,0.05,2.54,4.02
+US,Tech_Firms,Actor,view,Mental,Mental,4,8004,54,0.05,2.54,4.02
+US,Tech_Firms,Actor,promote,Material,General Material,4,8004,52,0.05,2.54,4.02
+US,Tech_Firms,Actor,shift,Material,General Material,4,8004,109,0.05,2.54,4.01
+US,Tech_Firms,Actor,predict,Material,General Material,4,8004,121,0.05,2.54,4.01
+US,Tech_Firms,Actor,impose,Material,Regulatory & Deontic,4,8004,116,0.05,2.54,4.01
+US,Tech_Firms,Actor,highlight,Verbal,Verbal,4,8004,122,0.05,2.54,4.01
+US,Tech_Firms,Actor,enter,Material,General Material,4,8004,109,0.05,2.54,4.01
+US,Tech_Firms,Actor,involve,Relational,Relational,4,8004,128,0.05,2.54,4.01
+US,Tech_Firms,Actor,propose,Verbal,Verbal,4,8004,236,0.05,2.54,3.99
+US,Tech_Firms,Actor,supply,Material,Productive & Commercial,3,8004,16,0.04,1.9,3.62
+US,Tech_Firms,Actor,chase,Material,General Material,3,8004,4,0.04,1.9,3.62
+US,Tech_Firms,Actor,undertake,Material,General Material,3,8004,13,0.04,1.9,3.62
+US,Tech_Firms,Actor,proceed,Material,General Material,3,8004,12,0.04,1.9,3.62
+US,Tech_Firms,Actor,institute,Material,General Material,3,8004,13,0.04,1.9,3.62
+US,Tech_Firms,Actor,capitalize,Material,General Material,3,8004,7,0.04,1.9,3.62
+US,Tech_Firms,Actor,distribute,Material,Productive & Commercial,3,8004,14,0.04,1.9,3.62
+US,Tech_Firms,Actor,halt,Material,Regulatory & Deontic,3,8004,8,0.04,1.9,3.62
+US,Tech_Firms,Actor,practice,Material,General Material,3,8004,9,0.04,1.9,3.62
+US,Tech_Firms,Actor,assert,Material,General Material,3,8004,19,0.04,1.9,3.62
+US,Tech_Firms,Actor,battle,Material,General Material,3,8004,7,0.04,1.9,3.62
+US,Tech_Firms,Actor,notify,Verbal,Verbal,3,8004,8,0.04,1.9,3.62
+US,Tech_Firms,Actor,blame,Verbal,Verbal,3,8004,11,0.04,1.9,3.62
+US,Tech_Firms,Actor,command,Material,General Material,3,8004,7,0.04,1.9,3.62
+US,Tech_Firms,Actor,rethink,Material,General Material,3,8004,13,0.04,1.9,3.62
+US,Tech_Firms,Actor,commission,Material,General Material,3,8004,17,0.04,1.9,3.62
+US,Tech_Firms,Actor,neglect,Material,General Material,3,8004,8,0.04,1.9,3.62
+US,Tech_Firms,Actor,map,Material,General Material,3,8004,19,0.04,1.9,3.62
+US,Tech_Firms,Actor,ingest,Material,General Material,3,8004,8,0.04,1.9,3.62
+US,Tech_Firms,Actor,infringe,Material,General Material,3,8004,12,0.04,1.9,3.62
+US,Tech_Firms,Actor,equip,Material,General Material,3,8004,7,0.04,1.9,3.62
+US,Tech_Firms,Actor,react,Material,General Material,3,8004,18,0.04,1.9,3.62
+US,Tech_Firms,Actor,upgrade,Material,General Material,3,8004,7,0.04,1.9,3.62
+US,Tech_Firms,Actor,relent,Material,General Material,3,8004,3,0.04,1.9,3.62
+US,Tech_Firms,Actor,monetize,Material,General Material,3,8004,10,0.04,1.9,3.62
+US,Tech_Firms,Actor,cooperate,Material,General Material,3,8004,5,0.04,1.9,3.62
+US,Tech_Firms,Actor,forge,Material,General Material,3,8004,12,0.04,1.9,3.62
+US,Tech_Firms,Actor,search,Material,General Material,3,8004,16,0.04,1.9,3.62
+US,Tech_Firms,Actor,abide,Material,General Material,3,8004,6,0.04,1.9,3.62
+US,Tech_Firms,Actor,obey,Material,Regulatory & Deontic,3,8004,8,0.04,1.9,3.62
+US,Tech_Firms,Actor,thank,Material,General Material,3,8004,9,0.04,1.9,3.62
+US,Tech_Firms,Actor,locate,Material,General Material,3,8004,3,0.04,1.9,3.62
+US,Tech_Firms,Actor,mount,Material,General Material,3,8004,11,0.04,1.9,3.62
+US,Tech_Firms,Actor,bankroll,Material,General Material,3,8004,4,0.04,1.9,3.62
+US,Tech_Firms,Actor,lock,Material,General Material,3,8004,16,0.04,1.9,3.62
+US,Tech_Firms,Actor,amount,Material,General Material,3,8004,21,0.04,1.9,3.61
+US,Tech_Firms,Actor,assume,Material,General Material,3,8004,55,0.04,1.9,3.61
+US,Tech_Firms,Actor,direct,Material,General Material,3,8004,38,0.04,1.9,3.61
+US,Tech_Firms,Actor,admit,Material,General Material,3,8004,29,0.04,1.9,3.61
+US,Tech_Firms,Actor,cite,Verbal,Verbal,3,8004,75,0.04,1.9,3.61
+US,Tech_Firms,Actor,indicate,Relational,Relational,3,8004,68,0.04,1.9,3.61
+US,Tech_Firms,Actor,grant,Material,General Material,3,8004,29,0.04,1.9,3.61
+US,Tech_Firms,Actor,utilize,Material,Productive & Commercial,3,8004,23,0.04,1.9,3.61
+US,Tech_Firms,Actor,feed,Material,General Material,3,8004,36,0.04,1.9,3.61
+US,Tech_Firms,Actor,complain,Verbal,Verbal,3,8004,21,0.04,1.9,3.61
+US,Tech_Firms,Actor,eliminate,Material,General Material,3,8004,31,0.04,1.9,3.61
+US,Tech_Firms,Actor,frame,Material,General Material,3,8004,23,0.04,1.9,3.61
+US,Tech_Firms,Actor,negotiate,Verbal,Verbal,3,8004,45,0.04,1.9,3.61
+US,Tech_Firms,Actor,function,Material,General Material,3,8004,26,0.04,1.9,3.61
+US,Tech_Firms,Actor,gather,Material,General Material,3,8004,33,0.04,1.9,3.61
+US,Tech_Firms,Actor,organize,Material,General Material,3,8004,41,0.04,1.9,3.61
+US,Tech_Firms,Actor,figure,Material,General Material,3,8004,26,0.04,1.9,3.61
+US,Tech_Firms,Actor,examine,Material,General Material,3,8004,39,0.04,1.9,3.61
+US,Tech_Firms,Actor,flag,Material,General Material,3,8004,48,0.04,1.9,3.61
+US,Tech_Firms,Actor,interact,Material,General Material,3,8004,46,0.04,1.9,3.61
+US,Tech_Firms,Actor,advocate,Material,General Material,3,8004,63,0.04,1.9,3.61
+US,Tech_Firms,Actor,invite,Material,General Material,3,8004,39,0.04,1.9,3.61
+US,Tech_Firms,Actor,capture,Material,General Material,3,8004,68,0.04,1.9,3.61
+US,Tech_Firms,Actor,request,Material,General Material,3,8004,39,0.04,1.9,3.61
+US,Tech_Firms,Actor,step,Material,General Material,3,8004,55,0.04,1.9,3.61
+US,Tech_Firms,Actor,obtain,Material,General Material,3,8004,31,0.04,1.9,3.61
+US,Tech_Firms,Actor,ban,Material,Regulatory & Deontic,3,8004,124,0.04,1.9,3.6
+US,Tech_Firms,Actor,encourage,Material,General Material,3,8004,94,0.04,1.9,3.6
+US,Tech_Firms,Actor,extend,Material,General Material,3,8004,107,0.04,1.9,3.6
+US,Tech_Firms,Actor,sit,Material,General Material,3,8004,121,0.04,1.9,3.6
+US,Tech_Firms,Actor,replace,Material,Protection & Impact,3,8004,90,0.04,1.9,3.6
+US,Tech_Firms,Actor,force,Material,Regulatory & Deontic,3,8004,97,0.04,1.9,3.6
+US,Tech_Firms,Actor,worry,Mental,Mental,3,8004,77,0.04,1.9,3.6
+US,Tech_Firms,Actor,influence,Material,General Material,3,8004,81,0.04,1.9,3.6
+US,Tech_Firms,Actor,regulate,Material,Regulatory & Deontic,3,8004,131,0.04,1.9,3.6
+US,Tech_Firms,Actor,approve,Material,Regulatory & Deontic,3,8004,145,0.04,1.9,3.59
+US,Tech_Firms,Actor,exist,Relational,Relational,3,8004,197,0.04,1.9,3.58
+US,Tech_Firms,Actor,pass,Material,Regulatory & Deontic,3,8004,321,0.04,1.9,3.56
+US,Tech_Firms,Goal,require,Material,Regulatory & Deontic,248,2901,1357,8.55,157.45,10.9
+US,Tech_Firms,Goal,force,Material,Regulatory & Deontic,82,2901,181,2.83,52.06,9.77
+US,Tech_Firms,Goal,include,Relational,Relational,114,2901,1673,3.93,72.37,9.67
+US,Tech_Firms,Goal,ask,Verbal,Verbal,68,2901,455,2.34,43.17,9.37
+US,Tech_Firms,Goal,regulate,Material,Regulatory & Deontic,79,2901,1097,2.72,50.15,9.34
+US,Tech_Firms,Goal,give,Material,General Material,76,2901,1324,2.62,48.25,9.2
+US,Tech_Firms,Goal,sue,Material,Regulatory & Deontic,43,2901,72,1.48,27.3,8.89
+US,Tech_Firms,Goal,do,Material,General Material,41,2901,584,1.41,26.03,8.59
+US,Tech_Firms,Goal,leave,Material,Productive & Commercial,34,2901,347,1.17,21.59,8.42
+US,Tech_Firms,Goal,hold,Relational,Relational,32,2901,293,1.1,20.32,8.36
+US,Tech_Firms,Goal,push,Material,General Material,29,2901,200,1.0,18.41,8.26
+US,Tech_Firms,Goal,build,Material,Productive & Commercial,38,2901,1279,1.31,24.12,8.22
+US,Tech_Firms,Goal,transform,Material,General Material,27,2901,198,0.93,17.14,8.16
+US,Tech_Firms,Goal,fine,Material,Regulatory & Deontic,25,2901,54,0.86,15.87,8.11
+US,Tech_Firms,Goal,enable,Material,Protection & Impact,27,2901,392,0.93,17.14,8.07
+US,Tech_Firms,Goal,target,Material,Protection & Impact,25,2901,209,0.86,15.87,8.04
+US,Tech_Firms,Goal,accuse,Verbal,Verbal,24,2901,85,0.83,15.24,8.04
+US,Tech_Firms,Goal,support,Material,Protection & Impact,26,2901,600,0.9,16.51,7.93
+US,Tech_Firms,Goal,benefit,Material,Protection & Impact,22,2901,85,0.76,13.97,7.92
+US,Tech_Firms,Goal,prevent,Material,General Material,23,2901,451,0.79,14.6,7.81
+US,Tech_Firms,Goal,encourage,Material,General Material,21,2901,267,0.72,13.33,7.76
+US,Tech_Firms,Goal,trust,Mental,Mental,20,2901,116,0.69,12.7,7.76
+US,Tech_Firms,Goal,affect,Material,Protection & Impact,21,2901,297,0.72,13.33,7.75
+US,Tech_Firms,Goal,protect,Material,Protection & Impact,25,2901,941,0.86,15.87,7.74
+US,Tech_Firms,Goal,join,Material,General Material,20,2901,169,0.69,12.7,7.74
+US,Tech_Firms,Goal,help,Material,Protection & Impact,20,2901,206,0.69,12.7,7.72
+US,Tech_Firms,Goal,lead,Material,Productive & Commercial,21,2901,412,0.72,13.33,7.7
+US,Tech_Firms,Goal,cost,Material,General Material,18,2901,63,0.62,11.43,7.64
+US,Tech_Firms,Goal,found,Material,General Material,17,2901,46,0.59,10.79,7.56
+US,Tech_Firms,Goal,expect,Mental,Mental,18,2901,340,0.62,11.43,7.51
+US,Tech_Firms,Goal,put,Material,General Material,19,2901,580,0.65,12.06,7.48
+US,Tech_Firms,Goal,bring,Material,General Material,19,2901,611,0.65,12.06,7.47
+US,Tech_Firms,Goal,run,Material,Productive & Commercial,17,2901,238,0.59,10.79,7.47
+US,Tech_Firms,Goal,expose,Material,Protection & Impact,16,2901,137,0.55,10.16,7.43
+US,Tech_Firms,Goal,provide,Material,Productive & Commercial,21,2901,1125,0.72,13.33,7.42
+US,Tech_Firms,Goal,use,Material,Productive & Commercial,32,2901,3276,1.1,20.32,7.41
+US,Tech_Firms,Goal,value,Material,General Material,15,2901,47,0.52,9.52,7.38
+US,Tech_Firms,Goal,start,Material,General Material,15,2901,101,0.52,9.52,7.36
+US,Tech_Firms,Goal,impact,Material,Protection & Impact,15,2901,198,0.52,9.52,7.31
+US,Tech_Firms,Goal,order,Material,General Material,14,2901,45,0.48,8.89,7.28
+US,Tech_Firms,Goal,represent,Relational,Relational,15,2901,287,0.52,9.52,7.27
+US,Tech_Firms,Goal,take,Material,General Material,22,2901,1845,0.76,13.97,7.25
+US,Tech_Firms,Goal,urge,Verbal,Verbal,14,2901,153,0.48,8.89,7.23
+US,Tech_Firms,Goal,tell,Verbal,Verbal,16,2901,798,0.55,10.16,7.15
+US,Tech_Firms,Goal,involve,Relational,Relational,14,2901,346,0.48,8.89,7.14
+US,Tech_Firms,Goal,stop,Material,Regulatory & Deontic,13,2901,135,0.45,8.25,7.13
+US,Tech_Firms,Goal,allow,Material,Regulatory & Deontic,13,2901,173,0.45,8.25,7.11
+US,Tech_Firms,Goal,offer,Material,Productive & Commercial,15,2901,718,0.52,9.52,7.09
+US,Tech_Firms,Goal,back,Material,General Material,12,2901,91,0.41,7.62,7.04
+US,Tech_Firms,Goal,hit,Material,General Material,12,2901,104,0.41,7.62,7.03
+US,Tech_Firms,Goal,keep,Material,General Material,13,2901,451,0.45,8.25,6.99
+US,Tech_Firms,Goal,launch,Material,Productive & Commercial,12,2901,309,0.41,7.62,6.94
+US,Tech_Firms,Goal,compel,Material,Regulatory & Deontic,11,2901,33,0.38,6.98,6.94
+US,Tech_Firms,Goal,have,Relational,Relational,24,2901,3582,0.83,15.24,6.92
+US,Tech_Firms,Goal,reshape,Material,General Material,11,2901,103,0.38,6.98,6.91
+US,Tech_Firms,Goal,ban,Material,Regulatory & Deontic,11,2901,304,0.38,6.98,6.81
+US,Tech_Firms,Goal,cover,Material,General Material,11,2901,365,0.38,6.98,6.79
+US,Tech_Firms,Goal,kill,Material,General Material,10,2901,64,0.34,6.35,6.79
+US,Tech_Firms,Goal,base,Material,General Material,10,2901,96,0.34,6.35,6.77
+US,Tech_Firms,Goal,guide,Material,General Material,10,2901,105,0.34,6.35,6.77
+US,Tech_Firms,Goal,own,Relational,Relational,10,2901,121,0.34,6.35,6.76
+US,Tech_Firms,Goal,sell,Material,Productive & Commercial,10,2901,134,0.34,6.35,6.75
+US,Tech_Firms,Goal,set,Material,General Material,12,2901,786,0.41,7.62,6.74
+US,Tech_Firms,Goal,see,Mental,Mental,12,2901,823,0.41,7.62,6.72
+US,Tech_Firms,Goal,bankroll,Material,General Material,9,2901,11,0.31,5.71,6.66
+US,Tech_Firms,Goal,revolutionize,Material,General Material,9,2901,32,0.31,5.71,6.65
+US,Tech_Firms,Goal,shield,Material,Protection & Impact,9,2901,27,0.31,5.71,6.65
+US,Tech_Firms,Goal,count,Material,General Material,9,2901,33,0.31,5.71,6.65
+US,Tech_Firms,Goal,rein,Material,General Material,9,2901,57,0.31,5.71,6.64
+US,Tech_Firms,Goal,position,Material,General Material,9,2901,52,0.31,5.71,6.64
+US,Tech_Firms,Goal,startup,Material,General Material,9,2901,48,0.31,5.71,6.64
+US,Tech_Firms,Goal,drive,Material,General Material,10,2901,428,0.34,6.35,6.62
+US,Tech_Firms,Goal,empower,Material,Protection & Impact,9,2901,102,0.31,5.71,6.62
+US,Tech_Firms,Goal,scale,Material,Productive & Commercial,9,2901,103,0.31,5.71,6.62
+US,Tech_Firms,Goal,find,Mental,Mental,10,2901,459,0.34,6.35,6.61
+US,Tech_Firms,Goal,host,Material,General Material,9,2901,120,0.31,5.71,6.61
+US,Tech_Firms,Goal,prohibit,Material,Regulatory & Deontic,9,2901,130,0.31,5.71,6.6
+US,Tech_Firms,Goal,get,Material,General Material,10,2901,724,0.34,6.35,6.5
+US,Tech_Firms,Goal,consider,Mental,Mental,9,2901,375,0.31,5.71,6.49
+US,Tech_Firms,Goal,hurt,Material,Protection & Impact,8,2901,40,0.28,5.08,6.48
+US,Tech_Firms,Goal,incentivize,Material,General Material,8,2901,28,0.28,5.08,6.48
+US,Tech_Firms,Goal,assist,Material,Protection & Impact,8,2901,43,0.28,5.08,6.48
+US,Tech_Firms,Goal,investigate,Material,Regulatory & Deontic,8,2901,83,0.28,5.08,6.46
+US,Tech_Firms,Goal,create,Material,Productive & Commercial,12,2901,1661,0.41,7.62,6.43
+US,Tech_Firms,Goal,place,Material,General Material,8,2901,161,0.28,5.08,6.42
+US,Tech_Firms,Goal,boost,Material,General Material,8,2901,173,0.28,5.08,6.41
+US,Tech_Firms,Goal,change,Material,General Material,8,2901,270,0.28,5.08,6.37
+US,Tech_Firms,Goal,attack,Material,General Material,7,2901,36,0.24,4.44,6.29
+US,Tech_Firms,Goal,advise,Verbal,Verbal,7,2901,43,0.24,4.44,6.28
+US,Tech_Firms,Goal,defend,Material,Protection & Impact,7,2901,66,0.24,4.44,6.27
+US,Tech_Firms,Goal,choose,Mental,Mental,7,2901,102,0.24,4.44,6.26
+US,Tech_Firms,Goal,open,Material,General Material,7,2901,187,0.24,4.44,6.21
+US,Tech_Firms,Goal,call,Verbal,Verbal,7,2901,227,0.24,4.44,6.2
+US,Tech_Firms,Goal,adopt,Material,Regulatory & Deontic,7,2901,443,0.24,4.44,6.1
+US,Tech_Firms,Goal,quit,Material,General Material,6,2901,12,0.21,3.81,6.08
+US,Tech_Firms,Goal,cripple,Material,General Material,6,2901,13,0.21,3.81,6.08
+US,Tech_Firms,Goal,stunt,Material,General Material,6,2901,9,0.21,3.81,6.08
+US,Tech_Firms,Goal,exempt,Material,Regulatory & Deontic,6,2901,17,0.21,3.81,6.07
+US,Tech_Firms,Goal,commit,Material,General Material,6,2901,72,0.21,3.81,6.05
+US,Tech_Firms,Goal,prompt,Material,General Material,6,2901,90,0.21,3.81,6.04
+US,Tech_Firms,Goal,block,Material,Regulatory & Deontic,6,2901,119,0.21,3.81,6.02
+US,Tech_Firms,Goal,serve,Relational,Relational,6,2901,142,0.21,3.81,6.01
+US,Tech_Firms,Goal,reach,Material,General Material,6,2901,331,0.21,3.81,5.93
+US,Tech_Firms,Goal,develop,Material,Productive & Commercial,7,2901,980,0.24,4.44,5.89
+US,Tech_Firms,Goal,produce,Material,Productive & Commercial,6,2901,507,0.21,3.81,5.85
+US,Tech_Firms,Goal,oblige,Material,Regulatory & Deontic,5,2901,8,0.17,3.17,5.82
+US,Tech_Firms,Goal,burden,Material,General Material,5,2901,9,0.17,3.17,5.82
+US,Tech_Firms,Goal,handicap,Material,General Material,5,2901,5,0.17,3.17,5.82
+US,Tech_Firms,Goal,enlist,Material,General Material,5,2901,11,0.17,3.17,5.81
+US,Tech_Firms,Goal,contact,Material,General Material,5,2901,22,0.17,3.17,5.81
+US,Tech_Firms,Goal,penalize,Material,Regulatory & Deontic,5,2901,13,0.17,3.17,5.81
+US,Tech_Firms,Goal,slap,Material,General Material,5,2901,22,0.17,3.17,5.81
+US,Tech_Firms,Goal,designate,Material,General Material,5,2901,47,0.17,3.17,5.8
+US,Tech_Firms,Goal,police,Material,Regulatory & Deontic,5,2901,32,0.17,3.17,5.8
+US,Tech_Firms,Goal,scrutinize,Material,Regulatory & Deontic,5,2901,35,0.17,3.17,5.8
+US,Tech_Firms,Goal,list,Material,General Material,5,2901,67,0.17,3.17,5.79
+US,Tech_Firms,Goal,catch,Material,General Material,5,2901,81,0.17,3.17,5.78
+US,Tech_Firms,Goal,acquire,Material,Productive & Commercial,5,2901,90,0.17,3.17,5.78
+US,Tech_Firms,Goal,hinder,Material,General Material,5,2901,73,0.17,3.17,5.78
+US,Tech_Firms,Goal,harm,Material,Protection & Impact,5,2901,76,0.17,3.17,5.78
+US,Tech_Firms,Goal,warn,Verbal,Verbal,5,2901,84,0.17,3.17,5.78
+US,Tech_Firms,Goal,mandate,Material,Regulatory & Deontic,5,2901,72,0.17,3.17,5.78
+US,Tech_Firms,Goal,train,Material,Productive & Commercial,6,2901,690,0.21,3.81,5.77
+US,Tech_Firms,Goal,buy,Material,Productive & Commercial,5,2901,101,0.17,3.17,5.77
+US,Tech_Firms,Goal,say,Verbal,Verbal,5,2901,111,0.17,3.17,5.77
+US,Tech_Firms,Goal,safeguard,Material,Protection & Impact,5,2901,130,0.17,3.17,5.76
+US,Tech_Firms,Goal,pay,Material,General Material,5,2901,188,0.17,3.17,5.73
+US,Tech_Firms,Goal,control,Material,Regulatory & Deontic,5,2901,176,0.17,3.17,5.73
+US,Tech_Firms,Goal,make,Material,Productive & Commercial,7,2901,1558,0.24,4.44,5.68
+US,Tech_Firms,Goal,design,Material,Productive & Commercial,5,2901,291,0.17,3.17,5.68
+US,Tech_Firms,Goal,promote,Material,General Material,5,2901,323,0.17,3.17,5.67
+US,Tech_Firms,Goal,apply,Material,Regulatory & Deontic,5,2901,364,0.17,3.17,5.65
+US,Tech_Firms,Goal,deploy,Material,Productive & Commercial,5,2901,428,0.17,3.17,5.62
+US,Tech_Firms,Goal,introduce,Material,General Material,5,2901,549,0.17,3.17,5.57
+US,Tech_Firms,Goal,establish,Material,General Material,5,2901,543,0.17,3.17,5.57
+US,Tech_Firms,Goal,face,Relational,Relational,5,2901,582,0.17,3.17,5.56
+US,Tech_Firms,Goal,ensure,Material,General Material,5,2901,738,0.17,3.17,5.49
+US,Tech_Firms,Goal,disadvantage,Material,General Material,4,2901,15,0.14,2.54,5.49
+US,Tech_Firms,Goal,sanction,Material,Regulatory & Deontic,4,2901,13,0.14,2.54,5.49
+US,Tech_Firms,Goal,land,Material,General Material,4,2901,11,0.14,2.54,5.49
+US,Tech_Firms,Goal,alert,Material,General Material,4,2901,25,0.14,2.54,5.49
+US,Tech_Firms,Goal,select,Material,General Material,4,2901,45,0.14,2.54,5.48
+US,Tech_Firms,Goal,authorize,Material,General Material,4,2901,30,0.14,2.54,5.48
+US,Tech_Firms,Goal,name,Material,General Material,4,2901,39,0.14,2.54,5.48
+US,Tech_Firms,Goal,bar,Material,General Material,4,2901,27,0.14,2.54,5.48
+US,Tech_Firms,Goal,divide,Material,General Material,4,2901,38,0.14,2.54,5.48
+US,Tech_Firms,Goal,need,Relational,Relational,5,2901,783,0.17,3.17,5.47
+US,Tech_Firms,Goal,audit,Material,Regulatory & Deontic,4,2901,52,0.14,2.54,5.47
+US,Tech_Firms,Goal,approach,Material,General Material,4,2901,82,0.14,2.54,5.46
+US,Tech_Firms,Goal,challenge,Material,General Material,4,2901,82,0.14,2.54,5.46
+US,Tech_Firms,Goal,favor,Material,General Material,4,2901,69,0.14,2.54,5.46
+US,Tech_Firms,Goal,exploit,Material,Protection & Impact,4,2901,103,0.14,2.54,5.45
+US,Tech_Firms,Goal,dominate,Material,Productive & Commercial,4,2901,89,0.14,2.54,5.45
+US,Tech_Firms,Goal,invite,Material,General Material,4,2901,92,0.14,2.54,5.45
+US,Tech_Firms,Goal,break,Material,Regulatory & Deontic,4,2901,127,0.14,2.54,5.44
+US,Tech_Firms,Goal,oversee,Material,Regulatory & Deontic,4,2901,138,0.14,2.54,5.43
+US,Tech_Firms,Goal,hire,Material,Productive & Commercial,4,2901,148,0.14,2.54,5.43
+US,Tech_Firms,Goal,stifle,Material,General Material,4,2901,133,0.14,2.54,5.43
+US,Tech_Firms,Goal,describe,Verbal,Verbal,4,2901,165,0.14,2.54,5.42
+US,Tech_Firms,Goal,lose,Material,General Material,4,2901,191,0.14,2.54,5.41
+US,Tech_Firms,Goal,shape,Material,General Material,4,2901,278,0.14,2.54,5.37
+US,Tech_Firms,Goal,sign,Material,General Material,4,2901,339,0.14,2.54,5.34
+US,Tech_Firms,Goal,deliver,Material,General Material,4,2901,329,0.14,2.54,5.34
+US,Tech_Firms,Goal,govern,Material,Regulatory & Deontic,4,2901,355,0.14,2.54,5.33
+US,Tech_Firms,Goal,aid,Material,General Material,3,2901,12,0.1,1.9,5.08
+US,Tech_Firms,Goal,pressure,Material,General Material,3,2901,12,0.1,1.9,5.08
+US,Tech_Firms,Goal,shake,Material,General Material,3,2901,12,0.1,1.9,5.08
+US,Tech_Firms,Goal,overregulate,Material,General Material,3,2901,8,0.1,1.9,5.08
+US,Tech_Firms,Goal,clean,Material,General Material,3,2901,15,0.1,1.9,5.08
+US,Tech_Firms,Goal,goad,Material,General Material,3,2901,3,0.1,1.9,5.08
+US,Tech_Firms,Goal,shock,Material,General Material,3,2901,5,0.1,1.9,5.08
+US,Tech_Firms,Goal,hack,Material,General Material,3,2901,18,0.1,1.9,5.07
+US,Tech_Firms,Goal,charge,Material,Regulatory & Deontic,3,2901,28,0.1,1.9,5.07
+US,Tech_Firms,Goal,survey,Material,General Material,3,2901,30,0.1,1.9,5.07
+US,Tech_Firms,Goal,cloud,Material,General Material,3,2901,21,0.1,1.9,5.07
+US,Tech_Firms,Goal,punish,Material,Regulatory & Deontic,3,2901,17,0.1,1.9,5.07
+US,Tech_Firms,Goal,locate,Material,General Material,3,2901,29,0.1,1.9,5.07
+US,Tech_Firms,Goal,lock,Material,General Material,3,2901,29,0.1,1.9,5.07
+US,Tech_Firms,Goal,let,Material,Regulatory & Deontic,3,2901,34,0.1,1.9,5.07
+US,Tech_Firms,Goal,talk,Verbal,Verbal,3,2901,24,0.1,1.9,5.07
+US,Tech_Firms,Goal,notify,Verbal,Verbal,3,2901,29,0.1,1.9,5.07
+US,Tech_Firms,Goal,shut,Material,General Material,3,2901,48,0.1,1.9,5.06
+US,Tech_Firms,Goal,disrupt,Material,General Material,3,2901,52,0.1,1.9,5.06
+US,Tech_Firms,Goal,steer,Material,General Material,3,2901,36,0.1,1.9,5.06
+US,Tech_Firms,Goal,operate,Material,Productive & Commercial,3,2901,51,0.1,1.9,5.06
+US,Tech_Firms,Goal,recommend,Verbal,Verbal,3,2901,73,0.1,1.9,5.05
+US,Tech_Firms,Goal,fund,Material,Productive & Commercial,3,2901,66,0.1,1.9,5.05
+US,Tech_Firms,Goal,promise,Verbal,Verbal,3,2901,66,0.1,1.9,5.05
+US,Tech_Firms,Goal,prepare,Material,General Material,3,2901,61,0.1,1.9,5.05
+US,Tech_Firms,Goal,save,Material,General Material,3,2901,71,0.1,1.9,5.05
+US,Tech_Firms,Goal,criticize,Verbal,Verbal,3,2901,77,0.1,1.9,5.04
+US,Tech_Firms,Goal,span,Material,General Material,3,2901,97,0.1,1.9,5.04
+US,Tech_Firms,Goal,form,Material,General Material,3,2901,102,0.1,1.9,5.03
+US,Tech_Firms,Goal,restrict,Material,Regulatory & Deontic,3,2901,118,0.1,1.9,5.03
+US,Tech_Firms,Goal,review,Material,General Material,3,2901,110,0.1,1.9,5.03
+US,Tech_Firms,Goal,move,Material,General Material,3,2901,121,0.1,1.9,5.02
+US,Tech_Firms,Goal,capture,Material,General Material,3,2901,128,0.1,1.9,5.02
+US,Tech_Firms,Goal,strengthen,Material,Regulatory & Deontic,3,2901,157,0.1,1.9,5.01
+US,Tech_Firms,Goal,evaluate,Mental,Mental,3,2901,175,0.1,1.9,5.0
+US,Tech_Firms,Goal,integrate,Material,Productive & Commercial,3,2901,203,0.1,1.9,4.99
+US,Tech_Firms,Goal,expand,Material,General Material,3,2901,195,0.1,1.9,4.99
+US,Tech_Firms,Goal,draw,Material,General Material,3,2901,206,0.1,1.9,4.98
+US,Tech_Firms,Goal,limit,Material,Regulatory & Deontic,3,2901,235,0.1,1.9,4.97
+US,Tech_Firms,Goal,show,Relational,Relational,3,2901,268,0.1,1.9,4.96
+US,Tech_Firms,Goal,write,Verbal,Verbal,3,2901,340,0.1,1.9,4.92
+US,Tech_Firms,Goal,add,Verbal,Verbal,3,2901,352,0.1,1.9,4.92

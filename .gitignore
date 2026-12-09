@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.quarto/
+/.quarto/
+**/*.quarto_ipynb
+
+# Scraped full-text news articles and Sketch Engine XML exports (copyrighted)
+scraping/corpus_eu/
+scraping/corpus_us/
+scraping/XMLs/
+
+# Machine-specific environment and editor settings
+_environment
+.vscode/
