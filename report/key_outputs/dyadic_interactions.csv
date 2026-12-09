@@ -1,0 +1,19 @@
+corpus,actor_group,goal_group,count,top_verbs,pmw
+EU,Citizens_Public,Citizens_Public,1,act (1),1.39
+EU,Citizens_Public,EU_Regulators,2,"urge (1), join (1)",2.77
+EU,Citizens_Public,Tech_Firms,11,"accuse (4), change (1), ask (1), include (1), check (1), hit (1)",15.25
+EU,EU_Regulators,Citizens_Public,14,"ensure (3), need (2), statement (1), require (1), track (1), unite (1)",19.4
+EU,EU_Regulators,EU_Regulators,20,"urge (3), recommend (2), ask (2), lead (2), create (2), replace (1)",27.72
+EU,EU_Regulators,Tech_Firms,30,"fine (6), inform (2), have (2), accuse (2), regulate (2), tell (2)",41.58
+EU,Tech_Firms,Citizens_Public,33,"ensure (3), ban (2), call (2), require (2), employ (2), have (2)",45.74
+EU,Tech_Firms,EU_Regulators,11,"lobby (2), brief (1), leave (1), define (1), urge (1), spend (1)",15.25
+EU,Tech_Firms,Tech_Firms,22,"back (5), own (3), bankroll (3), include (2), deploy (2), control (1)",30.49
+US,Citizens_Public,Citizens_Public,15,"encompass (2), replace (1), build (1), have (1), trust (1), decide (1)",9.52
+US,Citizens_Public,EU_Regulators,8,"have (2), urge (2), grant (1), choose (1), give (1), receive (1)",5.08
+US,Citizens_Public,Tech_Firms,23,"trust (5), switch (3), sue (3), adopt (1), use (1), bet (1)",14.6
+US,EU_Regulators,Citizens_Public,10,"require (1), put (1), manipulate (1), support (1), turn (1), protect (1)",6.35
+US,EU_Regulators,EU_Regulators,25,"create (4), establish (3), expand (2), set (2), include (2), have (1)",15.87
+US,EU_Regulators,Tech_Firms,75,"fine (11), force (5), give (4), order (4), ask (4), have (4)",47.61
+US,Tech_Firms,Citizens_Public,57,"have (6), give (5), employ (4), serve (4), warn (3), restrict (2)",36.19
+US,Tech_Firms,EU_Regulators,37,"lobby (10), tell (6), leave (4), urge (3), ask (2), give (1)",23.49
+US,Tech_Firms,Tech_Firms,94,"include (18), bankroll (9), join (8), own (6), back (6), do (5)",59.68

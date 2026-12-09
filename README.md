@@ -23,9 +23,11 @@ A Corpus-Assisted Discourse Studies (CADS) and Systemic Functional Linguistics (
 │   ├── generate_figures.py    # Generates publication figures
 │   ├── CADS_USAGE.md
 │   └── outputs/               # Aggregated CSVs and clause-level Parquet metadata
-├── report/                    # Quarto report and generated figures
+├── report/                    # Quarto report, figures, and highlighted key outputs
 │   ├── Report.qmd
 │   ├── Report.pdf
+│   ├── README.md              # Maps tables/sections in Report.qmd to their source CSVs
+│   ├── key_outputs/           # Copies of the primary CSVs cited in Report.qmd
 │   └── figures/
 └── requirements.txt
 ```
